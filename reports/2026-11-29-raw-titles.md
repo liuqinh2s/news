@@ -1,80 +1,109 @@
-# 2026-11-29 原始新闻标题 (164 条)
+# 2026-11-29 原始新闻标题 (254 条)
 
-## 澎湃新闻 (9 条)
+## 澎湃新闻 (20 条)
 - 11月人文社科联合书单｜泉石是安居 - ThePaper.cn
 - AI来袭，中文期刊与中文教育如何守住人文内核？ - ThePaper.cn
-- 上海书评周刊 - 澎湃新闻 - ThePaper.cn
 - 识味顺德︱粤菜源流的光耀与传承：太史家宴（私房菜之二） - ThePaper.cn
-- 济南一购彩者中1050万元大奖，一个多月过去仍未认领，山东体彩管理中心：12月14日截止，逾期作废 - ThePaper.cn
+- “会心”之展，九位上海画家坚持了十年 - ThePaper.cn
+- 日本气象厅：当地时间29日13时17分左右，日本冲绳近海发生4.7级地震，震源深度50千米，最大震感为震度3 - ThePaper.cn
+- 针灸、拔罐、刮痧、局部按摩……减重，选择哪个比较好 - ThePaper.cn
 - 刷屏 | 今早的天津，刷爆朋友圈！谁早起赚到了？ - ThePaper.cn
+- 济南一购彩者中1050万元大奖，一个多月过去仍未认领，山东体彩管理中心：12月14日截止，逾期作废 - ThePaper.cn
+- 大反转，确认是假的，很多人信了 - ThePaper.cn
+- 最新 | 重要调整！明起实施！ - ThePaper.cn
+- 运20B、运油20A、歼-35A...多型战机飞抵珠海 - ThePaper.cn
+- 黄仁勋的考验还没结束：辞职风波刚平息，下周将赴国会接受参众两院4个委员会质询，闭门与公开听证轮番上阵 - ThePaper.cn
+- 一图读懂丨应对常见疾病之中耳炎 - ThePaper.cn
+- “司机送还遗失手机收100元乘客报警”登上热搜第一：司机距离37公里，乘客报警称“最多给50元”，警方：可向平台反映或向法院起诉 - ThePaper.cn
+- 退货退款，知名充电宝品牌紧急召回，六款型号共计11860个，赶紧自查 - ThePaper.cn
+- 第九次！丁肇中教授再回祖居，品尝家乡味道 - ThePaper.cn
 - 谁中的？1050万元大奖无人领取即将作废！ - ThePaper.cn
-- 住房危机推动今日提前大选，西班牙会打开极右翼执政之门吗？ - ThePaper.cn
-- 曲剧经典《风雪配》：一场风雪促成一段良缘 - ThePaper.cn
+- 萎缩性胃炎的人，记住这2点，30天后你会感谢我 - ThePaper.cn
+- 黄芪单独泡水太弱了，搭两宝煮水喝，健脾养胃胜过万两金 - ThePaper.cn
+- 女子把40万黄金饰品忘在车顶开了一路，回家猛然想起急报警；民警连夜在高架车流中一点点寻回 - ThePaper.cn
+
+## 南方周末 (1 条)
+- “复活”毛孩子
 
 ## 凤凰网 (20 条)
-- 美国市议员：乐见美中两国关系发展，期待继续深化交流合作｜新闻会客厅 - 凤凰网
-- 国台办发言人就台湾地区“九合一”选举结果答记者问 - 凤凰网
-- 老年大学开在社区党群服务中心，银龄三姐妹在这里练舞蹈学走秀，室外练舞担心天气变化 - 凤凰网
-- 一边问鼎美学，一边突破极速！仰望双车亮相广州车展 - 凤凰网
-- 男子打扫时摔倒，身体瞬间被刺穿！家里有这种簸箕，赶紧扔 - 凤凰网
-- 波兰华沙举办第34届历史书展 - 凤凰网
-- 学生突发疾病全身抽搐 他们“警”急送医 - 凤凰网
-- 雄安四季风物·冬安 - 凤凰网
-- 交警教你看清电动车身份 小心无证驾驶 - 凤凰网
-- 中国旅游产业影响力案例出炉 甘肃首家3A零碳景区入选 - 凤凰网
-- 特朗普对俄连出三招，俄乌战局转入微妙阶段 - 凤凰网
-- 男子要给结婚的朋友随礼20000元，民警一听脸色大变：绝交吧 - 凤凰网
-- 镇上唯一KTV像进入居民家里，当事人称镇上唯一KTV30元1小时：该有的都有，还有饮水机 - 凤凰网
-- 展昭也有自己的护卫 明星何家劲喜提2027款纵横G700 - 凤凰网
-- 几毛钱的青椒，经过改造之后身价翻了几十倍 - 凤凰网
-- 伊朗实施分区限电 总统呼吁节约能源 - 凤凰网
-- 俄空袭从凌晨炸到晚上，乌多城市多变电站被炸，长期断电成常态 - 凤凰网
-- 柬老缅越合作机制第12届峰会河内召开 - 凤凰网
-- 这是老人守候了半生才盼到的美食——臭猪肉 - 凤凰网
-- 这是争议很大的一种美食，外地人不敢轻易尝试 - 凤凰网
+- 新一届云南省委领导班子亮相
+- 直击西班牙大选投票现场：极右翼政党或成为“造王者”
+- 废除“非核家园”获743万人力挺！外媒：台湾地区迎核能政策转折
+- 西班牙大选开启投票！桑切斯支持率上升，左翼能否翻盘？
+- 胡塞武装称沙特联军袭击也门荷台达省港口
+- 亲信深陷政治资金丑闻后，高市也“栽”在了钱上
+- 湖北就丹水河受污染情况成立联合调查组
+- 湖北丹水河气味刺鼻，鱼虾成片死亡！记者取样遭阻拦
+- 美国一司机遭乘客被勒住脖颈并开车碾压，嫌疑人作案动机令人咋舌
+- 在华任职经历引关注，韩国情报首长被提名人首次回应
+- 卓下陈上？陈其迈脸书头像换“大麦克风”，是否接“阁揆”引联想
+- 美国企业打造基因编辑军犬，把日本防卫大臣逼出来表态了
+- “东方夏威夷”，被摘牌了
+- 中国泳协回应“徐嘉余王冰冰结婚、汪顺结婚等传闻”：这场八卦闹剧当休矣
+- 热搜第一！韩国女主播直播时iPhone Duo当场爆屏漏液
+- 民众党党主席改选接力登场，台媒评估黄国昌连任应无困难
+- 直-20F、空警-500A、歼-16D，今天都到珠海了
+- 狂抄百度百科，省作协副主席底裤丢了
+- 沈伯洋落败很正常？吴子嘉：就是个“小丑”
+- 娃哈哈重要生产基地，被曝“多条生产线停工”
 
-## 财新网 (4 条)
+## 财新网 (6 条)
+- 太平洋小岛国正经历怎样的气候“生存危机”｜亲历
+- 分析｜西班牙提前举行议会选举 首相桑切斯能否守住欧洲左翼关键堡垒？
 - 人事观察｜换届前补缺 北京、重庆、山东党政高层同日迎新人
 - 犹豫的中间地带｜观展
 - 财新闻｜有监测记录以来最强，超强厄尔尼诺影响正加强
 - 在汉语的迁移中，严肃中文写作正面临着失语｜热点
 
-## 央视网 (10 条)
+## 央视网 (13 条)
 - 大熊猫“冉冉”抵达比利时 - 央视网
-- 小屏幕引来打卡客流 文旅短剧“解锁”消费新流量 - 央视网
-- 从外国人“扫货”行李箱看中国制造价值链向中高端提升 - 央视网
+- 理响津门 城暖万家｜ 半小时城际共生 - 央视网
 - 贵州威宁：草海观鸥热 带火冬日旅游经济 - 央视网
 - 田野欢歌·非遗启新声 - 央视网
-- 农业农村部：加强小麦冬春田管 全力夯实明年夏粮生产基础 - 央视网
+- 长征六号丙遥三运载火箭发射成功 - 央视网
+- 巴基斯坦航天员顺利完成天地通话 巴民众期盼英雄凯旋 - 央视网
+- 美方被曝正施压以色列落实加沙停火协议 - 央视网
 - 奋斗、幸福、友谊 3名航天员将携神秘“天宫土特产”返回 - 央视网
-- 80%！透过数据看脑卒中防治“百万减残工程”成效 切实让群众健康有“医”靠 - 央视网
+- 大额存单新规来了！起存门槛降到10万元 对普通人存钱有啥影响？ - 央视网
 - 日本前首相鸠山由纪夫：日本不应忘记历史、重蹈覆辙 - 央视网
-- 妇好鸮尊亮相殷墟博物馆特展 - 央视网
+- 京津沪渝创新人才培养年会在天津举行 - 央视网
+- 通过外国观众视角看高交会上的新鲜事 - 央视网
+- 80%！透过数据看脑卒中防治“百万减残工程”成效 切实让群众健康有“医”靠 - 央视网
 
-## BBC (10 条)
-- Israeli leadership rivals to hold critical talks to break election deadlock
+## BBC (14 条)
+- Israeli leadership rivals hold talks to break election deadlock
 - 'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war
+- Spaniards vote in general election with PM Sanchez in tight race
 - Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty
 - Google halts 'illegal construction' of Belgian AI data centre
-- Argentina's bid to stop Falklands oil drilling rejected
 - Dozens killed in Myanmar military strikes on wedding venue and school
 - Macy's Thanksgiving Day Parade returns for 100th year after historic postponement
+- Argentina's bid to stop Falklands oil drilling rejected
 - Costa Rica bars UN Special Rapporteur from entering country for award
+- Why Spain's election is so important
 - Watch: Flight aborts landing at LAX due to earthquake
+- Can Kenya's rising political star turn popularity into a presidential bid?
+- Reform or tearing up a promise? The row over the Irish 'triple lock' explained
 - A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested
 
 ## Reuters (3 条)
-- At risk of losing power, Netanyahu makes unity appeal to rival Eisenkot - Reuters
 - Spain heads to polls with far right in sight of power - Reuters
-- Cyberattack on SAT administrator College Board exposed user data, organization says - Reuters
+- At risk of losing power, Netanyahu makes unity appeal to rival Eisenkot - Reuters
+- Bulls come back from 17 down to top Pacers for third straight win - Reuters
 
-## NYTimes (8 条)
+## NYTimes (14 条)
+- Record Gold Prices Are Fueling Deadly Disease Outbreaks
+- Spain’s Far Right Could Break Through in Elections on Sunday: What to Know
+- Afrikaners Cry Foul Over White Supremacy Accusations
+- It Took Her Years to Land a Government Job in India. Then It Got Canceled.
+- Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?
 - Netanyahu, Under Pressure, Offers Rival Lead in Unity Government
 - Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror
 - Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond
 - Violent Protests in Albania: What to Know
-- Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says
 - Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say
+- How Demand for Gold Is Fueling Tuberculosis
+- Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says
 - Why Russia Is Erasing Stalin’s Crimes
 - Lured by High Salaries, Some Brazilians Were Duped Into Fighting for Russia
 
@@ -87,109 +116,176 @@
 - Want Cash Out of Your Home? Here Are Your Best Options
 
 ## 微博热搜 (20 条)
-- 国考难度
-- 国考
-- 来自天宫的礼物即将抵达地球
-- 国考图推好难
-- iPhoneDuo直播中爆屏
-- 国考资料分析
-- 为公考加油
-- 曝Elk加入iG
-- 爷爷从来没有把刘星当成后孙
-- 避风塘 炸味精
-- 后会友期剪辑删减争议
-- 国考图推 给刘义恒下战书
-- 霍启山娜然宣布恋情
-- 柳岩印小天感情时间线
-- 何洁曾不止一次公开吐槽李宇春
-- 天霸首次无缘G赛
-- 申论
-- 国台办回应台湾九合一选举结果
-- A股明起实施重要调整
-- 疾风劲草今日启宣
+- 申论大作文
+- iPhoneDuo直播内屏故障
+- 我国成功发射一箭四星
+- 白小纯商务
+- 干部卧底送外卖14天发现145个问题
+- 2027国考难度到底有多大
+- 多喜一家人瓜田有约
+- 古乐风华录
+- 出演忠犬八公的狗狗大黄去世
+- 中国泳协回应运动员婚讯传闻
+- JackeyLove被曝去BLG
+- 许飞厉娜关系现状
+- 女生捡十四万戒指归还后酬谢纠纷
+- 香港餐饮现状让人唏嘘
+- 席瑞为白小纯发声
+- 王一博被海底捞了
+- 芒果新综艺妹妹拟邀名单
+- 法国某机场野蛮卸行李画面曝光
+- 谢娜cue张杰演唱会
+- 女子在元宝街被元宝绊倒认为有隐患
+
+## 知乎热榜 (20 条)
+- 自然界有哪些动物的食性非常单一，只吃一两种动植物的？
+- 为何一些欧洲城堡喜欢建筑在悬崖峭壁等险峻的地方？
+- 1MB其实是一个很大的存储单位，那么它的存储容量究竟有多大？
+- 为什么商朝有大量甲骨文，更早的夏朝却没有发现同时期的成熟文字？
+- 氮气是惰性气体，为什么大豆等植物能够通过固氮作用将氮气转化为土壤中的养分？
+- 中国古代城市的城墙内一定是填满建筑的「建成区」吗？
+- 汉字简化的过程中，为何很多汉字的部首被用「又」字和叉代替？
+- 人类现有技术能够建造深度达到1000米的水库么?
+- 能不能说一个「就是为了这点醋，才包了这顿饺子」的典型事例？
+- 想看看大家用Vibe Coding做了什么好玩的东西？
+- 大运河江南段为何不直接取道太湖而要围着太湖绕个大弯？
+- 瞎扯 · 如何正确地吐槽
+- 鸟类能尝出果实的甜味吗？
+- 为什么龟没有完全抢占鳖的生态位、淘汰掉鳖？
+- 现代人能吃得惯古代普通老百姓家里的菜吗？
+- 瞎扯 · 如何正确地吐槽
+- 古代镖师走镖，为何区区十几人，却让胆大妄为的土匪不敢抢劫呢？
+- 为什么物理世界运行刚好就是那些简单的公式？
+- 阿拉伯式建筑的那个葱头是怎么流行起来的？
+- 瞎扯 · 如何正确地吐槽
 
 ## B站热门 (20 条)
-- “有些缘分命中注定”
-- 狗熊岭决战
-- “江 南 负 佳 车”
+- 羊的驯化：如何同时征服人类的胃和虚荣心？
+- 我不仅用了屏障，还修改了Minecraft
+- 我最后问一遍，这照片是你吗？
 - 【独家】牧神记 第111集 神船
-- 7秒半的视频做1年？陶阿狗君的幕后有多离谱？
-- vibe知识大赏：人体战争01——甲流保卫战
-- 《不会上路么学上路》休赛期珍贵录像
-- 根本没有这样的干员
+- 影史第三！最强超英片！万字解析《蜘蛛侠4》！
+- deepseek翻唱《One Last Kiss》感谢大肥鱼来到我的世界【AI MV大赛】
+- 地牢酒馆-36《夯克的新房间与酒桌游戏》
 - 当主角过于无敌时，如何制造戏剧张力？【叙事解析/罗小黑/芙莉莲】
-- 受过伤的树木，是好不了的
-- 巨鳄生吞NPC？GTA6中把鳄鱼运到市中心到底多费劲！
-- 《绝区零》挽昼EP | Triple Threat
-- 这下琳奈可惨了
-- 【传奇耐熬王】百日传奇💪荒野牛王🔪精讲罗兰百日生存....
-- 《顶蜂作案》
+- 《谁家？》
+- 【TF家族练习生】《第肆象限》演唱会纪录片EP04「相遇」
 - 【漫士】所以，到底啥是黎曼猜想？怎么解决的？
-- 《爱的缄默法则》首曝PV丨归来
-- 🐧当你没写作业却碰上老师突击检查Big like：
-- 无期迷途丨三体 联动主题活动——「群星终将应答」
-- 【海洋奇缘：启航】不谈恋爱只谈冒险！
+- “有些缘分命中注定”
+- 【传奇耐熬王】百日传奇💪荒野牛王🔪精讲罗兰百日生存....
+- 7秒半的视频做1年？陶阿狗君的幕后有多离谱？
+- 大小姐驾到《千问GO》！
+- 【小白必看】一口气搞懂：AI到底怎么帮你做自媒体！
+- 星临者，一起来探寻这世间的因缘吧！
+- 灭霸这个臭校尉，打个三国杀口糊一整把
+- 「第一人称」真实的《狮驼岭》有多恐怖？【AI全民制作人】
+- 饥饿站台
 
 ## 抖音热搜 (20 条)
+- 湘超半决赛长沙vs永州
+- 火箭131:93大胜76人
+- 高交会意向成交额超1750亿元
 - 曼联主场0:4不敌布伦特福德
-- 跟着恩利逛吃沈阳找回童年记忆
-- 我国智慧农业应用场景加速拓展
-- 2026年成都混团抽签结果
-- 男篮世预赛对阵黎巴嫩名单出炉
-- 冬天来一口榴莲炒冰夯爆了
-- 巴方官员同巴基斯坦航天员通话
-- 杨瀚森确诊左脚踝高位扭伤
-- 3名航天员将携神秘礼物返回地球
+- 比玩捏捏更过瘾的是自己做捏捏
 - 国考公共科目笔试今天开考
-- 国台办回应台湾“九合一”选举结果
-- 边伯贤澳门见面会唱了女孩
-- 绵竹辟谣“多次违停也要去烤肉店”
-- 余秀华现身许飞杭州演唱会
+- 神舟二十三号返回在即救护队备勤
+- 和伍六七一起守护小鸡岛
+- 第五人格新角色技能公开
+- 直20F首次公开亮相
+- 大吉大利S9总冠军321战队
+- “氨糖”是治关节炎“神药”吗
+- 杨瀚森确诊左脚踝高位扭伤
 - 王子异现身蔡徐坤香港演唱会
-- 独牙200万柯秉中夺冠
-- 张水华获2026仙马女子半马冠军
-- 中国女足3:0战胜泰国
+- 男篮世预赛对阵黎巴嫩名单出炉
+- LVG第二阶段两连败
+- A股重要调整明起实施
 - 广东连无人机表演都是烧鹅
-- 我担的KissMySoul甜到我心里了
+- 张杰武汉演唱会
+- 空警-500A预警机抵达珠海
 
 ## 雪球热帖 (20 条)
-- Goldman Sachs ETF Trust前十大重仓股占比21.4251%，第一大重仓股为Somnigroup International Inc. ORD - 新浪财经
-- 瑞士股市ETF前十大重仓股占比65.1247%，第一大重仓股为Roche Holding AG - 新浪财经
-- XLVI前十大重仓股占比100.4447%，第一大重仓股为State Street Health Care Select Sector SPDR ETFA - 新浪财经
-- OVF前十大重仓股占比99.0785%，第一大重仓股为iShares Core MSCI EAFE ETF - 新浪财经
+- 湘财股份(600095)_公司公告_湘财股份：关于收到上海证券交易所《关于终止对湘财股份有限公司换股吸收合并上海大智慧股份有限公司并募集配套资金暨关联交易审核的决定》的公告新浪财经 - 新浪网
+- 大智慧(601519)_公司公告_大智慧：关于收到上海证券交易所《关于终止对湘财股份有限公司换股吸收合并上海大智慧股份有限公司并募集配套资金暨关联交易审核的决定》的公告新浪财经 - 新浪网
 - 今日期货市场重要快讯汇总｜2026年11月29日 - 新浪财经
-- 标普500指数ETF-ProShares三倍做多前十大重仓股占比59.3677%，第一大重仓股为ProShares GENIUS Money Market - 新浪财经
-- Strategy Shares Nasdaq 7HANDL Index ETF前十大重仓股占比78.2797%，第一大重仓股为Schwab US Aggregate Bond ETFA - 新浪财经
-- SPDR S&P 600 Small Cap Value ETF前十大重仓股占比8.9645%，第一大重仓股为PAYCOM SOFTWARE INC COM - 新浪财经
-- MHIP前十大重仓股占比60.2538%，第一大重仓股为United States of America (Government) 0% 18-FEB-2027 - 新浪财经
-- WCAP前十大重仓股占比50.6329%，第一大重仓股为谷歌A类股 - 新浪财经
-- 美航天国防ETF前十大重仓股占比77.288%，第一大重仓股为GE航空航天 - 新浪财经
-- XLII前十大重仓股占比100.5197%，第一大重仓股为State Street Industrial Select Sector SPDR ETFA - 新浪财经
-- Vanguard U.S. Momentum Factor ETF前十大重仓股占比8.5748%，第一大重仓股为菲利普66 - 新浪财经
-- NELS前十大重仓股占比37.9825%，第一大重仓股为苹果 - 新浪财经
-- USAA ETF Trust前十大重仓股占比12.183%，第一大重仓股为TISCO Financial Group PCL ORD - 新浪财经
-- Spotify Technology S.A.2026财年第3季度营收49.69亿美元，同比增长16.32% - 新浪财经
-- SPDR S&P 500 Growth ETF前十大重仓股占比58.8988%，第一大重仓股为微软 - 新浪财经
-- FORMIDABLE FORTRESS ETF前十大重仓股占比41.98%，第一大重仓股为微软 - 新浪财经
-- SPDR可选消费品ETF前十大重仓股占比67.9321%，第一大重仓股为亚马逊 - 新浪财经
-- 高盛 ActiveBeta美国大盘股 ETF前十大重仓股占比35.0348%，第一大重仓股为苹果 - 新浪财经
+- 格拉德斯通资本获分析师看好，平均目标价较现价有22.24%上涨空间 - 新浪财经
+- 分析师整体看好谷歌，多数机构给予买入评级 - 新浪财经
+- 分析师整体看好特斯拉，多数机构给予买入评级 - 新浪财经
+- 多数分析师看多Evolent Health目标价显示有较明显上涨空间 - 新浪财经
+- 多数分析师看多谷歌目标价显示有较明显上涨空间 - 新浪财经
+- 分析师整体看好GRSD，多数机构给予买入评级 - 新浪财经
+- 分析师整体看好世纪赌场，多数机构给予买入评级 - 新浪财经
+- 多数分析师看多世纪赌场目标价显示有较明显上涨空间 - 新浪财经
+- 谷歌获分析师看好，平均目标价较现价有44.49%上涨空间 - 新浪财经
+- 格拉德斯通资本获6家机构覆盖 分析师平均目标价22.33美元 - 新浪财经
+- 谷歌获15家机构覆盖 分析师平均目标价393.64美元 - 新浪财经
+- 新铝时代 - 新浪网
+- 礼来、亚马逊、万事达卡因何领衔美国最具创新力大型企业榜单 - 新浪财经
+- 慧博云通(301316)_公司公告_慧博云通：容诚会计师事务所(特殊普通合伙)关于慧博云通科技股份有限公司发行股份购买资产并募集配套资金申请的审核中心意见落实函有关财务会计问题的专项说明新浪财经 - 新浪网
+- 新锐汇聚南山，屏前决出电竞双雄 - 新浪财经
+- Coinbase在博客文章中评论人工智能和密码学，称尚未有区块链签名被实际破解的演示，认为目前没有构成直接威胁的人工智能突破。 - 新浪财经
+- 南京建邺城管开展重点商业街区“门前三包”专项整治 - 新浪财经
 
-## 36氪 (12 条)
-- 张朝阳：有点庆幸搜狐没做大模型，集中资源在社交领域
-- Claude 被指刻意破坏用户 AI 研究工作，Anthropic 回应属过度谨慎并非蓄意干扰
-- A股重要调整 明起实施
-- 谷歌被勒令停止在比利时建设数据中心
-- 中国物流与采购联合会：物流行业平台化转型意愿较为明显
-- 江西下达15.2亿元促进高质量发展激励资金
-- 韩国金融机构周日磋商股市稳定基金细则 规模有望扩至20万亿韩元
-- 新疆油田天然气日产突破1700万立方米 创历史新高
-- 美国大学理事会系统遭网络攻击 部分用户信息泄露
-- 斯科特·阿伦森：AI实验室可能掌握重大密码分析突破，P≠NP证明或已不再遥远
-- 河南省首个“量超智融合计算系统”上线国家超算互联网
-- 国常会定调后，资本市场持续回暖有望获支撑
+## 36氪 (20 条)
+- 湘财股份：上交所终止审核公司换股吸收合并大智慧事项
+- 融资保证金比例降至80%明起施行 各证券公司已做好准备
+- 安德利：JIANGQI HE辞任副总裁
+- 大众汽车指控印度税务部门选择性执法，称奔驰、宝马等竞争对手也适用低关税进口零部件
+- 奥拓电子：首次回购股份23万股，成交金额107.43万元
+- 振华股份：取得不超1.8亿元股票回购专项贷款承诺函
+- 万丰股份：拟以2500万元-5000万元回购公司股份
+- 摩尔线程：拟5亿元至10亿元回购公司股份
+- *ST瑞茂：收到证监会立案告知书
+- 报告：前三季度国内城市NOA搭载量达288.79万辆，第三方供应商占比超五成
+- 上海口岸出入境人员数量突破4000万人次
+- 腾讯明日将发布AI原生语音助手Chatterfly
+- SK海力士员工人均全年奖金或近400万元
+- 月之暗面开发者关系负责人自曝离职，曾穿DeepSeek“鲸鱼娘”服公开亮相
+- 今年以来厦门口岸出入境旅客量突破600万人次
+- 赣江至赣南1000千伏交流输变电工程开工建设 总投资超72亿元
+- “一带一路”能源合作伙伴关系合作网络智库和“人工智能+能源”工作组正式成立
+- 第四届“一带一路”能源部长会议发布《发展中国家能源绿色低碳转型与安全韧性蓝皮书》
+- OpenAI正式反诉苹果 指控其获取未发布硬件机密、施压供应商限制合作
+- 长征六号丙遥三运载火箭发射成功
 
-## 虎嗅 (1 条)
-- 校门口纸质短剧引发家长担忧，Topps《Mars Attacks!》卡牌争议跨越六十年 - 虎嗅网
+## 虎嗅 (20 条)
+- 短剧到底有没有冲击游戏行业？
+- 大奇迹日暴力反弹，持续性如何？
+- 有一个事儿我一直没想好，想听听你们的意见
+- AI时代的十种破局模式
+- 泡沫将破？融资是救心丸or毒药？
+- 短视是一种时差——拆得开流水线，拆不开人心：一代代工企业负责人的因果困境
+- Claude 戒掉了99% 的破折号，人类却开始染上“AI 味”
+- 具身融资：逃离整机，挤向两端
+- 上海街超：让生活在大都市的人，都能找到自己的主队
+- 周末两条刷屏内容都关于Anthropic，人类工作终结：AI 股神的50条暴论，冯骥的全民分红
+- 财富管理业务能改善银行负债吗？
+- 《后会友期》带火纯稚，电竞圈争抢女粉
+- Mark to Swap：金融老登们的2008肌肉记忆又发作了
+- 便利店之王的补课：从卖烟到卖饭
+- BBA：慌啥子，慢慢来
+- 护理机器人首次独立把“老人”抱上轮椅，2030年还能换尿布，赛博养老有着落了？
+- 我问了6个模型周一市场会如何走，体会到了曹公之愁
+- 6折具身老股，没人接
+- 爆仓的“AI股神”写了一封167页的长信：信仰不变，向天再借一年
+- 境外理财不香了，外贸商忙结汇
 
-## GitHub Trending (1 条)
-- Heretic Developer Archives GitHub Repository - Wisevoter
+## 少数派 (1 条)
+- ArcZip：更关心「下一步」的解压工具
+
+## GitHub Trending (16 条)
+- elementalsouls/Claude-BugHunter
+- obra/superpowers
+- HKUDS/CLI-Anything
+- jingyaogong/minimind
+- cursor/plugins
+- firecrawl/firecrawl
+- nginx/nginx
+- openvinotoolkit/openvino
+- cathrynlavery/diagram-design
+- mvanhorn/last30days-skill
+- google-labs-code/stitch-skills
+- mjmirza/app-store-compliance
+- Tracer-Cloud/opensre
+- toeverything/AFFiNE
+- XiaoYouChR/Ghost-Downloader-3
+- zhouxiaoka/autoclip
