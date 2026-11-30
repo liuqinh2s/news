@@ -1,120 +1,152 @@
-# 2026-11-30 原始新闻标题 (239 条)
+# 2026-11-30 原始新闻标题 (289 条)
 
-## 澎湃新闻 (18 条)
+## 澎湃新闻 (20 条)
+- 马上评｜“信息撮合”成了盗窃帮凶？货拉拉不能装糊涂 - ThePaper.cn
+- 澎湃思想周报丨“碾压式胜出”与被算法打分的脸；心智的能量基础 - ThePaper.cn
 - 2026年度中华书局上海聚珍十佳图书揭晓 - ThePaper.cn
 - 大学应有的模样｜大学要教学生怎么使用AI算力 - ThePaper.cn
-- 一周展讯｜八怪回响，海上观潮 - ThePaper.cn
-- 狄更斯笔下的污浊集市被改造为伦敦博物馆：向街道敞开，营业至深夜 - ThePaper.cn
+- 100位作家在京郊的100个村庄里看到了什么 - ThePaper.cn
+- 匡言正语 | “激奋”“激愤”勿相混 - ThePaper.cn
 - 全年奖金突然被曝！人均奖金或达391万元！ - ThePaper.cn
-- 男演员自曝：2000元片酬，遭拖欠5个月 - ThePaper.cn
+- 商务部：自2026年12月1日起对原产于日本、美国、韩国和马来西亚的进口聚苯硫醚继续征收反倾销税，实施期限为5年 - ThePaper.cn
+- 一场被告未到场的庭审，一份不缺席的判决 - ThePaper.cn
+- 省法院刑一庭到德惠法院调研指导，助力刑事审判工作脱薄提质 - ThePaper.cn
+- ST沐邦复牌后“一字”涨停！天圣制药“摘帽”后“五连板” - ThePaper.cn
 - 刚刚 | 着陆了！欢迎返回！ - ThePaper.cn
-- 西班牙大选改写政治格局：首相桑切斯承认败选，极右翼政党或首次入阁 - ThePaper.cn
-- 马斯克抛出“百万倍市值”设想，SpaceX与特斯拉合并提速 - ThePaper.cn
-- 文小刚：第一次见威滕听不懂，几天后才发现他回答了我的问题 - ThePaper.cn
-- 顶级物理学家怎么学新知识？文小刚分享“零碎学习法” - ThePaper.cn
-- 黄金，突变！ - ThePaper.cn
-- 刚刚 | 黄金、油价，集体上涨！ - ThePaper.cn
-- 30条踏青出游安全隐患 幸好提前刷到 - ThePaper.cn
-- 浅表性胃炎，反酸打嗝，马上停止这3个行为，别拖严重了 - ThePaper.cn
-- 成功分离！即将返回地球！ - ThePaper.cn
-- 航天员张志远、黎家盈、穆罕默德·齐尚·阿里即将返回地球 - ThePaper.cn
-- 卖校服被索赔1400万，巴宝莉的商标维权有多猛？ - ThePaper.cn
+- 男演员自曝：2000元片酬，遭拖欠5个月 - ThePaper.cn
+- 关注 | “701小孩替人挡灾” ，最新进展！ - ThePaper.cn
+- “2026中国企业500强”出炉！日照一企业上榜！ - ThePaper.cn
+- 正宗赣南脐橙！点这里购买→ - ThePaper.cn
+- 老年人越瘦越好？这是谣传，盲目追求“老来瘦”暗藏健康危机 - ThePaper.cn
+- 延边一景区一街区入围省级文旅名单 - ThePaper.cn
+- 巧克力可能要涨价了，全球糖价连涨4个月，较去年同期高出近30% - ThePaper.cn
+- 缅甸曼德勒一客车坠入山谷，22 死 14 伤，车上多为学校师生 - ThePaper.cn
+
+## 南方周末 (3 条)
+- “太空出差”189天，中国香港航天员黎家盈回家了
+- 明明买了“保险”还要赔钱，千亿租车市场的隐秘规则
+- “状元”自首、学霸身亡，韩国掀起反AI作弊风暴
 
 ## 凤凰网 (20 条)
-- 31名工人苯中毒24年后：难解的工伤认定困局
-- 延长赛！台中民代补选考验蓝白
-- 金价接近腰斩，脱离基本面的狂欢终会散场
-- 关于核潜艇，日本连发危险信号
-- 短剧演员回应遭欠薪5个月：受AI冲击兼职跑外卖
-- 人民网：“Human省”论文一路过关，问题不只在作者
-- 内塔尼亚胡与艾森科特举行组阁会谈，以媒：会谈持续两小时，分歧巨大
-- 中央批准：孙志洋任湖北省委常委和武汉市委书记
-- 逃离应试到英国卷私校，4岁女孩参加7场面试
-- 金正恩访问近卫第一空军师飞行基地，观摩示威飞行，爱女金主爱随行
-- 煮蛋也能发论文？全网“最懂鸡蛋”的出现了，不服来战
-- 中缅跨国半程马拉松开启报名，官方确认安全有保障：选手均须佩戴GPS定位器
-- 美称摧毁伊朗伊斯兰革命卫队无人水面艇
-- AI短剧狂飙：有人规模化量产赌爆款，有人半年磨1部做精品，谁能被看见？
-- 黎家盈创下中国女性航天员在轨最长纪录，将进行6个月疗养
-- 2700元即可搞垮一家店铺，拿什么捆住恶意差评的“黑手”？
-- 伊朗最高领袖下令：大刀阔斧改革情报系统
-- 俄总统助理：从德国外长口中听到此类言论，非常反常
-- 多放3天秋假，酒店业红利来了，压力也来了
-- 金饰克价涨回1100元
+- 贡献大的企业，就有排污特权？
+- 西班牙首相桑切斯辞去工人社会党总书记职务
+- 陕西一高校多名学生因呕吐、腹泻就医，校方：放假两周
+- 对中国设下重重限制后，欧洲汽车产业仍然难度寒冬
+- 氪金小游戏，硬控中年人
+- 网传“重庆放3天雪假”不实（2026·11·30）
+- 乘客花23576元买机票，几分钟后退款被扣费1万元
+- 法国前总统萨科齐或再次锒铛入狱
+- 国家铁路局、工信部、国家能源局等，联合印发重要意见
+- 审判开庭，杜特尔特用英语回答：我不认罪
+- 山姆开始“卖奶茶”，9.9元一杯，目前仅在广州、上海上线
+- 伊朗：最高层明确阐明，不会向其他国家转移浓缩核材料
+- 虾农反映污染被说“贡献不如园区大”，账不能这么算
+- 近5000万饮水工程建而不用，地方好意思自夸
+- 全球铜价飙升，日本神社屋顶200公斤青铜瓦片被偷走
+- 单抗集采迈出重要一步，品种遴选如何把关？
+- 伊朗：缴获的“星链”设备属合法战利品，伊方有权决定如何使用
+- 人物丨几乎不会说英语，两次赢得大选：有望执掌西班牙的费霍是谁？
+- 史上最贵的iPhone，为何经不住一折？日媒把它拆开了
+- 伊朗高层：万斯被特朗普边缘化了，我不知道要不要回他的信
 
-## 财新网 (19 条)
-- 美国中期选举与制度性纠偏
-- 能源内参｜中国SAF出口欧盟遭贸易调查 生物燃料争端再升级；印尼“镍王”涉嫌洗钱 检方查获巨额现金及近38公斤黄金
-- 美国韧性被重新定价，强美元尚未退场
-- 人事观察｜新一届福建省委常委 四分之三曾是“京官”
-- 11月统计局制造业PMI微升至49.4 原材料购进价格结束16连涨
-- 当国产创新药撞上院长们的经营底线（二）
-- 海湾石油出口回升，竞争转向交付
-- 高发癌症变了！癌症从“感染型”向“生活型”转变｜健保
-- 香港财政司长陈茂波：开放多元，合作创新的基因
-- 基因检测如何支持孕前检查？｜健保
-- 高盛预计2027年经济不确定性增加 AI影响股市、就业等多方面
-- 【市场动态】德国劳资协议为梅赛德斯延长工时打开大门
-- 五家中资银行G-SIBs档位不变 年内TLAC债券已发行4760亿元
-- 颇具诗意的中土食蟹之风｜饮食
-- 今日开盘：沪指报3600.54点 跌幅0.16%
-- AI的金融脆弱性：六维评估
-- 财新闻｜张明敏香港首办个人演唱会，唱响《我的中国心》
-- 金正恩将对中国进行国事访问
-- 【市场动态】商场冷清、预算缩水 美国“黑色星期五”开局平淡
+## 财新网 (18 条)
+- 中国产商品入欧逃税案开庭 涉案团伙涉嫌勾结希腊海关官员
+- 人事观察｜云南省委换届 11人为交流干部
+- 职能边界与利益冲突治理：《金融法》草案二审稿观察
+- 刚果（金）埃博拉疫情已致逾6000人死亡 疫情蔓延速度空前
+- 又到“黑五”购物季，美国消费底色如何
+- 【权益周观察】国常会稳市A股开启大反攻 机构称趋势反转仍需验证
+- 刘世锦：绿色经济贡献近两成GDP增量 有必要保持较快增速
+- 观势｜英伟达暂停东南亚供货 AI服务器及数据中心建设失速
+- 霍尔木兹海峡通行受阻 迪拜加快布局替代运输通道
+- 全球债券收益率“高企”为何不会威胁股票
+- 陈燕妮：去看一眼广州｜城市
+- 人事观察｜羊城到江城 “一汽人”孙志洋履新武汉市委书记
+- 非银同业存款定价“换锚”预期增强 利率如何调整？
+- 承压前行，稳中蓄势｜2027年中国经济展望
+- 【今日盘面】延续上周五风格 A股科技成长板块领涨
+- 魔镜 ELIZA｜AI 历史⑦
+- 美国商业银行风险事件再现，影响几何
+- 【霍尔木兹周报】言语交锋加剧 美伊博弈仍陷高位僵持
 
-## 央视网 (14 条)
+## 央视网 (19 条)
+- AI漫游 和美新疆丨穿越千年，天山月下遇少年（第四集） - 央视网
+- 传世书院 | 白鹿洞书院 明伦立规 - 央视网
+- 12月起，这些新规将影响你我生活！ - 央视网
+- 巴基斯坦总统祝贺神舟载人飞船安全返回 - 央视网
 - 看好中国发展 外企持续加码布局中国市场 - 央视网
-- 超强厄尔尼诺来了 将给我国带来哪些影响？ - 央视网
-- 拉特群岛发生7.4级地震 震源深度10千米 - 央视网
-- 拉特群岛7.4级地震或引发局地海啸 不会对我国沿岸造成影响 - 央视网
-- 合蚌高铁动态检测试验时速达385公里 - 央视网
-- 2027年度国考公共科目笔试举行 270.4万人参加 - 央视网
 - 非遗大会首落中国 千年技艺如何“活”在当下？ - 央视网
+- 四川宜宾市长宁县发生3.4级地震，震源深度5千米 - 央视网
+- 新雪季拉开帷幕 八方雪友同赴 “冰雪之约” - 央视网
+- 外交部：台湾是中国的一个省，没有什么“总统选举” - 央视网
+- 超强厄尔尼诺来了 将给我国带来哪些影响？ - 央视网
+- 物流网建设全面推进 物流基础设施向“成链成网”转型升级 - 央视网
+- 佩斯科夫：就乌克兰问题与欧洲国家开展谈判 俄持开放态度 - 央视网
+- 搭乘神舟二十三号载人飞船返回的3名航天员平安抵京 - 央视网
 - 刚果（金）本轮埃博拉疫情死亡病例超6000例 - 央视网
 - 西班牙人民党宣布赢得议会选举 - 央视网
-- 物流网建设全面推进 物流基础设施向“成链成网”转型升级 - 央视网
+- “欧佩克+”主要产油国呼吁确保能源供应安全 - 央视网
+- 利库德集团否认内塔尼亚胡向埃森科特提议轮流执政 - 央视网
 - 广西柳州：今年已立案涉鸟刑事案件81起 抓获107人 - 央视网
 - 北京今日北风劲吹阵风可达6级 最高气温将升至15℃ - 央视网
-- 利库德集团否认内塔尼亚胡向埃森科特提议轮流执政 - 央视网
-- 日本拟重新定义“老年人” 或将门槛提升至70岁 - 央视网
 
-## BBC (8 条)
-- Watch: Spain's far right celebrates as it eyes role in power for first time in 51 years
-- North Korean barbecue boom points to cash influx from war and cyber-crime
+## BBC (19 条)
 - Kim Jong Un to visit China, says state media
-- What you need to know about Rodrigo Duterte’s historic ICC trial
+- More than 100 aftershocks so far recorded after Los Angeles earthquake
+- Chile arrests 14 French athletes for allegedly desecrating archaeological site
+- Musetti leads Italy to fourth straight Davis Cup
 - About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say
+- Brazil legend Neymar passes 500 career goals
+- Powerful Alaska earthquake prompts brief tsunami warning
 - Harry Styles fan injured after falling from balcony at concert
+- Blaze at Hong Kong warehouse triggers probe and inspections
 - Houthis say they targeted Saudi gas facilities and port of Jeddah
+- Will Kim Jong Un's visit to China set up Trump meeting?
+- Spain's far right eyeing role in power for first time in 51 years
+- What you need to know about Rodrigo Duterte’s historic ICC trial
+- Spain's conservatives celebrate win, but can they reach deal to govern with Vox?
+- Did Nvidia's boss threaten national security? Questions Jensen Huang must answer
+- BBQ restaurants are a sign of new wealth in North Korea - but where is the money from?
 - 'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings
+- Sandpapergate: Can ball-tracking stats tell us what happened and when?
+- Flop or fly? How did rugby union's Nations Championship fare in debut year?
 
-## Reuters (9 条)
-- Spain shifts right as PP wins election and Vox emerges as kingmaker – as it happened - Reuters
-- Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says - Reuters
-- Kremlin says Europe hindering Ukraine peace prospects - Reuters
-- North Korea's Kim to visit China as ties deepen, Trump speculation grows - Reuters
-- Israel's Eisenkot plays down unity government option after meeting Netanyahu - Reuters
+## Reuters (13 条)
+- Oil gains but heads for first monthly loss since June on Middle East exports - Reuters
 - What happens now after Spain's general election? - Reuters
+- Spain shifts right as PP wins election and Vox emerges as kingmaker – as it happened - Reuters
 - Europe loses its loudest left-wing leader as Spain's Sanchez defeated - Reuters
-- Iran's supreme leader orders intelligence ministry overhaul - Reuters
+- Live: Former Philippines leader Duterte goes on trial at ICC for drug war killings - Reuters
+- BOJ chief signals strong chance of December rate hike - Reuters
+- Gold loses lustre but bullish outlook remains untarnished - Reuters
+- Kenya inflation breaches top of government's target band in November - Reuters
+- Argentina soymeal premium over Brazil signals EU rules already reshaping trade - Reuters
+- Fernando Mendoza, Raiders break losing skid; Browns' Deshaun Watson injured late - Reuters
+- Rupee logs best month in eight years on foreign inflows, lower oil and RBI restraint - Reuters
 - Luka Doncic (38 points), Lakers fend off Grizzlies for latest win - Reuters
+- Taiwan’s Gigabyte traces banned Nvidia chips reportedly in China to Malaysian customer - 朝日新聞
 
-## NYTimes (14 条)
-- Pedro Sánchez Loses Re-Election in Spain to Conservatives
-- What to Know About Rodrigo Duterte’s Trial at the I.C.C.
-- Record Gold Prices Are Fueling Deadly Disease Outbreaks
-- No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End
-- Who Is Alberto Núñez Feijóo, Spain’s Presumed New Leader?
-- Trump’s Chosen Refugees Say They’re Being Mistaken for White Nationalists
+## NYTimes (20 条)
+- Beyond Resilience: How Life Goes On in Lebanon
+- Are We Closer Than We Think to World War III?
+- Spain’s Far Right Expected to Offer Clues About Joining New Government
+- The Strange Story of How Britain’s Greatest Living Explorer Disappeared
+- French Politician Convicted of Glorifying Terrorism in Social Media Post
+- With Gaza Cease-Fire Stalled, Trump Convenes Board of Peace
+- Vox Party Gains as Spain Swings Right, Testing European Politics
 - Modi’s Plan to Supersize India’s Parliament Heads to a Vote
+- A Real-Life Riff on ‘The Truman Show’ Shocks Denmark
 - North Korean Leader Kim Jong Un to Visit China
+- Pedro Sánchez Loses Re-election in Spain to Conservatives
+- Rodrigo Duterte, Former President of Philippines, Pleaded Not Guilty at His I.C.C. Trial. Here’s What to Know.
+- Record Gold Prices Are Fueling Deadly Disease Outbreaks
 - Who is Santiago Abascal, the far-right leader who could join a new conservative government?
 - Turnout reaches levels rarely seen in 50 years.
 - Saudi Warplanes and Cardamom Tea
 - Here’s the latest.
-- Spain’s Far Right Could Break Through in Elections on Sunday: What to Know
-- Spain’s Election Could Oust Sánchez, a Left-Wing Hero Abroad
+- No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End
+- Who Is Alberto Núñez Feijóo, Spain’s Presumed New Leader?
+- Trump’s Chosen Refugees Say They’re Being Mistaken for White Nationalists
 
 ## CNN (6 条)
 - 0% intro APR until 2024 is 100% insane
@@ -125,26 +157,26 @@
 - Want Cash Out of Your Home? Here Are Your Best Options
 
 ## 微博热搜 (20 条)
-- 后会友期 法令纹女王
-- 05后女大学生反向代购月入6万多
-- 神舟二十三号返回全记录
-- 李雪琴夸大众行云智行真行
-- 伊能静 我谁也不站
-- 小米海信海尔回应电视仍有开机广告
-- 建议大家要多交低熵体朋友
-- 兰大提醒勿相信不用考试拿双证
-- 又有两名国乒球员加盟德甲
-- 神23航天员带回天宫土特产
-- 巴基斯坦航天员出舱了
-- 今年是暖冬前冬冷后冬暖
-- 何洁收入言论与豪宅反差
-- 女儿拒绝顺路看外公
-- 红果AI短剧长生无忌强推
-- 段宜恩手写信宣布结婚
-- 娜然 霍启山
-- 何洁曾在美国买别墅
-- 王鹤棣曾舜晞王安宇12月进组
-- 大叔谎称在跑车实际刷抖音
+- 人类首次看见冥王星山脉
+- 一元人民币上66岁贵州女子回应
+- 用高水平法治护航新质生产力发展
+- 微博篮球之夜全阵容官宣
+- 广东接连诞生2个哪吒宝宝
+- 孙颖莎vs苏籽童
+- 拼多多6块钱的螺蛳粉如何卖出2亿袋
+- 1129i茅台年度品牌节福利
+- 经核实迪士尼捡14万戒指非剧本
+- JKL去BLG传闻引热议
+- 王者荣耀前瞻直播
+- 00后礼单送iPhone和物业费
+- 迪士尼 14万戒指
+- 王力宏李靓蕾互指对方不遵守裁定
+- 何炅 内娱12月最忙之人
+- 红果短剧女主称月收入比助理低
+- 高迪曝大美曾多次提离婚
+- 茅台回应张雪
+- 袁记云饺4773家店仅19家直营
+- 许飞不该被当男方
 
 ## 知乎热榜 (20 条)
 - 为什么哺乳动物往水里进化的有好多种，但朝天空进化的只有蝙蝠一种？
@@ -169,106 +201,128 @@
 - 古代镖师走镖，为何区区十几人，却让胆大妄为的土匪不敢抢劫呢？
 
 ## B站热门 (20 条)
-- 把宇宙对半切分，直到普朗克长度 - Quantum Slice
 - 《少女前线：蓝蝶契约》「破茧测试」PV | 锋芒之间，裂茧成蝶
-- 我真的只是在徒步而已
-- 我得到了可以变身的手环丨ARCHETYPE｜原型05
+- 《你大爷还是你大爷》【bilibili次元干杯】
+- 《绝区零》知更鸟角色展示 | 幕间飞行
+- 别惹奶奶！吴家村不养闲人！
+- 二次元浓度爆表，这是蓝色星原能做出来的顶级boss演出？完全打翻剧情前期印象，爽到爆炸！！
+- 从1:64玩到1:1，玩车人的车库都有啥？
 - 不看后悔！成都这物价疯了！
-- 羊的驯化：如何同时征服人类的胃和虚荣心？
-- 【漫士】所以，到底啥是黎曼猜想？怎么解决的？
-- 新三国up锐评神探狄仁杰29：蓝衫记案大结局！
+- 《毕业是你的谎言》
 - ⚡对 对 子 战 神 10⚡
 - 《明日方舟》干员「莫菲丝」技能展示PV
+- 把宇宙对半切分，直到普朗克长度 - Quantum Slice
+- 我真的只是在徒步而已
+- ⚡️读烂梗，笑了跳指压板⚡️
 - 学玩这首西班牙蜘蛛歌，超越1225%的西语初学者！
-- 干渴太久的土地，水滴很难渗透
+- 不要轻易将我埋葬
 - “一想到要单开族谱，这哥们的嘴角就没压下过！”
+- 几千万人在等的积气猫结局来啦~
+- 李清照 VS"所有人" | 古人开麦 Rap Battle
+- 感谢大家的陪伴，突然发首歌可能很多人不解，其实我从小就很喜欢音乐，给大伙还原下我前半生与音乐的故事，后面我会让大家看到更全面的脱缰凯（乐音汽水可听）
 - 《阿美婚礼复盘》哈哈哈哈
-- 【小白必看】一口气搞懂：AI到底怎么帮你做自媒体！
-- 【STN快报第8.5季29】露西亚和杰森的恋情热度没有瓶子结婚高
-- 《毕业是你的谎言》
-- 小球能否逃离全部圆环？
-- deepseek翻唱《One Last Kiss》感谢大肥鱼来到我的世界【AI MV大赛】
-- 地牢酒馆-36《夯克的新房间与酒桌游戏》
 
 ## 抖音热搜 (20 条)
 - 金正恩将访华
-- 巴基斯坦航天员顺利出舱
-- 神23载人飞行任务取得圆满成功
 - 中国男篮致歉
+- 同奏长三角一体化澎湃的时代交响
+- 巴基斯坦航天员顺利出舱
 - 神舟二十三号返回全记录
 - 中国男篮加时不敌黎巴嫩
-- 向鹏黄友政确认加盟德甲联赛
-- 贾冰冷面复刻
+- 桑托斯压哨上篮绝杀快船
 - 大宋舞王丝滑摇
+- 千年箜篌遇上跨国知音
 - 阿森纳2:2曼城
-- 马刺大胜凯尔特人
-- 王楚钦孙颖莎2:1胜印度组合
-- 谣言扰人心 正道定前程
-- 阿图什杯阿克苏益民队夺冠
+- 贵州茅台回应张雪了
+- 朝左边睡觉影响心脏吗
+- 简约的秋冬韩系松弛风look
+- 孙志洋任武汉市委书记
 - 神舟二十三号返回任务圆满成功
-- 摄影师拍到神舟返回绝美画面
-- 比玩捏捏更过瘾的是自己做捏捏
-- 冬日户外穿搭日记
-- 无声的回响大结局
-- 广东连无人机表演都是烧鹅
+- 3名航天员平安抵达北京
+- 王楚钦孙颖莎2:1胜印度组合
+- 王者荣耀S46赛季前瞻
+- 向鹏黄友政确认加盟德甲联赛
+- 烟火美食夯吃挑战巅峰赛
 
-## 丁香园 (1 条)
+## 豆瓣讨论 (1 条)
+- 该说不说挺牛的，能热搜第一 - Douban
+
+## 丁香园 (5 条)
+- 聚焦儿科前沿 共促专科发展｜美中宜和第一届儿科学术年会圆满举办 - 丁香园
+- 早行动 科学控糖｜辽宁方大总医院内分泌科开展联合国糖尿病日健康大讲堂 - 丁香园
+- 关注青少年脊柱健康 中医科开展脊柱侧弯专项筛查活动 - 丁香园
 - 从临床到科研，共话青白诊疗新进展 |华厦眼科第三届「楚天论坛」成功召开！ - 丁香园
+- 省级继续医学教育项目《急危重症患者镇静镇痛个体化治疗进展与探讨》在辽宁方大总医院顺利举办 - 丁香园
 
 ## 雪球热帖 (20 条)
-- 九洲集团 - 新浪网
-- 新时达 - 新浪网
-- 软件ETF国泰（515230）涨3.59%，半日成交额1.76亿元 - 新浪财经
-- 电池ETF招商（561910）涨1.86%，半日成交额8132.35万元 - 新浪财经
-- 航天ETF华安（159267）涨2.52%，半日成交额6778.05万元 - 新浪财经
-- 海得控制：关于召开2026年第一次临时股东会的通知 下载公告 - 新浪网
-- 海得控制：关于放弃参股子公司优先认购权暨关联交易的公告 下载公告 - 新浪网
-- 基本面ETF建信（159916）跌0.19%，半日成交额45.36万元 - 新浪财经
-- 上证50ETF博时（510710）涨0.12%，半日成交额715.98万元 - 新浪财经
-- 科创综指ETF天弘（589860）涨4.81%，半日成交额2133.94万元 - 新浪财经
-- 科创综指ETF兴银（589580）涨4.50%，半日成交额104.57万元 - 新浪财经
-- 科创创业人工智能ETF易方达（159140）涨2.81%，半日成交额6616.45万元 - 新浪财经
-- 粮食ETF华夏（159030）涨1.63%，半日成交额2604.06万元 - 新浪财经
-- 绿色电力ETF嘉实（159625）跌0.17%，半日成交额1337.25万元 - 新浪财经
-- 科创创业50ETF鹏华（159012）涨2.30%，半日成交额1940.83万元 - 新浪财经
-- 科创人工智能ETF国泰（589110）涨4.24%，半日成交额1070.99万元 - 新浪财经
-- 卫星ETF鹏华（563790）涨4.78%，半日成交额3474.87万元 - 新浪财经
-- 云计算ETF华夏（516630）涨5.32%，半日成交额3605.45万元 - 新浪财经
-- 电池ETF万家（159156）涨1.39%，半日成交额576.27万元 - 新浪财经
-- 180ESGETF工银（510990）涨0.50%，半日成交额388.00万元 - 新浪财经
+- 财经 - 新浪财经
+- 轻工制造行业动态报告：周报26W48：周大福、六福集团FY27H1营收稳健增长 金价下跌带来的黄金借贷收益贡献增量利润 - 新浪网
+- 华安研究丨2026年12月金股 - 新浪网
+- 聚胶股份(301283)_公司公告_聚胶股份：北京市中伦(上海)律师事务所关于中证中小投资者服务中心有限责任公司公开征集聚胶新材料股份有限公司表决权的法律意见书新浪财经 - 新浪网
+- 中新集团(601512)_公司公告_中新集团：北京市中伦(上海)律师事务所关于中证中小投资者服务中心有限责任公司公开征集中新苏州工业园区开发集团股份有限公司投票权的法律意见书新浪财经 - 新浪网
+- 中新集团：江苏益友天元律师事务所关于中新集团2026年第四次临时股东会的法律意见书 下载公告 - 新浪网
+- 聚胶股份：北京市君合(广州)律师事务所关于聚胶新材料股份有限公司2026年第二次临时股东会的法律意见书 下载公告 - 新浪网
+- 华大基因：国浩律师(深圳)事务所关于深圳华大基因股份有限公司2026年限制性股票激励计划之法律意见书 下载公告 - 新浪网
+- 白云山 - 新浪网
+- 津药药业 - 新浪网
+- 苏豪时尚 - 新浪网
+- 兴福电子：北京中伦(武汉)律师事务所关于湖北兴福电子材料股份有限公司2026年第五次临时股东会的法律意见书 下载公告 - 新浪网
+- 浩辰软件(688657)_公司公告_浩辰软件：投资者关系活动记录表(2026-005)新浪财经_新浪网 - 新浪网
+- 津药药业(600488)_公司公告_津药药业：与津药永光(河北)制药有限公司关联交易公告新浪财经_新浪网 - 新浪网
+- 金海高科 - 新浪网
+- 时代电气 - 新浪网
+- 津药药业 - 新浪网
+- 津药药业：关于与天津医药集团财务有限公司续签《金融服务协议》暨关联交易的公告 - 新浪网
+- 富春染织 - 新浪网
+- 高能时代 - 新浪网
 
 ## 36氪 (20 条)
-- 揖斐电拟投资2万亿日元用于芯片零部件生产
-- 腾讯Marvis与铭凡达成系统级预装合作，AI管家成为迷你主机出厂设置
-- 恒指午间休盘涨0.78%，恒生科技指数涨0.76%
-- 东山精密：正积极推进3.2T及以上光模块研发
-- 半日主力资金加仓电子板块，抛售有色金属板块
-- 捷佳伟创、海目星入股天合光能旗下淮安光电公司，后者增资至约37.54亿
-- 阶跃认领匿名模型HungerG，印奇透露Step 5即将正式发布
-- A股三大指数午间休盘集体上涨，半导体板块走强
-- 三大指数均涨超1%
-- 黑石据称接近以10亿美元将Shyahsin出售给CPE
-- 韩国10月外币存款七连增并创历史新高
-- 有道词典发布2026年度词汇“token”
-- 年内回购计划金额创历史新高
-- 证券基金公司积极运用互换便利工具稳市
-- MiniMax在上海成立新企业管理公司，注册资本1000万
-- 机构与中长期资金年内净买入A股近8500亿元
-- 赤峰黄金增资至约22.11亿
-- 国轩高科在六安成立新材料公司，注册资本1亿
-- 沪深两市成交额突破1万亿，较上日此时放量超4700亿
-- 紫光集团在北京成立新前沿科技公司，注册资本1000万
+- 中微公司：已耗资3.09亿元累计回购126.2万股，成交价222.768元/股-269元/股
+- 鼎阳科技：发布SDS2000XP HD系列高分辨率数字示波器新产品
+- 霸王茶姬：第三季度全球GMV达88.78亿元，净收入同比增长25.1%
+- 李强签署国务院令，公布《跨境赌博防治条例》
+- 华海诚科：股票交易异常波动，高端封装材料贡献有限
+- 第13批国家药品集采开启信息预填报工作
+- 昂瑞微：拟1亿元-1.5亿元回购公司股份，回购价不超108.64元/股
+- 机构今日买入拓维信息等27股，卖出精测电子1.83亿元
+- 新亚强：前期与投资者交流相关事项涉嫌信息披露违法违规，公司被证监会立案
+- 日媒预测今年日本自华进口额将创新高
+- 上周无新增IPO受理企业
+- 交通运输部：上周监测港口完成货物吞吐量27860.8万吨，环比增长5.06%
+- iPhone Duo遭遇小幅减产
+- 金刚光伏：签署2.48亿元算力服务订单
+- 四川成渝：控股子公司拟向中石油四川集团采购成品油，2027年交易总额预计不超13亿元
+- 国光电气：总经理解除责令候查
+- 英伟达入股的AI芯片设计企业联发科拟申请14亿美元银团贷款
+- 潞安环能：控股股东拟增持5000万元至1亿元股份
+- 当升科技：拟投资3.04亿元建设年产2000吨固态电解质项目
+- 南向资金今日净买入约53亿港元，中芯国际获买入居前
 
-## 虎嗅 (8 条)
-- 当股市遭遇流动性危机，后面会有哪些现象？ - 虎嗅网
-- 车企为何扎堆做电池? - 虎嗅网
-- 理想与宁德决裂，背后是一场什么博弈？ - 虎嗅网
-- 黄仁勋自曝出轨还能复职？特朗普为何非救不可？ - 虎嗅网
-- 平价羽绒服热销推动行业形成哑铃型市场结构 - 虎嗅网
-- 上汽前三季度自主品牌占比升至73.2%，合资销量下滑与资产减值拖累利润 - 虎嗅网
-- 国货美妆份额达57.37%背后：交易信号强而价值信号缺位，品牌力仍面临结构性错位 - 虎嗅网
-- 良品铺子控股股东股份冻结清零，7,590万股质押与3.65亿元逾期债仍未解 - 虎嗅网
+## 虎嗅 (20 条)
+- 今年国产剧头号“窝囊妻子”，气得观众连刷10部短剧缓解烧心
+- 2027年，四场关键选举，或将改写欧盟的命运
+- 跨国药企的县域大撤退
+- 谷歌最新技术曝光，为你打造专属“楚门的世界”
+- DeepSeek一夜间让大量用户失恋，背后是游戏行业的富贵？
+- 1732万次查询背后：“token”当选有道词典2026年度词汇
+- 失业白领迷上免费菜：“在大城市就是饿不死”
+- 铜价这么涨，开个废品站收破烂会是个好生意吗？
+- 内部喊话不服阿迪，Nike打算怎么赢？
+- 又一物企退货了
+- 当AI开始替消费者挑商品，品牌如何赢得它的“芳心”？
+- 收到勒索信后，我举报了京东快递
+- 过了40岁，不配住青旅？
+- 当事人开始用AI指导律师办案了
+- 结构性热度，有哪些方向和看点？
+- 我们仍处于冯骥AI社会主义初级阶段
+- 物理AI火热带飞500亿机器人配件龙头，两日大涨36%
+- 北交所一日5股30cm涨停，北证50为何暴涨
+- 别让孩子陷入“目标焦虑”，寻求意义感是一个过程而非答案
+- AI 驯化人，是不是人驯化狗的下一集？
 
-## 少数派 (2 条)
+## 少数派 (5 条)
+- 派评 | 近期值得关注的 App
+- 秋冬的甜与糯：南瓜和栗子的 13 道食谱
+- 从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？
 - 思维导图：要自己「画」，不要「读」别人的
 - 派早报：Anthropic 否认 Claude 故意破坏行为

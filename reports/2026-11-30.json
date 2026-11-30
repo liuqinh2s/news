@@ -2,83 +2,281 @@
   "date": "2026-11-30",
   "news": [
     {
-      "title": "西班牙大选右转 极右翼或入阁",
-      "summary": "西班牙11月29日举行的议会选举结果揭晓，人民党赢得最多席位，首相桑切斯承认败选。极右翼政党Vox成为组阁关键角色，可能自1975年以来首次进入联合政府，人民党领袖费霍有望出任首相。但人民党席位不足以单独执政，需与Vox谈判。桑切斯领导的工人社会党失去执政地位，被视为欧洲左翼失去最响亮的领袖。西班牙是欧元区第四大经济体，政治右转可能影响其财政、移民与能源政策取向，也将在欧盟内部削弱左翼阵营话语权。组阁谈判预计持续数周，若僵局难破，不排除重新选举。",
-      "reason": "欧洲主要经济体政治版图右转，极右翼有望51年来首次入阁，影响欧盟政策走向。",
+      "title": "西班牙大选右转 极右翼成关键",
+      "summary": "2026年11月30日，西班牙议会选举计票结果显示，人民党（PP）获胜，首相桑切斯承认败选，并宣布辞去工人社会党总书记职务。极右翼Vox党议席大幅增加，成为组阁关键力量，可能自1975年以来首次进入中央政府。此次选举投票率处于近50年高位，欧洲多国关注。直接影响是西班牙政策可能向右转，移民、财政和能源政策面临调整；更深层看，欧洲右翼势力进一步上升，将考验欧盟内部在财政规则、气候议程和对乌援助上的协调能力，新政府组阁谈判将决定政策走向。",
+      "reason": "西班牙大选吸引欧美多家主流媒体密集报道，极右翼可能首次入阁，欧洲政治右转信号强烈。",
       "impact_areas": [
-        "政治",
-        "地缘"
+        "地缘政治",
+        "经济金融"
       ],
       "impact_level": "现象级",
       "sources": [
-        {
-          "name": "澎湃新闻",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oaG1ETENwT1c5ZUZIdjk4MGFBNGRnZ3BPQW9iYldiS2J5NGRuYVZPNlhjaW9JN2RJalhleGR6QlowTWtSZDcyb1cwNXBwQlRuV3k1ZXRLbVFQUFZQaTB3Vw?oc=5"
-        },
-        {
-          "name": "央视网",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YdUd5VjczdVJQSXk5WkRiblVXZjRLb1BaVzJ1VXZWWGRjVjZTX0h4QXlHWTRNa0xIajc3OEVmN3FZM3ZqQ1dGdVNBNXRMcllEaGNZWFhvYWVmTHEzU3pjZk5qVXFoamdrNzYyMURrT1JOZDViU0VUVA?oc=5"
-        },
         {
           "name": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbEhIOXhRb3NSZVNvaW4tMlBIVGFLNFQxdTdnS0ZTZVNKbEhTVVN1QVpaNEFkMmZSbmJwOXZBZGpwcFREQlMxbVh0SUNGSE1SYXZtNjAzVHV4MG9OUnhDc3lMbXZMRlJfYXZMMUhtRTBYM1g3eENmRHpIckxFUE5BckNWY0dFY25RRHpZaENhejB6MzZ0VllQY2ZSMklDb29zTEdwdm9yWmoxOFgyemc?oc=5"
         },
         {
           "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "纽约时报",
+          "url": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html"
+        },
+        {
+          "name": "央视网",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YdUd5VjczdVJQSXk5WkRiblVXZjRLb1BaVzJ1VXZWWGRjVjZTX0h4QXlHWTRNa0xIajc3OEVmN3FZM3ZqQ1dGdVNBNXRMcllEaGNZWFhvYWVmTHEzU3pjZk5qVXFoamdrNzYyMURrT1JOZDViU0VUVA?oc=5"
+        },
+        {
+          "name": "凤凰网",
+          "url": "https://news.ifeng.com/c/8yTkRX35bic"
         }
       ],
       "card": {
-        "category": "地缘·政治",
+        "category": "地缘·欧洲",
         "headline": "西班牙大选右转，极右翼要入阁",
-        "what": "11月29日西班牙议会选举结果揭晓，人民党赢得最多席位，首相桑切斯承认败选，极右翼Vox成为组阁关键角色。",
-        "question": "欧洲右转会影响我的钱吗",
+        "what": "11月30日计票显示，西班牙人民党赢得大选，首相桑切斯承认败选，极右翼Vox议席大增，成为组阁关键力量。",
+        "question": "欧洲右转跟我有什么关系？",
         "means": [
-          "欧元资产短期可能更波动",
-          "出口欧洲的订单或受拖累"
+          "去欧洲旅游和换汇的汇率或更波动",
+          "对欧出口企业的订单节奏可能生变"
         ],
-        "note": "组阁谈判或持续数周，若谈崩可能重新大选。"
+        "note": "组阁谈判尚未开始，政策走向以最终协议为准。"
       }
     },
     {
-      "title": "金正恩将对中国进行国事访问",
-      "summary": "朝中社与中方确认，朝鲜最高领导人金正恩将对中国进行国事访问。这是金正恩再次访华，时点正值朝美互动预期升温、围绕特朗普的猜测增加之际。BBC报道称，朝鲜边境地区烧烤消费热潮显示外币流入增加，与该国通过海外军事人员派遣和网络犯罪获取资金的迹象相吻合。分析认为，金正恩此访意在巩固与中国的战略协调，为可能重启的对美接触争取筹码，同时寻求经济与安全领域支持。中朝关系升温将影响东北亚格局与半岛无核化进程，也是观察中国周边外交布局的重要窗口。",
-      "reason": "东北亚地缘重大动向，多国媒体密集确认，或影响半岛局势与朝美互动。",
+      "title": "金正恩将访问中国",
+      "summary": "据朝鲜官方媒体11月30日报道，朝鲜最高领导人金正恩将访问中国。英国广播公司称，此访可能为朝美接触创造契机，外界关注是否由此安排与美国总统特朗普的会面。中国是朝鲜最大贸易伙伴和安全后盾，此访时点处于东北亚局势敏感期。直接影响是中朝高层沟通恢复，半岛无核化谈判和制裁执行问题可能进入新一轮协调；更深层看，朝鲜正试图在大国博弈中争取更大回旋空间，东北亚安全格局或出现新的互动窗口。访问具体日期和议程尚未公布。",
+      "reason": "金正恩访华牵动东北亚安全与朝美接触，是当天最高级别地缘政治动向之一。",
       "impact_areas": [
-        "地缘",
-        "政治"
+        "地缘政治",
+        "外交"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC视频",
+          "url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "card": {
+        "category": "地缘·外交",
+        "headline": "金正恩将访华，半岛气氛微妙",
+        "what": "朝鲜官方媒体11月30日报道，最高领导人金正恩将访问中国，具体日期和议程尚未公布，外界关注是否安排朝美接触。",
+        "question": "去朝鲜旅游会重新开放吗？",
+        "means": [
+          "局势若缓和，东北亚的机票和物流更顺",
+          "边境贸易与相关就业机会可能增多"
+        ],
+        "note": "访问日期和议程未公布，以官方消息为准。"
+      }
+    },
+    {
+      "title": "神舟二十三号航天员返京",
+      "summary": "2026年11月30日，搭载神舟二十三号载人飞船返回的3名航天员平安抵京。飞船此前已安全着陆，任务在轨驻留189天，乘组包括中国香港航天员黎家盈。巴基斯坦总统就此向中方表示祝贺。此次任务验证了中国空间站长期驻留、在轨轮换和港澳航天员参与国家航天工程的能力。直接影响是空间站科学实验进入常态化产出阶段；更深层看，香港航天员完成飞行有助于提升港澳科技创新参与度，也为中国载人航天国际合作提供新的政治与产业接口。",
+      "reason": "神舟二十三号返回展示中国空间站长期驻留能力，香港航天员参与具有标志意义。",
+      "impact_areas": [
+        "科技",
+        "航天"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "央视网",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsR2N5OXotb3F1anJnZDNkLUU5MDREUE9rbnBTTU5lQldsVUVkVWR1eE9vUmZueGhXVW1wdEYwelp2YmpMd1FuM3RaUTBYdG5uY29LTXN4RlZXRFJXc2d3YnMzUmN4SThmbXQyY1RjUFpzNlZadjRrVQ?oc=5"
+        },
+        {
+          "name": "南方周末",
+          "url": "https://www.infzm.com/contents/346147"
+        },
+        {
+          "name": "澎湃新闻",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JOGVRTDVXbjV6bkJ5emptcVdfTkVaNFJnelRTc3lnOWstSFNESU95djdnc0pnNV8xYnE3Nmt3eGVtMU1FMVBXTXJ5cm4zaTVXVEliSkpFNlpIUFBQUEVDXw?oc=5"
+        }
+      ],
+      "card": {
+        "category": "科技·航天",
+        "headline": "神舟二十三号返京，有香港航天员",
+        "what": "11月30日，神舟二十三号3名航天员平安抵京，任务在轨驻留189天，乘组包括中国香港航天员黎家盈。",
+        "question": "空间站的实验成果我能用上吗？",
+        "means": [
+          "航天主题的科普和就业机会在变多",
+          "港澳科研参与国家项目门槛在降低"
+        ],
+        "note": "后续任务安排以载人航天工程办公室发布为准。"
+      }
+    },
+    {
+      "title": "胡塞袭沙特 霍尔木兹受阻",
+      "summary": "11月30日，也门胡塞武装称袭击了沙特阿拉伯的天然气设施和吉达港；同期霍尔木兹海峡通行受阻，美伊博弈仍处高位僵持，迪拜正加快布局替代运输通道。国际油价获得支撑，但受中东出口增加影响，月线仍可能录得6月以来首次下跌。直接影响是海湾航运保险和能源供应风险溢价上升，亚洲炼厂原油采购与化工品成本面临扰动；更深层看，红海与霍尔木兹两条通道同时承压，将加速海湾国家绕行物流和能源出口路径重构。",
+      "reason": "胡塞袭击与霍尔木兹受阻叠加，直接威胁全球能源运输和油价稳定。",
+      "impact_areas": [
+        "地缘政治",
+        "能源"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "财新网",
+          "url": "https://companies.caixin.com/2026-11-30/102510084.html"
+        },
+        {
+          "name": "财新网",
+          "url": "https://database.caixin.com/2026-11-30/102509968.html"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaDBBUkQwaXVlNW5GMmZqOVZBWWZDX1pKNnBTdWRDSVA4RWtWUkQ5ZEZyU3ZsOWVSdlVIZkVnb2pFQ2Y0U3NVLU1SNzBPdWxFd1d2aXg4M1BZTUREYlBHTUhQVzg0U0hoRUtlcmd1OGtWeVBjRGJBMXNsTG1oM1N4Y1gwUl9LVV9FSVV1ekVmZzBmNWV3OUdzVGVERl9nTThVQmhvaFNLODg?oc=5"
+        }
+      ],
+      "card": {
+        "category": "地缘·能源",
+        "headline": "胡塞袭击沙特，两条航道吃紧",
+        "what": "11月30日，也门胡塞武装称袭击沙特天然气设施和吉达港，霍尔木兹海峡通行同期受阻，国际油价获得支撑。",
+        "question": "下个月加油和机票会涨价吗？",
+        "means": [
+          "油价和化工品价格可能小幅上行",
+          "走海运的进口货到货时间或变长"
+        ],
+        "note": "袭击影响和海峡通行情况仍在变化，需持续观察。"
+      }
+    },
+    {
+      "title": "杜特尔特ICC受审不认罪",
+      "summary": "11月30日，菲律宾前总统杜特尔特在国际刑事法院出庭，对其在2016至2022年禁毒战争中涉嫌反人类罪的指控表示不认罪。这是国际刑事法院首次审理亚洲前国家元首。庭审聚焦法外处决和系统性暴力。直接影响是菲律宾国内政治进一步分裂，杜特尔特家族与现政府关系更趋复杂；更深层看，案件将检验国际司法对主权国家领导人追责的边界，对全球禁毒政策与人权争论产生示范效应。",
+      "reason": "国际刑事法院首次审理亚洲前国家元首，具有国际司法先例意义。",
+      "impact_areas": [
+        "国际司法",
+        "地缘政治"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVWdTR2FoUWNiN0U3WEVlMDBQa3VDX1VMRldDSHRTbHI3LTdtams0dHNuOE56NlF6Y3ZVcVc4YVJTZDJIbWNPdjdJVWVrdWlidGFNXzRQX3VkZlNJUmlNd3hocVltLWhGZUU0cDhwSG5jbGhWOVlqdXBqSlIwa0hoTmdvUTh2Z1VqWUFxVU9aVjNDUkVpUDFmMHJCYnpFLTVNZlJ2WW1SaXBHZmtJNEpsaU9R?oc=5"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "凤凰网",
+          "url": "https://original.ifeng.com/c/8yTgGUvePxD"
+        }
+      ],
+      "card": {
+        "category": "国际·司法",
+        "headline": "杜特尔特出庭，当庭表示不认罪",
+        "what": "11月30日，菲律宾前总统杜特尔特在国际刑事法院出庭，对禁毒战争中涉嫌反人类罪的指控表示不认罪。",
+        "question": "这案子会影响菲律宾旅游和生意吗？",
+        "means": [
+          "菲律宾政局波动或影响当地生意环境",
+          "去菲律宾投资和旅游需多留意局势"
+        ],
+        "note": "案件审理将持续较长时间，判决结果尚未可知。"
+      }
+    },
+    {
+      "title": "刚果（金）埃博拉死亡超6000",
+      "summary": "11月30日，刚果（金）本轮埃博拉疫情死亡病例已超过6000例，疫情蔓延速度为历史罕见。财新和央视均报道了这一数字。疫情集中在东部冲突和人口流动频繁地区，给检测、隔离和治疗带来困难。直接影响是当地公共卫生系统承压，跨境传播风险上升，疫苗和治疗药物需求增加；更深层看，疫情可能影响刚果（金）铜钴矿产区的人员流动和物流，进而扰动全球关键矿产供应链，并推高国际公共卫生应急投入。",
+      "reason": "埃博拉死亡超6000例，蔓延速度空前，构成全球公共卫生重大风险。",
+      "impact_areas": [
+        "公共卫生",
+        "经济金融"
       ],
       "impact_level": "重大",
       "sources": [
         {
           "name": "财新网",
-          "url": "https://international.caixin.com/2026-11-30/102509830.html"
+          "url": "https://international.caixin.com/2026-11-30/102510175.html"
         },
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWUwtTmhSZXFLMFo2U2hURlFQX0lJcUUxUDFHRGJOeHdZelNkeDcyX0Z5VnVwOGpQdzczT0ZZXy1IcF9GcWpDTlYwLTdaVkRpUmJiSFF4MEtvMURFZ1N1Z0wxVmpFSjlWQzZBRUxHbE54ODBIZm5YY19QTk9xR2E2TEZhaHYxYWNVbUxxdko1VlhpdzdzaUl6NVBGWk5acE5K?oc=5"
-        },
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+          "name": "央视网",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPNC1HR0JvT1ZVWllmaUxwby1ISElRYzVFZ2lEdlAxWnFxZmNiZWFDdXlISGlUZHZ3bXQ4QXh0ZDV5bFgtaWNEa0hqZXg0aXZ2aEl4ZzNiRF9ma0ZJR1Y2RlNmU0VfWllCa0dVT09wZmMtMTRTYVY0WQ?oc=5"
         }
       ],
       "card": {
-        "category": "地缘·外交",
-        "headline": "金正恩将访华，半岛要有新动作",
-        "what": "朝中社与中方确认，朝鲜最高领导人金正恩将对中国进行国事访问，时点正值朝美互动预期升温之际。",
-        "question": "半岛局势变化会影响到我吗",
+        "category": "公共·卫生",
+        "headline": "刚果（金）埃博拉死亡超六千",
+        "what": "11月30日，刚果（金）本轮埃博拉疫情死亡病例超6000例，蔓延速度为历史罕见，主要集中在东部冲突频发地区。",
+        "question": "这波疫情会传到国内吗？",
         "means": [
-          "东北亚局势牵动日元韩元汇率",
-          "边境贸易与相关岗位或有变化"
+          "铜钴价格若波动，电池成本会受影响",
+          "出境旅行和商务往来或增加检疫环节"
         ],
-        "note": "访问成果以官方通稿为准，后续看朝美是否接触。"
+        "note": "疫情范围仍在变化，跨境传播风险需以官方通报为准。"
       }
     },
     {
-      "title": "金价剧震 金饰克价回1100元",
-      "summary": "11月30日，国际黄金与原油价格集体上涨，国内金饰克价回升至1100元附近。此前金价自高位出现剧烈回调，市场对黄金定价的分歧显著加大：有观点认为前期上涨脱离基本面、狂欢终将散场，也有资金在回调后重新入场。金价剧震直接传导至国内首饰消费与黄金投资产品，金店销售、黄金ETF及积存金业务均受到影响。作为避险资产，金价波动还反映市场对美联储政策路径、美元走势与地缘风险的重新定价，对居民资产配置和大宗商品市场具有直接指示意义。",
-      "reason": "国际金价剧烈震荡并传导至国内金饰与投资端，属重要价格异动信号。",
+      "title": "英伟达暂停东南亚供货",
+      "summary": "11月30日，财新报道，英伟达已暂停向东南亚部分客户供货，导致当地AI服务器及数据中心建设失速。此前美国持续收紧对华AI芯片出口管制，东南亚被视作转口通道之一。直接影响是区域算力扩张节奏放缓，服务器代工、数据中心和云服务订单面临下修；更深层看，美国出口管制正从单点禁售转向供应链穿透式审查，全球AI算力布局可能加速区域化，芯片走私与合规成本同步上升。",
+      "reason": "英伟达暂停供货反映AI芯片管制外溢，全球算力供应链面临重估。",
+      "impact_areas": [
+        "科技",
+        "产业"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "财新网",
+          "url": "https://www.caixin.com/2026-11-30/102510088.html"
+        }
+      ],
+      "card": {
+        "category": "科技·芯片",
+        "headline": "英伟达停供东南亚，算力扩张放缓",
+        "what": "11月30日，财新报道，英伟达已暂停向东南亚部分客户供货，当地AI服务器和数据中心建设因此失速。",
+        "question": "显卡和AI服务会变得更贵吗？",
+        "means": [
+          "显卡和云服务价格可能继续走高",
+          "芯片相关岗位和代工订单或重新洗牌"
+        ],
+        "note": "管制范围和执行细节仍在调整，以官方与厂商公告为准。"
+      }
+    },
+    {
+      "title": "全球铜价飙升引连锁反应",
+      "summary": "11月30日，媒体报道全球铜价持续飙升，日本一座神社屋顶约200公斤青铜瓦片被盗，市场将其视为铜价高企刺激盗窃和废铜回收的极端案例。铜价上涨受矿山供应扰动、新能源需求和库存偏紧影响。直接影响是电缆、家电、电动车等下游行业成本上升，废铜回收产业链利润扩张；更深层看，铜作为能源转型关键金属，其价格持续高位将加剧全球制造业成本分化，并强化资源国和冶炼环节的议价能力。",
+      "reason": "铜价飙升属大宗商品价格异动，直接推高制造业成本并刺激废铜回收。",
+      "impact_areas": [
+        "经济金融",
+        "产业"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "凤凰网",
+          "url": "https://news.ifeng.com/c/8yTiZEAio2G"
+        },
+        {
+          "name": "虎嗅",
+          "url": "https://www.huxiu.com/article/4909623.html"
+        }
+      ],
+      "card": {
+        "category": "经济·大宗",
+        "headline": "铜价一路飙，连神社屋顶都被偷",
+        "what": "11月30日媒体报道，全球铜价持续飙升，日本一座神社约200公斤青铜瓦片被盗，被视为铜价高企的极端案例。",
+        "question": "家电和电动车会跟着涨价吗？",
+        "means": [
+          "电线家电和电动车的成本可能上抬",
+          "废铜回收和二手拆解的活儿会变多"
+        ],
+        "note": "铜价受矿山供应和政策影响，短期波动仍然较大。"
+      }
+    },
+    {
+      "title": "全球糖价连涨四个月",
+      "summary": "11月30日，澎湃新闻报道，全球糖价已连续4个月上涨，较去年同期高出近30%，巧克力等下游食品面临涨价压力。主产国减产、能源价格波动和需求回暖共同推高糖价。直接影响是糖果、巧克力、饮料企业成本上升，终端产品可能提价，居民食品消费支出增加；更深层看，糖价持续上涨将传导至CPI食品项，并改变食品加工企业的库存和采购策略，对全球农产品贸易流和生物燃料用糖需求产生连锁影响。",
+      "reason": "糖价连涨四个月且同比高近30%，直接关系食品涨价和居民消费成本。",
       "impact_areas": [
         "经济金融",
         "消费"
@@ -87,247 +285,53 @@
       "sources": [
         {
           "name": "澎湃新闻",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43ckRTVlFDdkwtOTl4NVMwcVpjYmFIVkpMMzJ1QjYyR3I1REtuc2hEZmJqNWkwT01XVjVMRWx6SGxGVzhzYlZrTUt2MVRtZ2dQVGVTOURmazVqbG5iajdJNg?oc=5"
-        },
-        {
-          "name": "澎湃新闻",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sUjZVeDM2akZpY0hTd055T2wzbkhHb3E1WHQyaTB4dlF4VEI0UHFZWndLOFBCd3BlT1ZsWHVhaWdZeW9GNXUzV2RZUjA2aWsyNUNxRURlbW91dGs5bzlobg?oc=5"
-        },
-        {
-          "name": "凤凰网",
-          "url": "https://news.ifeng.com/c/8yT7Xz5CTxD"
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uaTFsZExuQ3NFWUdLZVNJaGRSVU9CZWNCalZmendpSDh5TlF4eGl6VWxLTmduUTJUQ0U1OHNsV3Z5LVU3a2ZFODZSczkyVW9WWU5zTHhNYkJwZl8wRTMxbA?oc=5"
         }
       ],
       "card": {
-        "category": "经济·金价",
-        "headline": "金价剧烈震荡，金饰克价回升",
-        "what": "11月30日国际金价与油价集体上涨，国内金饰克价回升至1100元附近，此前金价刚从高位剧烈回调。",
-        "question": "现在还能买金饰当投资吗",
+        "category": "消费·食品",
+        "headline": "糖价连涨四个月，巧克力要变贵",
+        "what": "11月30日，澎湃新闻报道，全球糖价连续4个月上涨，较去年同期高出近30%，巧克力等下游食品面临涨价压力。",
+        "question": "我常买的零食会涨多少？",
         "means": [
-          "买金饰的工费溢价可能更高",
-          "黄金ETF短期波动会明显加大"
+          "巧克力糖果饮料的零售价可能上调",
+          "烘焙和餐饮店的原料成本会慢慢传导"
         ],
-        "note": "市场对金价分歧仍大，别用短期涨跌定长期决策。"
+        "note": "涨价幅度取决于企业定价和库存，未必立刻反映。"
       }
     },
     {
-      "title": "11月制造业PMI微升至49.4",
-      "summary": "国家统计局11月30日公布，11月制造业采购经理指数（PMI）为49.4，较上月微升，仍低于50%的荣枯线，显示制造业景气度继续处于收缩区间。分项数据中，原材料购进价格结束连续16个月上涨，反映上游涨价压力明显缓解，有利于中下游企业成本改善，但也意味着PPI回升动力减弱。PMI是经济运行的重要先行指标，49.4的水平表明需求修复仍不牢固，市场对后续稳增长政策加码的预期升温。数据公布后，A股与债市对政策路径的反应值得跟踪。",
-      "reason": "官方制造业景气先行指标，价格分项出现拐点，对PPI走势与政策预期影响关键。",
+      "title": "第13批药品集采启动",
+      "summary": "11月30日，第13批国家药品集采开启信息预填报工作，标志新一轮集采进入实质推进阶段。同日媒体报道，单抗等生物药集采迈出重要一步，品种遴选和报量规则受到关注。直接影响是仿制药和部分生物药价格将继续下行，患者用药负担减轻，相关药企利润承压；更深层看，集采常态化正重塑医药行业格局，推动企业向创新药和高端制剂转型，并影响医院用药结构和医保基金支出节奏。",
+      "reason": "第13批药品集采启动关系药价和医保支出，是民生领域实质政策进展。",
       "impact_areas": [
-        "经济金融",
-        "产业"
-      ],
-      "impact_level": "重大",
-      "sources": [
-        {
-          "name": "财新网",
-          "url": "https://economy.caixin.com/2026-11-30/102509882.html"
-        }
-      ],
-      "card": {
-        "category": "经济·制造业",
-        "headline": "制造业景气微升，仍在收缩区间",
-        "what": "国家统计局11月30日公布，11月制造业采购经理指数为49.4，较上月微升，仍低于50%的荣枯线。",
-        "question": "工厂订单会变多，我的工作稳吗",
-        "means": [
-          "原材料降价，部分商品可能更便宜",
-          "制造业岗位和加班费短期难明显好转"
-        ],
-        "note": "单月数据波动较大，关键看后续稳增长政策落地。"
-      }
-    },
-    {
-      "title": "美伊对峙升级 胡塞袭沙特设施",
-      "summary": "中东紧张局势在多条战线同步升级。美军称摧毁伊朗伊斯兰革命卫队一艘无人水面艇；伊朗最高领袖下令对情报系统进行大刀阔斧改革，路透社称此举针对近期暴露的安全漏洞与渗透问题。与此同时，也门胡塞武装称袭击了沙特天然气设施和吉达港，沙特领导的联军官员表示，若胡塞武装回到谈判桌，也门战争明天就能结束。多条战线同时升温，令海湾石油出口与红海航运安全风险上升，国际油价随之获得支撑。地区局势走向将直接影响全球能源供应与通胀前景。",
-      "reason": "美伊、也门多线冲突同步升级，直接牵动海湾能源供应与国际油价。",
-      "impact_areas": [
-        "地缘",
-        "能源",
-        "经济金融"
-      ],
-      "impact_level": "重大",
-      "sources": [
-        {
-          "name": "凤凰网",
-          "url": "https://news.ifeng.com/c/8yTCv6fWT0Y"
-        },
-        {
-          "name": "凤凰网",
-          "url": "https://news.ifeng.com/c/8yTHvLXXwFL"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNem0tdVpsLUNBOTdVUXdSV181V05pSkgxNVl5eGp6M3luUnAwRlc4SXMxWkNSV0NrYWJqQmZsOHg2Ui1GYVBRVGJUY0JfcHVtaDV0eGhGSFN5VHN0M2VBZktyeHJ0Mk1kMkJHSDZQVWlDNmdVMF9WNkFCS0JkeHhZTWJuQUxCaHA2NExpbi1ldnZkM0dPNW5WZ3d2U2RGZ3BOa25XSTM5RVBiWEZEdGQwT253?oc=5"
-        },
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "card": {
-        "category": "地缘·能源",
-        "headline": "美伊多线对峙，油价又被推高",
-        "what": "美军称摧毁伊朗革命卫队一艘无人水面艇，胡塞武装称袭击沙特天然气设施和吉达港，多条战线同步升温。",
-        "question": "下周加油是不是要多花钱",
-        "means": [
-          "油价上行会先体现在出行成本",
-          "红海绕行或让部分进口商品变贵"
-        ],
-        "note": "局势仍在变化，油价反应取决于航运是否中断。"
-      }
-    },
-    {
-      "title": "航天员乘组返回 女航天员创纪录",
-      "summary": "航天员张志远、黎家盈、穆罕默德·齐尚·阿里完成在轨任务，飞船与空间站成功分离后返回地球并安全着陆。黎家盈创下中国女性航天员在轨最长纪录，返回后将进行为期6个月的疗养恢复。此次乘组包含国际合作航天员，体现中国空间站常态化运营与对外合作能力。神舟任务高频次、常态化执行，标志中国载人航天进入应用发展阶段，为后续深空探测、空间科学实验与航天医学研究积累关键数据，也带动航天产业链与商业航天热度。",
-      "reason": "载人航天任务常态化运行并开展国际合作，女航天员创在轨时长新纪录。",
-      "impact_areas": [
-        "科技"
-      ],
-      "impact_level": "重大",
-      "sources": [
-        {
-          "name": "澎湃新闻",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JOGVRTDVXbjV6bkJ5emptcVdfTkVaNFJnelRTc3lnOWstSFNESU95djdnc0pnNV8xYnE3Nmt3eGVtMU1FMVBXTXJ5cm4zaTVXVEliSkpFNlpIUFBQUEVDXw?oc=5"
-        },
-        {
-          "name": "澎湃新闻",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52enc1Nm9aNGtQbW53X1ozcDExVE4xRkljOUF6Nm05enAxSmlyYXZrSTFHcFh0MDdzbWk1YlBGUU1UWkZPOHdqSmMxc0xndVdqV2tFT1FGWXpkNzhIVThTcg?oc=5"
-        },
-        {
-          "name": "凤凰网",
-          "url": "https://original.ifeng.com/c/8yTAzAYAM6E"
-        }
-      ],
-      "card": {
-        "category": "科技·航天",
-        "headline": "航天员安全回家，女航天员创纪录",
-        "what": "航天员张志远、黎家盈、穆罕默德·齐尚·阿里完成在轨任务，飞船与空间站分离后返回并安全着陆。",
-        "question": "航天跟我找工作有关系吗",
-        "means": [
-          "商业航天岗位和招聘在变多",
-          "航天产业链公司热度或再升温"
-        ],
-        "note": "黎家盈将进行6个月疗养恢复，后续任务安排待公布。"
-      }
-    },
-    {
-      "title": "超强厄尔尼诺来袭 影响我国气候",
-      "summary": "央视报道，一次超强厄尔尼诺事件正在形成，将给我国气候带来显著影响：冬季气温波动加大、南方降水偏多、北方可能出现暖冬与雾霾扩散条件转差，对农业生产、电力负荷、交通出行和农产品价格构成扰动。厄尔尼诺年份往往伴随全球粮价波动与极端天气频发，需重点关注对小麦、油菜等越冬作物的影响以及来年汛期降水格局。气象部门提示相关地区提前做好防御准备。对普通居民而言，供暖能耗、菜价波动与春运出行天气都可能受到牵连。",
-      "reason": "超强厄尔尼诺影响农业、能源与居民日常生活，是重大气候与民生信号。",
-      "impact_areas": [
-        "生态",
-        "农业",
+        "医药",
         "民生"
       ],
       "impact_level": "重大",
       "sources": [
         {
-          "name": "央视网",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1DQTRlUlA5RnNrbHE1WnNORVJJcUMxaWs4TjluUGdTQXpKZ3dFVk52Y0dxZlFHLW5ZQ19yZUNwVk1uNE5lMWFzTFBoSVptV3ZKczAzLUJhYWczVkpmVFYzR0x2RDhQemtSVEpRN3FCeDFLWW0xSTJtag?oc=5"
-        }
-      ],
-      "card": {
-        "category": "民生·气候",
-        "headline": "超强厄尔尼诺来了，今冬会很怪",
-        "what": "央视报道，一次超强厄尔尼诺事件正在形成，冬季气温波动加大、南方降水偏多，北方可能出现暖冬。",
-        "question": "今年冬天菜价会涨多少",
-        "means": [
-          "南方湿冷北方暖冬，取暖开销有变",
-          "叶菜和水果价格可能先起波动"
-        ],
-        "note": "影响程度随事件演变，具体以气象部门预报为准。"
-      }
-    },
-    {
-      "title": "A股放量上涨 回购创新高",
-      "summary": "11月30日，A股三大指数集体上涨，涨幅均超1%，沪深两市成交额突破1万亿元，较上一交易日同期放量超4700亿元，半导体板块走强，主力资金加仓电子板块、抛售有色金属板块。资金面上，年内上市公司回购计划金额创历史新高，机构与中长期资金年内净买入A股近8500亿元，证券基金公司积极运用互换便利工具稳市。回购与长期资金入市构成市场重要支撑力量，反映政策引导下A股投资者结构正在变化，也为判断年末行情持续性提供关键线索。",
-      "reason": "成交放量与回购、长线资金数据同日出炉，反映A股资金面结构性变化。",
-      "impact_areas": [
-        "经济金融"
-      ],
-      "impact_level": "重大",
-      "sources": [
-        {
           "name": "36氪",
-          "url": "https://www.36kr.com/newsflashes/4091673519126915"
+          "url": "https://www.36kr.com/newsflashes/4092106297571719"
         },
         {
-          "name": "36氪",
-          "url": "https://www.36kr.com/newsflashes/4091654969358981"
-        },
-        {
-          "name": "36氪",
-          "url": "https://www.36kr.com/newsflashes/4091630508800392"
+          "name": "凤凰网",
+          "url": "https://news.ifeng.com/c/8yTdL4r4xwC"
         }
       ],
       "card": {
-        "category": "经济·股市",
-        "headline": "A股放量破万亿，回购创历史新高",
-        "what": "11月30日A股三大指数集体上涨，涨幅均超1%，沪深两市成交额突破1万亿元，半导体板块走强。",
-        "question": "这波行情能撑到年底吗",
+        "category": "民生·医药",
+        "headline": "第13批集采启动，药价继续降",
+        "what": "11月30日，第13批国家药品集采开启信息预填报，标志新一轮集采进入实质推进阶段，单抗等生物药集采也迈出一步。",
+        "question": "我常吃的药能便宜多少？",
         "means": [
-          "手上基金净值短期可能回点血",
-          "长线资金进场意味着波动或变小"
+          "常用仿制药和部分生物药会更便宜",
+          "药企利润承压，或加快转向创新药"
         ],
-        "note": "放量不等于趋势确立，留意年末资金面反复。"
-      }
-    },
-    {
-      "title": "2027年度国考270.4万人参加",
-      "summary": "2027年度国家公务员考试公共科目笔试举行，共有270.4万人参加，报名与参考规模继续处于历史高位。国考持续高热反映就业市场结构性压力下，稳定岗位对高校毕业生和青年求职者的吸引力增强。招录规模、岗位竞争比以及向基层岗位倾斜的政策安排，是观察就业形势与公共部门用人导向的重要窗口。对考生个体而言，考试规模意味着竞争烈度继续上升，备考投入与择业路径选择都受到影响。",
-      "reason": "全国规模最大的就业类考试，直接反映就业市场压力与青年择业取向。",
-      "impact_areas": [
-        "社会",
-        "就业"
-      ],
-      "impact_level": "重大",
-      "sources": [
-        {
-          "name": "央视网",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YS3pPbDYyNGNERUdpMHJocURVTzZMLVdBb19HWE5samZUWGZkZl9ISlhDMUJSMFU3ckdKRmVrZ3lGVldMRzRzZ1dmTzZSOU9XMTVKenA0UGVXSndHem13MklUS1hnTlQ0SEppUWZick14Wnh0ZXQ4Mg?oc=5"
-        }
-      ],
-      "card": {
-        "category": "社会·就业",
-        "headline": "270万人参加国考，竞争更激烈",
-        "what": "2027年度国家公务员考试公共科目笔试举行，共270.4万人参加，报名与参考规模继续处于历史高位。",
-        "question": "稳定工作和喜欢的工作怎么选",
-        "means": [
-          "热门岗位竞争比还会继续走高",
-          "基层岗位的机会相对更多一些"
-        ],
-        "note": "分数线与面试名单以官方公告为准，勿轻信小道消息。"
-      }
-    },
-    {
-      "title": "高发癌症从感染型转向生活型",
-      "summary": "财新报道，中国高发癌症谱正在发生结构性转变，由以肝癌、胃癌等感染相关癌症为主，转向肺癌、结直肠癌、乳腺癌等与生活方式相关的癌症为主。这一变化与乙肝疫苗接种普及、幽门螺杆菌防控见效，以及吸烟、饮酒、肥胖、久坐等生活方式风险上升相关。癌症谱转变将影响筛查资源配置、医保支出结构与公共卫生政策重点，对居民健康管理、早筛意识和商业健康险需求产生直接影响，也提示慢病与癌症防控体系需要相应调整。",
-      "reason": "流行病学结构性变化，影响筛查资源配置、医保支出与全民健康管理方向。",
-      "impact_areas": [
-        "公共卫生",
-        "健康"
-      ],
-      "impact_level": "重大",
-      "sources": [
-        {
-          "name": "财新网",
-          "url": "https://mini.caixin.com/2026-11-30/102509866.html"
-        }
-      ],
-      "card": {
-        "category": "健康·防癌",
-        "headline": "高发癌症变了，生活方式成主因",
-        "what": "财新报道，中国高发癌症正从肝癌、胃癌等感染相关类型，转向肺癌、结直肠癌、乳腺癌等生活方式相关类型。",
-        "question": "我该提前去做哪些筛查",
-        "means": [
-          "体检里加胃肠镜可能更划算",
-          "健康险的定价和条款或会调整"
-        ],
-        "note": "筛查项目因人而异，具体方案听从医生建议。"
+        "note": "品种和报量规则尚未定稿，最终价格以中选结果为准。"
       }
     }
   ],
-  "total_fetched": 239,
-  "generated_at": "2026-11-30T12:27:01.461099+08:00"
+  "total_fetched": 289,
+  "generated_at": "2026-11-30T19:27:19.100610+08:00"
 }
