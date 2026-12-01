@@ -1,0 +1,283 @@
+{
+  "date": "2026-12-02",
+  "news": [
+    {
+      "title": "中国被曝在轨测试太空武器",
+      "summary": "路透社援引知情人士独家报道，中国于今年10月在轨测试了一种新型太空武器，涉及在地球轨道上的机动与对抗能力验证。报道称，测试由具备轨道服务能力的航天器执行，这类平台理论上具备接近、伴飞或在轨操作他国卫星的潜力，具体技术细节及是否针对特定目标尚不明确。此前美国太空军多次指称中方发展'共轨反卫星'能力。若报道属实，意味着太空军事化竞争进一步升级，对美国天基侦察、通信与导航体系构成潜在威胁，并可能推动美方加快太空防御预算投入与太空行为规则谈判。中方未就该报道作出回应。",
+      "reason": "独家披露中国在轨测试新型太空武器，直接触及大国军事科技竞争与太空安全规则，战略影响显著。",
+      "impact_areas": [
+        "科技",
+        "地缘",
+        "政治"
+      ],
+      "impact_level": "现象级",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOU1tdDN2VlRUX0ZvR2lqWi0xd3UxX0plTzY1Y1VvS1hUcEVzemFWSTNZUjJVWW9ZdEtpMTdJUE5iYnFTb01wS2J2Z3dEdFd6QUVqMTk2NUlSMHlnaE5nQVc3ajZJSHViYVpLTEluaV81cFIyb0FvX1lES0R5SDY4bFdkNlktYUxvTmZvck9SYzRtWW1aRTR1bnpFSWUwY1lBZlJmX3RrVDNta1F0TnI2dFF2bEY?oc=5"
+        }
+      ],
+      "card": {
+        "category": "科技·太空",
+        "headline": "中国被曝在轨测试太空武器",
+        "what": "路透社援引知情人士称，中国今年10月在轨测试一种新型太空武器，涉及轨道机动与对抗能力验证，中方未作回应。",
+        "question": "这会影响我用导航和定位吗？",
+        "means": [
+          "卫星导航与定位精度或被波及",
+          "航天、通信行业政策风险上升"
+        ],
+        "note": "报道细节尚未获证实，中方未回应，以官方表态为准。"
+      }
+    },
+    {
+      "title": "内塔尼亚胡面临下台变局",
+      "summary": "路透社报道，以色列前国防军总参谋长、反对党领袖艾森科特正接近达成组阁协议，若成功将终结内塔尼亚胡的长期执政。艾森科特以中间偏右立场参选，其联盟构想涉及联合部分右翼与中间政党，并要求推动提前大选。报道指出，以色列政坛更迭可能改变对伊朗与加沙的军事路线：艾森科特在安全事务上主张强硬，但对全面军事冒险更为审慎；同时外界关注政府更替是否会带来对伊朗的新一轮打击窗口。分析认为，政府更替将影响美以协调、加沙战后安排与地区局势走向，短期内政策连续性存在不确定性。",
+      "reason": "以色列组阁谈判或将终结内塔尼亚胡时代，直接牵动中东军事路线与美以关系。",
+      "impact_areas": [
+        "地缘",
+        "政治"
+      ],
+      "impact_level": "现象级",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObUQ3QkVoZ1lRa2FEOVV5MHBkaUJaWGZYUFB5TkVqdVA4VUNQQ2lJZzBtckFGSklFeUVmbFpFdGc5TnBFaGk4YXhyeF9SX0tFdE83azBQUjQzYlFfdkZ5LWNCOHkyU01FdUlxTHZaTzZ0WFZlVVFvLVNzZldnWkJJZkNSMml1cU9yNnN2aFliOWxEQS1GVnExWmVBaUJPbDNIdmt4ZVFELVBuWS1LcjdqeEQ4VTlYU1pYRHZMNA?oc=5"
+        }
+      ],
+      "card": {
+        "category": "地缘·中东",
+        "headline": "内塔尼亚胡执政或走到尽头",
+        "what": "路透社报道，以色列反对党领袖艾森科特接近达成组阁协议，若成功将终结内塔尼亚胡的长期执政，并要求提前大选。",
+        "question": "以色列换人，油价会跟着动吗？",
+        "means": [
+          "中东局势反复，油价易涨难跌",
+          "出行与机票成本可能受牵连"
+        ],
+        "note": "组阁尚未最终敲定，政策走向仍需观察。"
+      }
+    },
+    {
+      "title": "特朗普：美不寻求与伊朗协议",
+      "summary": "美国总统特朗普明确表示，美国目前不寻求与伊朗达成协议，打消了外界对双方重启核谈判的预期。此番表态出现在美伊围绕核计划、弹道导弹项目及地区代理人问题持续对峙的背景下，此前多方曾斡旋安排间接接触。直接后果是市场对伊朗原油重返国际市场的预期降温，油价与地缘风险溢价可能重新定价；同时以色列对伊朗采取军事行动的窗口担忧上升。深层看，这意味着2015年伊核协议框架进一步边缘化，中东进入以制裁、威慑与军事摩擦为主的长期博弈阶段，能源市场与航运保险成本将持续承压。",
+      "reason": "美方公开排除与伊朗达成协议，改变核谈判预期与原油供给前景，牵动油市与中东局势。",
+      "impact_areas": [
+        "地缘",
+        "政治",
+        "经济金融"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUVF1RjFpOUNvWTRQaG1XaTBMdEI0QWtZWllUNElxOC1yODd2eGdobTlwM2pTbzhUMFVhaWxHdnF2NXVQeTQyUGFkeUJJcGZWSFhuS1h0LU9jT21xQ3U2ZkpUSTg4RnFIclRFZjBobmYzX2IwMlA1OHNBSGt6N3l5Tl9hbnkzbU1RWTNuZ0hraTQ5M2p1UzBuYV94YVRCdTh3WjhlcXNjdkozSDA?oc=5"
+        }
+      ],
+      "card": {
+        "category": "地缘·能源",
+        "headline": "美方不谈了，伊朗石油难回市场",
+        "what": "特朗普明确表示美国暂不寻求与伊朗达成协议，此前多方斡旋的间接接触预期落空，伊核协议框架进一步边缘化。",
+        "question": "国内油价会因此再涨一轮吗？",
+        "means": [
+          "加油与物流成本可能往上走",
+          "机票、化工品价格跟着承压"
+        ],
+        "note": "油价还受供需与产油国政策影响，勿单一归因。"
+      }
+    },
+    {
+      "title": "俄大规模打击乌基础设施",
+      "summary": "乌克兰总统泽连斯基称，俄罗斯正试图'摧毁'乌克兰，近期对能源与交通基础设施发动大规模打击，多地电力与供暖中断。袭击发生在冬季临近之际，直接影响居民供电、供水与供暖，乌方已启动限电措施，并呼吁西方加快防空系统援助。军事层面，俄军持续以导弹与无人机消耗乌防空资源，东部地面战线保持高压。深层影响在于，能源系统反复受损将抬高乌克兰财政与战后重建成本，并可能削弱欧洲对乌援助的政治意愿；在美方推动和谈的背景下，双方均试图以战场与基础设施施压争取谈判筹码，短期停火前景渺茫。",
+      "reason": "俄军持续打击乌克兰能源系统，直接影响冬季民生与欧洲援乌意愿，战事仍在实质性升级。",
+      "impact_areas": [
+        "地缘",
+        "政治",
+        "经济金融"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMWRJNEpUUG0wbU9mRGJnblFIR0dMQnNCWW1ycS1WcGVab1BWVmRxNDFVNDc0NjVnaVgtUF9jcXNSYXllclhKYkJ4SHV2UGdpTFhOZVpZM3oxdlF0YWVtcEM4b0IzU0Q1ZGdTQW5JYmhVU2RqUGd5M0RWVWVtbHNIWXBIOHlJNDdLTXR5WHJBYVBOSzN1RGZlUGV4TVdia0trSFpLek9PYncxalloUEE?oc=5"
+        }
+      ],
+      "card": {
+        "category": "地缘·俄乌",
+        "headline": "冬季来临，俄军猛打乌能源设施",
+        "what": "泽连斯基称，俄罗斯近期对乌克兰能源与交通基础设施发动大规模打击，多地电力与供暖中断，乌方已启动限电。",
+        "question": "这轮袭击会推高欧洲物价吗？",
+        "means": [
+          "欧洲天然气和电价易再波动",
+          "外贸与能源类订单节奏或放缓"
+        ],
+        "note": "战况与援助谈判均在变化，后续以官方通报为准。"
+      }
+    },
+    {
+      "title": "土耳其同意弃用俄制S-400",
+      "summary": "美国总统特朗普表示，土耳其已同意放弃使用俄制S-400防空系统，此举有望化解美土之间持续多年的重大裂痕。S-400采购曾导致美国将土耳其逐出F-35战机项目并对其实施制裁。若土方确实作出让步，美国可能解除相关制裁、恢复F-35合作，并强化北约南翼的防空体系整合。深层看，这是北约内部围绕俄制装备分歧的一次关键测试，也涉及土耳其与俄罗斯在能源、叙利亚问题上的关系再平衡；对俄而言，其军售信誉与在东地中海方向的影响力将受到冲击，北约装备体系的一致性有望回升。",
+      "reason": "土耳其若弃用S-400将重塑北约内部关系与美土防务合作，冲击俄军售版图。",
+      "impact_areas": [
+        "地缘",
+        "政治",
+        "产业"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRjNKOUVXQ0RjMEZWS25JUDFzTVFNTlltVHp1TWJIclNJd3F4MEFZeHBtdVlkT2lsZTNEd2JBYUNnaHh4UWVpSkY5a0J2akp3d0hlT0NMNW1IZHhVRldkc1dadXZvd1YyN1dPOGZsd2FsbkkzLVk3S0Rpd2xHOFJWMlJXLVE3X0dkT1Mtd0lKVFF4WEdrR3YwRFZaZHBBV2pzSUppazdYdUJELW4zRDNRRi0xVGNYT0VOUUgtLWp3SQ?oc=5"
+        }
+      ],
+      "card": {
+        "category": "地缘·防务",
+        "headline": "土耳其松口，愿弃俄制防空系统",
+        "what": "特朗普称土耳其已同意放弃使用俄制S-400防空系统，美方可能解除相关制裁并恢复F-35战机项目合作。",
+        "question": "军工与防务订单会受影响吗？",
+        "means": [
+          "防务合作回暖或带动机电订单",
+          "相关军工板块波动可能加大"
+        ],
+        "note": "土方是否正式履约尚未确认，细节待核实。"
+      }
+    },
+    {
+      "title": "印度议会扩容法案通过下院",
+      "summary": "印度人民院（议会下院）通过一项旨在扩大议会规模与调整选区划分的法案，被视为总理莫迪的重要立法胜利。法案涉及增加议席数量并重新划定选区，同时与女性保留席位安排挂钩，下一步将提交上院审议。支持者认为重新划分可使代表结构更贴近人口变化；反对者担忧人口增长较慢的南部各邦议席占比被稀释，加剧南北财政与政治摩擦。深层影响在于，印度人口结构变化正转化为制度性权力再分配，将长期影响联邦财政转移支付、地方政党格局与2029年大选走向，也可能改变外资对印度政策稳定性的评估。",
+      "reason": "印度议会席位与选区重划触及联邦权力分配，影响这一全球人口第一大国长期政治格局。",
+      "impact_areas": [
+        "政治",
+        "社会"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbDFyOENPQnZTZHhnTy1LWFkybEk4Yk1uQVhULWRYT29mcjNkRkhPUUN3WUhrOFFfQUNfZUU4VDVPbzF5d0pfQ29ST2V3eVh3Vi1hNF9FYld4eWZZeG5tT3loN2dnc2hyQkpUTnQxS3FOSkFiWEJJaTFDZ0cyTmVnV2h4RTMxNklLNk9ZQ21aSVBWVThNTVprMzBmcHZDT2h3OS0yVkl6aFlvS1VtNFN4MHFJeU1ubTlfRlFXNmd5U3Jtd3hmWmVN?oc=5"
+        }
+      ],
+      "card": {
+        "category": "政治·制度",
+        "headline": "印度议会扩容，席位要重划",
+        "what": "印度人民院通过法案，拟增加议席数量并重新划定选区，同时与女性保留席位安排挂钩，下一步将提交上院审议。",
+        "question": "这会影响中企去印度做生意吗？",
+        "means": [
+          "印度南部各邦与中央博弈加剧",
+          "外资评估政策稳定性更谨慎"
+        ],
+        "note": "法案还需上院通过，最终席位方案尚未确定。"
+      }
+    },
+    {
+      "title": "巴西拟与加拿大单独签贸易协定",
+      "summary": "路透社独家报道，巴西正考虑与加拿大单独谈判贸易协定，从而绕开南方共同市场（Mercosur）框架。知情人士称，巴西对Mercosur与欧盟协定长期停滞感到不满，希望以双边方式推进关税减让、投资与关键矿产合作。此举若落地，将打破南美区域集团对外谈判的统一口径，可能引发阿根廷、乌拉圭等国效仿，削弱Mercosur作为关税同盟的约束力。深层看，全球贸易正加速走向'小多边'与双边协议并行的格局，农产品、铁矿石与关键矿产供应链的重组将成为主要受益与调整领域，对中国、欧盟在拉美的经贸布局亦构成变量。",
+      "reason": "巴西若绕开南共市单独缔约，将动摇南美关税同盟，牵动农产品与关键矿产贸易格局。",
+      "impact_areas": [
+        "经济金融",
+        "产业",
+        "地缘"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYVh2MTk2Q3lkMzdibTlabDl5al9HVm84b2NTaU9XRUJpTldtdDF6Q0REeEhwckJsaWZxUmxRcXNFYlR2WlNoR3Z2SGNMMEg4eXRBQURqVDhVX2hwa2x1NkQ2NUwxdE13WlBlTk5pQkc3bXlzYmYxU3BlRGtiUWlGdkhhc05odmx2cVNVZFhYRkVtSUNfM0RVWXpCZU9sN1pVZVpwMld4eHRna00zNS1BVkYxYkQ5UndIaGRSUEVaNldETUFUbVFEc1VR?oc=5"
+        }
+      ],
+      "card": {
+        "category": "经济·贸易",
+        "headline": "巴西想绕开南共市单独签协定",
+        "what": "路透社独家报道，巴西正考虑与加拿大单独谈判贸易协定，绕开南方共同市场框架，推动关税减让与关键矿产合作。",
+        "question": "这会让铁矿石和大豆价格变吗？",
+        "means": [
+          "农产品与矿产进口价或有波动",
+          "中企在拉美布局需重新评估"
+        ],
+        "note": "谈判尚在考虑阶段，能否落地存变数。"
+      }
+    },
+    {
+      "title": "江西提前下达1684亿转移支付",
+      "summary": "江西省下发2027年转移支付提前下达文件清单，总额达1684.2亿元，覆盖一般性转移支付以及教育、社保、医疗、乡村振兴等专项领域。提前下达旨在让市县在年初预算编制前明确资金来源，避免基层支出断档，重点保障工资发放、基本运转与基本民生。深层影响在于，地方财政收支矛盾突出的背景下，转移支付'早下达'已成为稳定基层运行的重要工具，也反映中央与省级层面对明年财政前置发力的安排；对市县而言，资金到位节奏将直接影响公共服务供给、项目开工进度与债务化解空间。",
+      "reason": "省级财政资金提前下达，直接关系基层工资、社保与公共服务支出节奏，具实质民生影响。",
+      "impact_areas": [
+        "经济金融",
+        "社会"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "凤凰网江西",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9Ed0NDTDhpM3BGWWV5QnBVeFZ5cnBwQ1hvOWZQdW9CUk95YVRCaG9rakVQbzdCSk1DZTFDR1c3emprUWh3TzRBaHpB?oc=5"
+        }
+      ],
+      "card": {
+        "category": "政策·财政",
+        "headline": "江西提前下达1684亿转移支付",
+        "what": "江西省下发2027年转移支付提前下达清单，总额1684.2亿元，覆盖教育、社保、医疗、乡村振兴等领域。",
+        "question": "基层工资和社保能按时发吗？",
+        "means": [
+          "县市工资与公共服务支出更稳",
+          "当地项目开工节奏有望提前"
+        ],
+        "note": "资金具体分配到各市县，以官方文件为准。"
+      }
+    },
+    {
+      "title": "黄仁勋否认提供敏感信息",
+      "summary": "英伟达首席执行官黄仁勋向美国国会表示，他不认为自己曾向被指为中国间谍的人员提供敏感信息。此事涉及美方对先进AI芯片技术外流的调查，黄仁勋的证词是国会质询环节的一部分。事件直接影响英伟达在中美两地的合规审查与出口管制应对压力，公司对华销售政策持续受到立法机构审视。深层看，AI算力芯片已成为美中科技竞争的核心资产，国会介入意味着企业高管的个人交往与商业往来都将被纳入安全审查范围，芯片企业的全球运营成本与政策不确定性上升，也可能加快供应链的区域化分割。",
+      "reason": "AI芯片龙头CEO在国会作证，反映算力技术出口管制与安全审查正全面收紧。",
+      "impact_areas": [
+        "科技",
+        "政治",
+        "产业"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "card": {
+        "category": "科技·芯片",
+        "headline": "黄仁勋赴国会否认提供敏感信息",
+        "what": "英伟达CEO黄仁勋向美国国会表示，不认为自己曾向被指为中国间谍的人员提供敏感信息，此事涉及AI芯片技术外流调查。",
+        "question": "显卡和AI算力会更贵难买吗？",
+        "means": [
+          "高端显卡与算力租赁价格易涨",
+          "相关企业合规成本继续上升"
+        ],
+        "note": "调查仍在进行，证词不代表最终结论。"
+      }
+    },
+    {
+      "title": "女子利用仅退款牟利被刑拘",
+      "summary": "一名女子开设5个账号、以133笔订单申请'仅退款'方式非法获利8000余元，被警方刑事拘留。案件显示，电商平台为保护消费者推出的仅退款规则，正被部分用户系统性滥用，形成灰色套利链条。对商家而言，此类行为直接侵蚀利润，中小卖家抗风险能力最弱；对平台而言，规则漏洞带来的风控与赔付成本上升，可能推动其收紧仅退款门槛、引入信用分级与异常行为识别。深层影响在于，消费者权益保护与商家公平交易之间的平衡正成为监管焦点，相关规则调整将影响数千万中小商家的经营成本与普通用户的售后体验。",
+      "reason": "仅退款规则被滥用入刑，关系电商平台退款规则调整与中小商家、消费者的切身利益。",
+      "impact_areas": [
+        "社会",
+        "产业"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "凤凰网",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5SWTk2MzJocTEwcWJsWFhZdmlyQURGc2Y4azM1NnlsOHdRVG9yWW5vLU0yRnFJcjJUa2lKR0NibEtEcGM3X2FJQQ?oc=5"
+        }
+      ],
+      "card": {
+        "category": "社会·消费",
+        "headline": "滥用仅退款，女子被刑事拘留",
+        "what": "一名女子开设5个账号，用133笔订单申请仅退款，非法获利8000余元，被警方刑事拘留。",
+        "question": "以后我退货会不会更难了？",
+        "means": [
+          "平台或收紧退款门槛与审核",
+          "中小卖家经营压力有望缓解"
+        ],
+        "note": "各平台规则调整节奏不同，以公告为准。"
+      }
+    }
+  ],
+  "total_fetched": 109,
+  "generated_at": "2026-12-02T07:27:34.074730+08:00"
+}
