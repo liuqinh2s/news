@@ -2,9 +2,9 @@
   "date": "2026-12-01",
   "news": [
     {
-      "title": "金正恩将再次访华",
-      "summary": "据朝中社等朝鲜官方媒体12月1日报道，朝鲜最高领导人金正恩将在10月访问丹东后再次对中国进行访问。此次行程紧接其边境视察，正值朝中关系与地区安全格局调整的关键节点。分析普遍认为，朝方希望在美朝接触停滞、对俄合作深化的背景下，通过对华高层往来稳定战略后方、争取经济与外交支持；中方则借此巩固在朝鲜半岛问题上的影响力。访问若成行，将牵动东北亚安全格局与相关制裁、经贸议题，成为观察中朝俄三方互动的重要窗口。事件已获BBC、纽约时报、财新等多家中英文媒体交叉报道。",
-      "reason": "中朝高层互动牵动东北亚安全与制裁格局，多家中英文媒体同步报道，跨平台高热。",
+      "title": "金正恩乘专列访华",
+      "summary": "朝鲜最高领导人金正恩于12月1日乘专列启程对中国进行国事访问，陪同人员与行程安排同步公布。这是中朝高层近年的又一次重要互动，BBC、纽约时报等外媒密集解读此访对朝中关系的意义，分析金正恩此行诉求与中方的战略考量。访问涉及经济合作、地区安全等议题，牵动东北亚地缘格局与朝核问题走向。深层看，在美朝对话停滞、地区紧张态势持续的背景下，中朝互动强化对区域安全与经济合作格局具有中长期影响，也是观察中国周边外交的重要窗口。",
+      "reason": "中朝最高层互动，牵动东北亚地缘与朝核问题走向，多家中外媒体密集报道",
       "impact_areas": [
         "地缘",
         "政治"
@@ -12,96 +12,182 @@
       "impact_level": "现象级",
       "sources": [
         {
-          "name": "财新网",
-          "url": "https://finance.caixin.com/2026-12-01/102510243.html"
+          "name": "凤凰网",
+          "url": "https://news.ifeng.com/c/8yUpvg88AT3"
         },
         {
           "name": "BBC",
           "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "NYTimes",
-          "url": "https://www.nytimes.com/2026/11/30/world/asia/kim-jong-un-north-korea-china-visit.html"
         }
       ],
       "card": {
         "category": "地缘·外交",
-        "headline": "金正恩将再访华，时机不一般",
-        "what": "朝中社12月1日报道，金正恩在10月访问丹东后将再次访华，行程紧接其边境视察。",
-        "question": "朝鲜半岛风向要变了吗？",
+        "headline": "金正恩乘专列访华，中朝互动升温",
+        "what": "12月1日，金正恩乘专列启程对中国进行国事访问，陪同人员与行程安排同步公布，议题涉及经济合作与地区安全。",
+        "question": "周边局势会影响到我的生活吗？",
         "means": [
-          "东北亚航线与边境贸易或受关注",
-          "相关外贸与物流行业需留意政策变化"
+          "去东北亚旅游和出差，行程可能更受关注",
+          "边境贸易与相关行业岗位或有新变化"
         ],
-        "note": "访问是否成行及具体日程以官方发布为准。"
+        "note": "访问成果以官方通稿为准，后续细节仍需观察。"
       }
     },
     {
-      "title": "伊拉克否认退出欧佩克",
-      "summary": "伊拉克石油部12月1日否认有关其考虑退出石油输出国组织（欧佩克）的报道，但同时确认正与欧佩克磋商提高产量配额，并淡化与沙特的争议。此前有消息称伊拉克因配额限制与沙特产生分歧、一度考虑暂停成员国身份，引发市场对欧佩克团结与减产协议可持续性的担忧。作为欧佩克第二大产油国，伊拉克的产量诉求直接关系到全球原油供给平衡与油价走势。此番表态虽暂时平息退出传闻，但配额博弈反映出成员国在油价与市场份额间的深层矛盾，是观察明年能源供需格局的重要信号。路透、凤凰网、36氪等多源报道。",
-      "reason": "欧佩克核心产油国配额博弈直接关系全球原油供给与油价，属重要供需格局信号。",
+      "title": "Claude论文引后量子加密担忧",
+      "summary": "Anthropic旗下Claude连发四篇密码学论文，触及后量子加密的潜在弱点，相关进展在过去48小时引发全球网络安全界紧张，被称为“互联网差点熔化”的48小时。密码学家警告现有加密体系可能面临加速被攻破风险，业界紧急评估影响。此事与近期多起AI赋能网络攻击相互呼应，凸显AI对网络安全的双刃剑效应。深层意义在于，随着大模型能力跃升，量子计算与AI叠加正加速动摇既有加密基础设施，各国监管与安全策略面临被动升级压力，网络安全产业或迎来新一轮重构。",
+      "reason": "AI冲击后量子加密引全球安全界紧张，多平台多来源密集讨论，科技影响深远",
       "impact_areas": [
-        "能源产业",
+        "科技",
+        "网络安全"
+      ],
+      "impact_level": "现象级",
+      "sources": [
+        {
+          "name": "虎嗅",
+          "url": "https://www.huxiu.com/article/4909818.html"
+        },
+        {
+          "name": "虎嗅",
+          "url": "https://www.huxiu.com/article/4909826.html"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVTUteFVvUWpubHpkU0ZSNm9kWnY1ellHWkVmOWpHQk9rcVJUNnBiZ0ZsV2dRbFczTWdGWlpybEhYcFhDYl90c2VDN3ZnbmZIVC0yc043LTJBUkhGWDYxMHFSRERzZE5icjRIRGFuXzhmVVBOa25ueS1TcGk4dXNWVjRqOXpzVXhvUmFvYU1JWXRfQ3pDUm1McjR1TXY3LVprMi0yUUxR?oc=5"
+        }
+      ],
+      "card": {
+        "category": "科技·网络安全",
+        "headline": "AI连发四篇论文，密码学界紧张",
+        "what": "Anthropic旗下Claude连发四篇密码学论文，触及后量子加密的潜在弱点，48小时内引发全球网络安全界紧张。",
+        "question": "我的账号密码还安全吗？",
+        "means": [
+          "银行App和支付验证可能要加强认证",
+          "网络安全岗位需求或将进一步走高"
+        ],
+        "note": "论文尚未经过充分同行验证，结论需谨慎看待。"
+      }
+    },
+    {
+      "title": "AI证明黎曼猜想引学界震动",
+      "summary": "AI破解数学界著名难题黎曼猜想的相关进展持续发酵，国产大模型随即排队进入实验室，财新、虎嗅等媒体从“对现实是否有用”与“AI科研范式”等多个角度展开讨论。若该成果获得进一步验证，将成为AI在基础科学领域能力跃迁的标志性事件，可能重塑数学研究与科研组织方式。深层看，AI介入顶尖理论突破将加速科研进程，同时引发对算力垄断、科研伦理与成果验证机制的重新审视，对全球科技竞争格局影响深远。",
+      "reason": "AI攻克顶级数学难题，标志基础科研范式可能跃迁，多平台热议",
+      "impact_areas": [
+        "科技",
+        "科研"
+      ],
+      "impact_level": "现象级",
+      "sources": [
+        {
+          "name": "财新网",
+          "url": "https://opinion.caixin.com/2026-12-01/102510311.html"
+        },
+        {
+          "name": "虎嗅",
+          "url": "https://www.huxiu.com/article/4909793.html"
+        }
+      ],
+      "card": {
+        "category": "科技·科研",
+        "headline": "AI挑战黎曼猜想，验证还在路上",
+        "what": "AI破解数学难题黎曼猜想的相关进展持续发酵，国产大模型随即排队进入实验室，多家媒体从科研范式角度展开讨论。",
+        "question": "AI做科研，我的专业还稳吗？",
+        "means": [
+          "科研岗和数据分析岗的内容会先变",
+          "基础学科毕业生的就业方向或调整"
+        ],
+        "note": "成果是否成立尚待学界验证，别急着下结论。"
+      }
+    },
+    {
+      "title": "英伟达合规官向黄仁勋汇报",
+      "summary": "英伟达设立新的合规负责人并直接向CEO黄仁勋汇报，同时要求新云公司及海外AI云服务商使用芯片位置验证工具，追踪芯片流向。路透及财新指出，此举反映美国出口管制压力下公司治理结构的变化，也引发对合规独立性的担忧。该动作与近期美国收紧高端芯片对华出口的执行相衔接，旨在防止芯片通过第三方算力渠道规避管制。深层看，芯片溯源与合规下沉正成为AI算力地缘博弈的新前线，将抬升云服务商合规成本并改变全球算力供应链格局。",
+      "reason": "芯片溯源与合规治理升级，反映AI算力出口管制新前线，牵动全球供应链",
+      "impact_areas": [
+        "科技",
+        "地缘",
+        "产业"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "财新网",
+          "url": "https://www.caixin.com/2026-12-01/102510329.html"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV0RjN09DZkx5RUg0ZkNYUXM2NUc3U1d2SUJ6Zm9DWHlEczZhWk10SWhmN3RMT0JWX2c2c0hzdk1lRk9DVko2RkgwUEVsLS01UzVhQ0E0VXFZN1BqZWZnU2h0azZENkNNYjNRX01FOFd6NkZtR1hTRk1rQU1zLW0yNElUNkg2emVvUDRIMWNVX0xRdmdsSVJqRUJ6bw?oc=5"
+        }
+      ],
+      "card": {
+        "category": "科技·芯片",
+        "headline": "英伟达设合规官，芯片去向要追踪",
+        "what": "英伟达新设合规负责人，直接向CEO黄仁勋汇报，并要求海外AI云服务商用位置验证工具追踪芯片流向。",
+        "question": "国内算力租用会更贵吗？",
+        "means": [
+          "云算力租赁价格可能被合规成本推高",
+          "芯片相关行业岗位与订单面临调整"
+        ],
+        "note": "执行范围与细则未完全公开，以官方公告为准。"
+      }
+    },
+    {
+      "title": "美AA级公司债利差逼近A级",
+      "summary": "美国AA级公司债风险溢价逼近A级，AI相关发债潮正颠覆传统避险策略。财新《市场动态》指出，科技巨头为AI基础设施大规模举债，抬升了高等级公司债的供给与定价体系，传统上被视为“避险资产”的AA级债券风险特征向A级靠拢。这一比价关系的极端变化反映AI投资周期对信用市场的结构性冲击。深层看，AI资本开支扩张正通过债券市场传导至整体融资环境，若信用利差持续扭曲，可能影响企业融资成本与投资者资产配置逻辑，是值得警惕的金融信号。",
+      "reason": "重要信用利差关系逼近历史极端，AI发债潮冲击避险定价，金融信号强烈",
+      "impact_areas": [
         "经济金融"
       ],
       "impact_level": "重大",
       "sources": [
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUTM1aFdnS3VUSk9pZGFlczNnbm9vM3hRTnJaTWF4R0pETlo4R1FuVUJhZjA3dFZhd1Y1UVliRzQ5ZnN6U3JLTXJXTFYtNmlfQXFkb2FmR05xckJfSEJWX0JJaFlFcFB6cjZmLTQ5S3BMT0dfMmFnYzN6VHA0OWJpclNsTnIzZERCbDNuZWtRTmp6TWFaR2ZpZ0lJcXd0YlRYa1VMRjdSOFhoMDVaSWdQVTFBOVdDSDRrS1VRb3E1RXIweTQ?oc=5"
-        },
-        {
-          "name": "凤凰网",
-          "url": "https://news.ifeng.com/c/8yUB9LuxTVX"
-        },
-        {
-          "name": "36氪",
-          "url": "https://www.36kr.com/newsflashes/4092348286370308"
+          "name": "财新网",
+          "url": "https://database.caixin.com/2026-12-01/102510278.html"
         }
       ],
       "card": {
-        "category": "能源·油价",
-        "headline": "伊拉克否认退出欧佩克",
-        "what": "伊拉克石油部12月1日否认考虑退出欧佩克的报道，同时确认正与欧佩克磋商提高产量配额。",
-        "question": "下周加油会变便宜吗？",
+        "category": "经济·金融",
+        "headline": "AI发债潮下，避险债券不再避险",
+        "what": "美国AA级公司债风险溢价逼近A级，科技巨头为AI基础设施大规模举债，改变了高等级公司债的供给与定价体系。",
+        "question": "我买的债基还稳得住吗？",
         "means": [
-          "国内成品油调价跟着原油走",
-          "油气与化工行业成本或再波动"
+          "持有债券基金的收益波动可能变大",
+          "企业借钱成本上升或传导到就业"
         ],
-        "note": "配额磋商结果未定，油价仍看后续会议。"
+        "note": "利差走势受多重因素影响，别据此单独决策。"
       }
     },
     {
-      "title": "安理会举行秘书长遴选投票",
-      "summary": "联合国安理会12月1日就下任联合国秘书长人选举行第十轮意向性投票，遴选进程进入关键阶段。意向性投票通过区别常任与非常任理事国的赞成、反对票，逐步筛选候选人，最终需在安理会层面形成推荐共识并避免常任理事国否决。现任秘书长任期临近尾声，本轮投票结果将直接影响下任联合国掌门人的地区归属与政策取向，牵动全球多边治理走向。在气候变化、地区冲突、发展融资等议题交织背景下，新任秘书长的产生对国际秩序协调具有实质意义。",
-      "reason": "联合国秘书长遴选进入实质投票阶段，结果关系全球多边治理方向。",
+      "title": "首款CAR-T大幅降价进医保",
+      "summary": "南方周末报道，首款CAR-T细胞疗法纳入医保后，价格由129万元降至28.86万元，但进院“考题”仍待解，医院准入、支付衔接与临床可及性等问题凸显。CAR-T是血液肿瘤的重要治疗手段，此前高昂价格令多数患者望而却步，纳入医保显著降低个人负担。深层看，高价创新药通过医保谈判进入“以价换量”通道，是创新药支付体系的重要探索，但医院端落地机制、医保基金可持续性与药企回报平衡仍需磨合，对肿瘤患者用药可及性有实质影响。",
+      "reason": "创新疗法大幅降价入医保，直接减轻患者负担，民生与产业双重意义",
       "impact_areas": [
-        "政治",
-        "地缘"
+        "公共卫生",
+        "民生",
+        "医药"
       ],
       "impact_level": "重大",
       "sources": [
         {
-          "name": "凤凰网",
-          "url": "https://news.ifeng.com/c/8yUV4ICEBKc"
+          "name": "南方周末",
+          "url": "https://www.infzm.com/contents/346232"
         }
       ],
       "card": {
-        "category": "国际·联合国",
-        "headline": "联合国新秘书长，正在投票",
-        "what": "联合国安理会12月1日就下任秘书长人选举行第十轮意向性投票，遴选进入关键阶段。",
-        "question": "新秘书长能改变世界乱局吗？",
+        "category": "民生·医保",
+        "headline": "天价抗癌疗法进医保，129万变28万",
+        "what": "首款CAR-T细胞疗法纳入医保后，价格从129万元降至28.86万元，但医院准入、支付衔接与临床可及性等问题仍待解决。",
+        "question": "普通患者多久能用上？",
         "means": [
-          "气候与发展议题的优先级或调整",
-          "关注国际组织招聘与实习机会变化"
+          "血液肿瘤患者的自付负担明显减轻",
+          "能否在本地医院用上还得看落地"
         ],
-        "note": "遴选需避免常任理事国否决，结果仍存变数。"
+        "note": "各医院进药进度不同，具体报销比例以当地为准。"
       }
     },
     {
-      "title": "泽连斯基磋商安全保障",
-      "summary": "乌克兰总统泽连斯基于12月1日与欧盟及北约官员、北约最高指挥官举行会晤，重点讨论对乌安全保障安排。此前美方推动的和平方案令基辅在领土与安全承诺之间面临艰难权衡，乌方力图在停火谈判前锁定具有约束力的安全担保。此次与北约、欧盟的高层协调，是乌方争取军事与政治保障的关键一步，也牵动欧洲安全架构与对俄关系走向。会晤进展关系到俄乌冲突的谈判节奏与欧洲防务自主议程。",
-      "reason": "乌方就安全保障与北约、欧盟密集协调，牵动俄乌谈判与欧洲安全架构。",
+      "title": "桑切斯结束12年党魁生涯",
+      "summary": "西班牙首相桑切斯宣布结束其长达12年的社会党党魁生涯，此前西班牙大选结果显示极右翼Vox党正权衡加入联合政府。纽约时报、BBC及凤凰网报道指出，这一变动发生在欧洲右翼势力上升的背景下，可能重塑西班牙政局与欧洲政治版图。桑切斯退居二线将影响社会党未来路线与欧盟内部力量平衡。深层看，西班牙政局变化是欧洲“右转”趋势的又一注脚，对欧盟移民、财政与对华政策协调均可能带来连锁影响。",
+      "reason": "欧洲主要国家政局生变，多家中外媒体密集报道，牵动欧盟政治版图",
       "impact_areas": [
         "地缘",
         "政治"
@@ -110,200 +196,110 @@
       "sources": [
         {
           "name": "凤凰网",
-          "url": "https://news.ifeng.com/c/8yUH3nzcmZw"
+          "url": "https://original.ifeng.com/c/8yUq5p861xA"
         },
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQVJ4VzZ4cjg3SHRoNklrbXROTl8yVk44SjQ2a1RrdDRSWUN4aHRQNFExcDBodTM5c2ZKcVNCMGZqTG94XzF0RV9BN3NvdElxVzJkWWpFVjN2U3lkdDBSQWxpcmN5MVFFQXBEeXF4U29ENTJadjlpMS05U2JaaldmM0R0RHl0Qi1nbC1tNE9PNA?oc=5"
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "card": {
-        "category": "地缘·俄乌",
-        "headline": "乌克兰忙着锁定安全担保",
-        "what": "泽连斯基12月1日与欧盟、北约官员及北约最高指挥官会晤，讨论对乌安全保障安排。",
-        "question": "俄乌离停火还有多远？",
+        "category": "地缘·欧洲",
+        "headline": "桑切斯卸任党魁，西班牙政坛生变",
+        "what": "西班牙首相桑切斯宣布结束12年社会党党魁生涯，此前大选结果显示极右翼Vox党正权衡加入联合政府。",
+        "question": "欧洲变局会影响我的出国计划吗？",
         "means": [
-          "欧洲能源与航运成本预期或降温",
-          "相关留学、务工与差旅计划可再观望"
+          "去西班牙留学旅游的政策环境或变化",
+          "欧盟对华贸易与关税节奏可能调整"
         ],
-        "note": "安全担保是否具约束力，需看后续谈判文本。"
+        "note": "联合政府组阁结果未定，后续以官方消息为准。"
       }
     },
     {
-      "title": "九国启动防务银行",
-      "summary": "加拿大、乌克兰等九国于12月1日正式启动防务银行机制。该机构旨在为成员国的国防工业、军备采购与安全相关投资提供融资渠道，绕开传统金融体系对防务项目的限制。此举反映欧洲及盟友在安全压力下加速构建自主防务融资能力，也标志着地缘紧张正推动军事—金融联动的制度化。分析认为，防务银行将成为观察各国国防开支扩张与产业链重组的重要平台，对全球军工产业格局与安全政策走向产生中长期影响。",
-      "reason": "九国建立防务融资机制，标志军事与金融联动制度化，影响军工格局。",
+      "title": "超强厄尔尼诺致南方大回暖",
+      "summary": "财新报道，超强厄尔尼诺已经形成，我国南方冬季出现大回暖，部分地区最高气温或打破历史纪录。异常偏暖将影响冬季用电、农业物候与呼吸道疾病传播，也增加极端天气的突发性。厄尔尼诺还与全球多地登革热病例增多相关联。深层看，厄尔尼诺叠加气候变暖正使冬季气候波动加剧，对能源调度、农业生产与公共卫生构成复合压力，暖冬对供暖需求与电网负荷的影响值得持续关注，普通人的出行与健康亦会受其波及。",
+      "reason": "超强厄尔尼诺致南方暖冬或破纪录，气候影响民生与能源农业，公众切身相关",
       "impact_areas": [
-        "地缘",
-        "经济金融",
-        "产业"
-      ],
-      "impact_level": "重大",
-      "sources": [
-        {
-          "name": "凤凰网",
-          "url": "https://news.ifeng.com/c/8yUL7re2uUl"
-        },
-        {
-          "name": "央视网",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBocGQxNlN6dWpNMXpXUkM5UmpJcm5EZGJtVWNPUWlIYnN4cE1HQ2NXQWdLOVZWUDhKNFJGM2dWOGtLLTkwYkdqQXFqRVN2bks5bTdCQkJzaTRxalpXb3hDczE0MFVhclRWblhvMlZLd090Z3VnSURSYQ?oc=5"
-        }
-      ],
-      "card": {
-        "category": "地缘·防务",
-        "headline": "九国合建防务银行，绕开限制",
-        "what": "加拿大、乌克兰等九国12月1日启动防务银行，为国防工业与军备采购提供融资渠道。",
-        "question": "军费扩张会影响我的钱包吗？",
-        "means": [
-          "国防订单增加或带动相关产业链招工",
-          "防务类资产波动加大，留意风险"
-        ],
-        "note": "机制运作细节未公布，实际投放规模待观察。"
-      }
-    },
-    {
-      "title": "以色列签加沙稳定部队协议",
-      "summary": "以色列总理内塔尼亚胡12月1日表示，以色列已签署加沙国际稳定部队地位协议，为国际部队在加沙的部署提供法律与运作框架。这标志着加沙战后安排进入实质推进阶段，涉及停火维持、人道走廊与安全管控等敏感议题。国际稳定部队的构成、授权范围及与以方的关系仍存分歧，其落地效果直接关系到加沙民众的生存状况与地区重建进程，也是检验美方推动的加沙和平框架能否落地的关键观察点。",
-      "reason": "加沙国际稳定部队地位协议签署，推动战后安排实质落地，牵动中东局势。",
-      "impact_areas": [
-        "地缘",
-        "政治"
-      ],
-      "impact_level": "重大",
-      "sources": [
-        {
-          "name": "央视网",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44NU1iR3JHY3dndVliZnlDeXE0MXVlNFdhVVY2ek9DYkhKR2Rnd0cyUi1XaDJ4akhwUlRfOVRteGU2VVNJMXNxRmg0QmhQdzVZeDBWZXl6eFY5eDh6eExOS0l1Ml9WbXg5Z09Uanc1Unp2dU5wWnJiOA?oc=5"
-        }
-      ],
-      "card": {
-        "category": "地缘·中东",
-        "headline": "以色列签署加沙稳定部队协议",
-        "what": "内塔尼亚胡12月1日表示，以色列已签署加沙国际稳定部队地位协议，为部队部署提供框架。",
-        "question": "中东乱局会推高我的油价吗？",
-        "means": [
-          "国际油价与航运保险费仍有波动",
-          "关注中企在中东项目的安全与进度"
-        ],
-        "note": "部队构成与授权范围仍存分歧，落地待观察。"
-      }
-    },
-    {
-      "title": "Anthropic发布AI安全进展",
-      "summary": "Anthropic于12月1日发布格密码学研究论文，称相关量子计算威胁尚未对现实安全系统构成实质风险；同日其CEO Amodei表示，公司主动将下一代大模型预训练推迟约六周，并计划为AI自我改进设置'速度上限'。这一系列动作反映头部AI公司在加速能力竞赛的同时，正同步强化安全治理与自约束机制。此前英国官员Burnham亦警告AI可能超出人类控制、呼吁全球协同。前沿模型的安全边界与治理节奏，正成为影响AI产业格局与监管走向的核心变量。",
-      "reason": "头部AI公司公布量子安全研究与自限速机制，关系前沿AI安全与治理走向。",
-      "impact_areas": [
-        "科技"
-      ],
-      "impact_level": "重大",
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaEhXMEl2bXhsTnFxbTRrQ3JQblZBN0Q2ODI5VDFCa0g5Yll4bzZhNUhUT0VvTmh0ZDJsMUV4RDVmU2pLNlZvdHRWZDJqOVJXNHJnWi1RT1FHRzV5VWx2WS0wTGdkem5sVXp4ZVRlNERaQ0pMM29NZWVWVzJtd0FYel9ydHU2V0FjQ1phbjJJeVczWlU4TnNfSEY4R19TYlRJZklYZEJDeXRkNGJyLVpJUzVFbS1pMENXS1liVVJPM3lGTjM1ZWc?oc=5"
-        },
-        {
-          "name": "36氪",
-          "url": "https://www.36kr.com/newsflashes/4092863369904646"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd1N5b2paTUc1SjRia2ZLRXpmbnJCZ1VqX1ppMy1lUkpIMC02YkJVdG9oMTdfVzF0NkVyNTRZMk1WMnB0bXNlSlNtQzduYnhiMVFGTV9wRUEyZXI0QU1CUEt4cWdSSUhWRlM5elRMaEhTbXZfSXdvTTRxZGYtY0JhSEZLY2V4TUxQZy1LZmx1N1BFc1JKMElTcDdabjJTVXU5VVBuek95TloyVXhnMExXbkhaSUU3QUZJYXFDOGxnSEtsWWc?oc=5"
-        }
-      ],
-      "card": {
-        "category": "科技·AI",
-        "headline": "AI公司主动给自己踩刹车",
-        "what": "Anthropic于12月1日发布格密码学研究论文，并称已将下一代大模型预训练推迟约六周。",
-        "question": "AI变慢，我的工作更稳了吗？",
-        "means": [
-          "AI工具迭代节奏可能暂时放慢",
-          "安全合规岗位需求或继续增加"
-        ],
-        "note": "速度上限如何执行尚未公开细则。"
-      }
-    },
-    {
-      "title": "OpenAI反诉苹果窃密",
-      "summary": "OpenAI于12月1日对苹果提起反诉，指控后者窃取商业机密，标志着两家科技巨头在AI与硬件、系统集成领域的商业摩擦升级为法律战。相关争议或涉及AI功能合作、数据与知识产权归属等核心利益。随着生成式AI深度嵌入操作系统与终端，双方在技术授权、内容供给上的竞争日益激烈。此案进展将影响AI巨头间的合作与竞争边界，也可能为行业知识产权规则提供判例参考。",
-      "reason": "AI与终端巨头商业机密诉讼升级，影响行业合作与知识产权规则走向。",
-      "impact_areas": [
-        "科技",
-        "产业"
-      ],
-      "impact_level": "重大",
-      "sources": [
-        {
-          "name": "凤凰网",
-          "url": "https://news.ifeng.com/c/8yU93JT7fw4"
-        }
-      ],
-      "card": {
-        "category": "科技·诉讼",
-        "headline": "苹果与AI公司因机密打官司",
-        "what": "OpenAI于12月1日对苹果提起反诉，指控后者窃取商业机密，双方摩擦升级为法律战。",
-        "question": "我手机里的AI功能会受影响吗？",
-        "means": [
-          "终端AI功能上线节奏或被打乱",
-          "两家合作条款变化可能抬高成本"
-        ],
-        "note": "案件细节未公开，判决结果以法院披露为准。"
-      }
-    },
-    {
-      "title": "港拟对资料外泄罚款",
-      "summary": "香港近期黑客入侵个案大幅增加，特区政府12月1日表示拟引入资料外泄罚款机制，强化对企业数据泄露事故的责任追究。随着网络攻击手段升级，涉及个人信息的泄露事件直接威胁市民隐私与财产安全，也影响香港作为金融与商业枢纽的数据治理信誉。新机制若落地，将要求企业加大网络安全投入、完善报备义务。这一动向与全球范围内数据合规趋严的趋势一致，对本地居民个人信息保护具有直接意义。",
-      "reason": "香港拟对资料外泄设罚款，直接关系市民个人信息与数据安全保护。",
-      "impact_areas": [
-        "社会",
-        "科技"
+        "生态",
+        "民生",
+        "公共卫生"
       ],
       "impact_level": "重大",
       "sources": [
         {
           "name": "财新网",
-          "url": "https://china.caixin.com/2026-12-01/102510245.html"
+          "url": "https://science.caixin.com/2026-12-01/102510334.html"
         }
       ],
       "card": {
-        "category": "社会·隐私",
-        "headline": "香港拟对资料外泄开罚单",
-        "what": "香港近期黑客入侵个案大幅增加，特区政府12月1日表示拟引入资料外泄罚款机制，追究企业责任。",
-        "question": "我的个人信息能更安全吗？",
+        "category": "民生·天气",
+        "headline": "厄尔尼诺成形，南方暖冬或破纪录",
+        "what": "超强厄尔尼诺已经形成，我国南方冬季出现大回暖，部分地区最高气温或打破历史纪录。",
+        "question": "暖冬会不会影响菜价和电价？",
         "means": [
-          "在港网购与开户的信息保护或加强",
-          "企业网络安全投入增加或推高服务成本"
+          "南方供暖与用电需求可能低于往年",
+          "农作物物候错乱，菜价或有波动"
         ],
-        "note": "罚款额度与生效时间尚未公布，以立法为准。"
+        "note": "气温纪录与影响区域仍有变数，以气象部门预报为准。"
       }
     },
     {
-      "title": "雄忻高铁河北段联调联试",
-      "summary": "雄忻高铁河北段12月1日开始联调联试，标志着这条连接雄安新区与山西忻州的高速铁路进入开通前的关键测试阶段。联调联试主要检验轨道、供电、通信、信号等系统匹配性与运行稳定性，是高铁开通运营前的最后一环。雄忻高铁建成后将成为京津冀与晋中、晋北地区的重要客运通道，缩短区域间通勤与出行时间，对完善华北铁路网络、带动沿线经济与人员往来具有现实作用。",
-      "reason": "雄忻高铁进入开通前联调联试，缩短区域通勤时间，直接影响沿线群众出行。",
+      "title": "安顺12名师范生被解聘引调查",
+      "summary": "贵州安顺12名师范毕业生入职三个月后被通知“不能聘用”，事件引发广泛关注并登上热搜。安顺市回应称高度重视，已成立联合调查组开展调查。此事涉及基层教师招聘的程序合规与毕业生就业权益，暴露出部分地区在编制、招聘流程上的管理漏洞。深层看，在就业压力较大的背景下，此类“入职后被解聘”事件易引发对基层用工规范与公信力的质疑，如何保障求职者权益、完善招聘与编制衔接机制成为待解问题，对师范生就业预期有直接影响。",
+      "reason": "入职即被解聘登上热搜，触及基层招聘规范与毕业生就业权益，社会关注度高",
       "impact_areas": [
         "社会",
-        "产业"
+        "民生",
+        "就业"
       ],
       "impact_level": "重大",
       "sources": [
         {
-          "name": "央视网",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WN1duU2FoWEkzYnZicWttZ3FTcXlmb3FYNnhsTjJRVkxUV1p6bmJUUzE4Rl94UXh6MS1KRHJzdkFSa2tEUkFKMFpNLU9USFZPdDBiRWpTQlU0OEVrY0xrZlNWb25keDVEUWhoT21BS0psTTRIaWRyYg?oc=5"
+          "name": "澎湃新闻",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45QlduTzUxSWZXbFJiU0ZZZzZVMGk1VDhMNzlPblJOMWphaFJ1dERJNFhzMXI3a0ViREE2VXdBSmc5N2RsR2hkaHZQMWN1bHpRUVVMZ2xjaDBHYks1RFZnRg?oc=5"
         }
       ],
       "card": {
-        "category": "社会·交通",
-        "headline": "雄忻高铁开始联调联试",
-        "what": "雄忻高铁河北段12月1日开始联调联试，检验轨道、供电、信号等系统，是开通前最后一环。",
-        "question": "回家能少坐几个小时车？",
+        "category": "社会·就业",
+        "headline": "12名师范生入职三月后被解聘",
+        "what": "贵州安顺12名师范毕业生入职三个月后被通知不能聘用，事件登上热搜，当地已成立联合调查组开展调查。",
+        "question": "说好的编制还能作数吗？",
         "means": [
-          "雄安到忻州通勤时间将明显缩短",
-          "沿线房价与招工机会或跟着变化"
+          "报考基层岗位要看清合同与编制",
+          "师范生就业预期或更谨慎保守"
         ],
-        "note": "具体开通时间与票价以铁路部门公告为准。"
+        "note": "调查结论尚未公布，招聘程序细节待官方披露。"
+      }
+    },
+    {
+      "title": "生物制造五年规划发布",
+      "summary": "生物制造产业五年规划发布，提出到2030年培育10个500亿元级产业集群。规划聚焦生物制造在医药、化工、材料等领域的应用，旨在以合成生物等技术推动传统产业绿色转型，打造新的增长点。财新报道指出，生物制造被视为继信息技术之后的重要产业方向，政策加码将带动相关投资与产业链布局。深层看，该规划是国家级产业战略的落地，将加速合成生物学、生物基材料等赛道发展，对产业格局、技术自主与地方招商引资产生中长期影响。",
+      "reason": "国家级生物制造产业规划落地，明确千亿级集群目标，产业格局影响深远",
+      "impact_areas": [
+        "产业",
+        "科技",
+        "政策"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "财新网",
+          "url": "https://www.caixin.com/2026-12-01/102510252.html"
+        }
+      ],
+      "card": {
+        "category": "产业·政策",
+        "headline": "生物制造规划发布，瞄准500亿集群",
+        "what": "生物制造产业五年规划发布，提出到2030年培育10个500亿元级产业集群，聚焦医药、化工、材料等领域应用。",
+        "question": "这波产业风口和我找工作有关吗？",
+        "means": [
+          "合成生物、生物基材料岗位或增多",
+          "化工与材料行业将加速绿色改造"
+        ],
+        "note": "地方配套细则未出，落地节奏需持续跟踪。"
       }
     }
   ],
-  "total_fetched": 150,
-  "generated_at": "2026-12-01T07:26:50.491386+08:00"
+  "total_fetched": 261,
+  "generated_at": "2026-12-01T12:27:09.517140+08:00"
 }
