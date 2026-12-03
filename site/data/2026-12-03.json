@@ -2,9 +2,9 @@
   "date": "2026-12-03",
   "news": [
     {
-      "title": "金正恩访华 中朝高层密集互动",
-      "summary": "据凤凰网、财新网报道，12月3日朝鲜最高领导人金正恩在华参访行程密集：参观天津市规划展览馆与天津古文化街，随后参访中共中央党校，并与习近平夫妇举行茶叙，当日启程回国。这是金正恩近年来少有的多日访华行程，参观地点涵盖城市规划、历史文化与党的干部培训体系，具有超出礼节性访问的象征意义。访问期间，中朝双方就双边关系与地区局势交换意见。此次访问发生在东北亚安全格局敏感期——日本正加速增加防卫费、在北海道部署远程导弹，俄方亦就日本再军事化发出警告。中朝高层互动升温，对半岛无核化进程、东北亚安全架构以及区域经济合作走向均构成重要变量，后续需关注双方是否达成实质性经济与安全安排。",
-      "reason": "中朝最高层互动为本周最重要地缘外交事件，多源密集报道，牵动东北亚安全格局",
+      "title": "金正恩访华获圆满成功",
+      "summary": "朝鲜劳动党总书记、国务委员长金正恩近日对中国进行访问，外交部评价此访取得圆满成功。访问期间，金正恩参观了天津港、天津古文化街，并到访当地一家乳品企业，当场品尝牛奶，随后启程回国。此访发生在朝鲜半岛局势及东北亚地缘格局持续演变背景下，是中朝高层交往的又一次重要互动。访问涉及经贸、口岸物流与人文交流等多个层面，天津作为北方重要港口城市成为行程重点，释放出双方深化务实合作的信号。中长期看，高层互访有助于稳定区域预期，对东北亚安全架构、边境贸易和相关产业链具有指引意义，其后续成果落地情况值得持续跟踪。",
+      "reason": "朝鲜最高领导人访华并获官方定性为圆满成功，牵动东北亚地缘格局，多源密集报道，热度与影响俱高。",
       "impact_areas": [
         "地缘",
         "政治"
@@ -13,101 +13,96 @@
       "sources": [
         {
           "name": "凤凰网",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBZMUF5dU1TTkF1dEVZV0h6SHVzOFduQUhWeEFBZ0t2NFhmbVZkdndDckw0WjFBTUxOOVl3aGdWVFdPREE4SEkwMVdmSkY?oc=5"
-        },
-        {
-          "name": "财新网",
-          "url": "https://photos.caixin.com/2026-12-03/102511223.html"
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5JSzhEQmhnbUZjUzZIVFRNQTl2ZGpSNkFQYU82NnF1aWdZWjJfdkJ0cDdoTEF5SzBONDRDb2xzNlIyNEhWaVVMUUQ0LUo?oc=5"
         },
         {
           "name": "凤凰网",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE02d01OTnhMRnItRTFZSndzc2JwbGJ4bEZkZGtwWUh1a0ZLdDBDR0ljNUpmN05iWFJJOWhTbVVUOVVESWRZUTRxUlNEU2E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4tM0lxNWVlUkZmSU5mMVhoblRQREkyYlVidjgzZ1pCS3ZDLVNkT0EwUUZCNkZXRmdDcjNnTVc5blBpZWc2dXkwMUpRbFA?oc=5"
         }
       ],
       "card": {
         "category": "地缘·外交",
-        "headline": "金正恩多日访华，行程不一般",
-        "what": "12月3日金正恩在天津参观规划展览馆和古文化街，随后到中央党校与习近平夫妇茶叙，当日回国。",
-        "question": "半岛局势会波及我的钱包吗？",
+        "headline": "金正恩访华行程聚焦天津",
+        "what": "朝鲜最高领导人金正恩近日访华，外交部称此访圆满成功。行程包括天津港、古文化街，还到一家乳品企业品尝牛奶后回国。",
+        "question": "边境贸易会跟着松动吗？",
         "means": [
-          "边境贸易与旅游线路或先受影响",
-          "东北亚紧张会推高能源与航运成本"
+          "丹东口岸生意和物流或先有变化",
+          "区域局势稳一分，海运费少一分波动"
         ],
-        "note": "访问成果以官方发布为准，实质安排仍待观察。"
+        "note": "后续合作能否落地，要看口岸和经贸细则。"
       }
     },
     {
-      "title": "巴菲特去世 全球财经界集中追忆",
-      "summary": "据路透社与财新网12月3日报道，沃伦·巴菲特去世，全球财经媒体集中回顾其投资哲学与商业遗产。路透Breakingviews评论认为，巴菲特留下的并非单一企业，而是资本配置理念与股东文化上的两处难以填补的空白；财新则梳理其投资生涯中的神来之笔与罕见失算，并回顾其承诺捐出几乎全部财富、一生仅花费不到1%个人财产的安排。伯克希尔长期作为全球资本市场稳定器与价值投资标杆，其继任安排、巨额现金储备的处置方向，以及保险与实业板块的战略连续性，将成为未来数月全球投资者关注的核心议题。市场同时关注其慈善信托资产的大规模流向对公益与医疗研究领域的影响。",
-      "reason": "价值投资时代标志性人物离世，涉及万亿美元资产安排与全球资本配置走向",
+      "title": "潘功胜警示AI金融风险",
+      "summary": "中国人民银行行长潘功胜12月3日就全球人工智能产业链与金融风险发表看法，指出全球AI产业链高度关联，金融风险的跨境传染需引起警惕。同日他还会见有关国际经济组织负责人。此番表态将AI产业与系统性金融风险直接挂钩，指出算力、芯片、模型等环节的全球分工使风险传导路径更加复杂，一旦某一环节出现剧烈波动，可能通过资本市场与信贷链条跨境扩散。这被视为监管层对AI热潮下潜藏金融隐患的提前预警，对科技企业融资环境、跨境资本流动监管及金融机构风险敞口管理具有指向意义，后续监管细则走向值得关注。",
+      "reason": "央行行长将AI产业链与跨境金融风险挂钩，涉及监管取向，被澎湃、财新、36氪、虎嗅多源密集报道。",
       "impact_areas": [
-        "经济金融"
+        "经济金融",
+        "科技"
       ],
-      "impact_level": "现象级",
+      "impact_level": "重大",
       "sources": [
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPekZVa0hfX242MVR0YXNfNzgteXBRdHlPRzFFeExLN3dTWFdFTmFQMGJoYmJIVi1uUk1Fd1ZaTWhfOXNzc2ZhNjVaWnNsSG5CaVFFWjRzU2tvYU5mdWp2dGNPQ1l0ai0zWktWNGRpQVp4UDZLU2M2VDZKTnhJTnJKNFhTd2o1cXVhMDh4TnZEVzJPclZpQklpSHhZS01xcm1ZbTdJZ241aDFqVFk?oc=5"
+          "name": "澎湃新闻",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzbVpfYnd1bFphUnFhaF8xX3NOZGFjY0pIVmFkTGZIajZER3FBUkhDS2JkbDV3V3ZqRzNONmxteW43cUptWi0zUU5QNzhSX1FWU1RPeTBURjlWWmxKTlRCSA?oc=5"
         },
         {
           "name": "财新网",
-          "url": "https://database.caixin.com/2026-12-03/102511240.html"
+          "url": "https://finance.caixin.com/2026-12-03/102511263.html"
         },
         {
-          "name": "财新网",
-          "url": "https://database.caixin.com/2026-12-03/102511203.html"
+          "name": "36氪",
+          "url": "https://www.36kr.com/newsflashes/4096340376011523"
         }
       ],
       "card": {
-        "category": "经济·投资",
-        "headline": "巴菲特去世，价值投资留下空白",
-        "what": "12月3日路透社等媒体报道巴菲特去世，全球财经界回顾其投资哲学与捐赠安排，他曾承诺捐出几乎全部财富。",
-        "question": "他留下的现金会怎么用？",
+        "category": "经济·金融",
+        "headline": "央行点名AI跨境金融风险",
+        "what": "央行行长潘功胜12月3日表示，全球AI产业链高度关联，金融风险跨境传染需警惕，同日会见国际经济组织负责人。",
+        "question": "我的AI基金要跟着波动吗？",
         "means": [
-          "持有美股基金的人可能先感到波动",
-          "伯克希尔继任与现金投向值得长期看"
+          "AI相关股票和基金波动可能变大",
+          "科技公司融资和跨境资金管理会更严"
         ],
-        "note": "继任安排与资产处置细节未明，以公司公告为准。"
+        "note": "后续监管细则未定，以官方口径为准。"
       }
     },
     {
-      "title": "基辅遭俄大规模袭击 至少25死",
-      "summary": "据BBC报道，12月3日俄罗斯对乌克兰多地发动大规模袭击，首都基辅受损严重，包括歌剧院在内的民用设施被击中，官方通报至少25人死亡，德国驻基辅使馆建筑亦遭破坏。美方对此发出警告，国务卿鲁比奥称乌克兰战争存在向其他国家外溢的风险；俄外交部发言人扎哈罗娃则明确表示俄罗斯不会向乌克兰支付任何形式赔偿。此轮袭击发生在美方推动停火谈判的敏感节点，攻击范围覆盖外交机构周边与核心文化设施，意味着冲突烈度未见收敛。袭击还令欧洲安全议题再度升温：北约近期在俄周边密集军演，40架战机协同演练，日本亦加速部署远程导弹。冲突长期化对欧洲能源价格、粮食运输与防务开支构成持续压力。",
-      "reason": "俄乌冲突烈度升级并波及外交机构，多家中英文媒体同步报道，牵动欧洲安全格局",
-      "impact_areas": [
-        "地缘",
-        "政治"
-      ],
-      "impact_level": "现象级",
-      "sources": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "央视网",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5CUXY0cUFWQWpPOWlEV1JPX001ZF9wVEdLVDd4NDBRdlk0NGtFcmNWTmdzMEIya2c3RmFjMXU0N3AwSzh0U00xRXlDSThkY1czNVhyZDNMcmVOcW02NUlnNzVRQlNRcVI5UGNRTmIydXF1Y05ZeWtucA?oc=5"
-        }
-      ],
-      "card": {
-        "category": "地缘·冲突",
-        "headline": "基辅遭袭已致25人死亡",
-        "what": "12月3日俄罗斯对乌克兰多地发动大规模袭击，基辅歌剧院等民用设施被击中，官方通报至少25人死亡。",
-        "question": "这场战争会推高我的生活成本吗？",
-        "means": [
-          "欧洲能源与粮食价格或再起波动",
-          "相关航班绕飞，机票和时间成本上升"
-        ],
-        "note": "停火谈判仍在推进，局势走向以各方通报为准。"
-      }
-    },
-    {
-      "title": "美NSA警告AI突破威胁加密安全",
-      "summary": "据路透社12月3日报道，美国国家安全局（NSA）表示，近期人工智能公司在密码分析领域取得的进展对现有加密体系构成“重大威胁”，部分已被广泛使用的加密算法可能比预期更早失效。同日，亚马逊、苹果、微软等科技巨头联合签署公开倡议，敦促产业界与政府加速向后量子密码（PQC）迁移，压缩既有时间表。这意味着网络安全基础设施面临一轮系统性换血：金融支付、政务系统、云服务与物联网设备的加密层需重新设计并完成合规改造。对国内产业而言，涉及国产密码算法升级、算力与芯片侧硬件加速需求；对投资端，密码安全、量子通信与数据合规服务赛道的中长期需求确定性上升，同时旧有加密资产面临提前淘汰的会计与运维成本。",
-      "reason": "AI能力突破直接冲击全球加密基础设施，科技巨头联署要求加速升级，影响所有数字系统",
+      "title": "高盛：全球AI投资将达1.8万亿",
+      "summary": "高盛发布预测称，明年全球人工智能投资额将飙升至1.8万亿美元，并指出稀缺资源的重心正从芯片转向电力与设备。这意味着AI竞赛的瓶颈环节发生迁移：随着算力集群大规模扩张，电力供给、电网容量、散热与配套设备成为制约数据中心落地的关键，相关产业链的定价权与投资价值随之上升。该判断对能源、电力设备、数据中心基建等板块构成重要指引，也解释了近期电力与设备类资产受追捧的逻辑。若预测兑现，全球资本开支结构将发生显著再平衡，对能源价格、区域电力供需及制造业订单产生连锁影响，是判断明年科技与能源交叉行情的关键坐标。",
+      "reason": "顶级投行给出明年AI投资1.8万亿美元并指出瓶颈转向电力设备，是重要的产业与资本开支信号。",
       "impact_areas": [
         "科技",
-        "经济金融"
+        "经济金融",
+        "产业"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "36氪",
+          "url": "https://www.36kr.com/newsflashes/4096388782031620"
+        }
+      ],
+      "card": {
+        "category": "科技·产业",
+        "headline": "AI投资1.8万亿，瓶颈变电力",
+        "what": "高盛预测，明年全球人工智能投资额将升至1.8万亿美元，并指出稀缺资源重心正从芯片转向电力与设备。",
+        "question": "电费会跟着涨吗？",
+        "means": [
+          "电力设备和电网岗位需求或增加",
+          "数据中心附近电价和用地会更紧张"
+        ],
+        "note": "这是投行预测，能否兑现要看明年资本开支。"
+      }
+    },
+    {
+      "title": "NSA警告AI威胁加密安全",
+      "summary": "美国国家安全局（NSA）表示，人工智能企业近期的技术突破对现有加密体系构成「重大威胁」，多家科技公司随即紧急呼吁加强先进安全防护。核心问题在于，AI能力的跃升可能大幅缩短破解传统加密算法所需时间，使金融、通信、政务等依赖加密传输的系统面临被攻破的风险。这一警告将AI安全议题从模型层面推向了底层基础设施层面，涉及数据主权、网络安全与国家安全。相关表态可能推动各国加快抗量子加密迁移与安全标准更新，对网络安全产业、芯片安全模块及合规改造市场形成长期需求，也加剧了AI企业与监管之间的博弈。",
+      "reason": "NSA与科技公司同时就AI对加密体系的威胁发出警告，跨Reuters、BBC多源报道，关乎全球网络安全底座。",
+      "impact_areas": [
+        "科技",
+        "安全",
+        "地缘"
       ],
       "impact_level": "重大",
       "sources": [
@@ -116,206 +111,205 @@
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQTdNUHdqTEFoaUxfaUc0TzdnSjB2Z0FBZU9Ma1BHOFlBdnFhSDJXYTdOOGFYempYQVA1WnUtQUlsamVYXzY4eFFya04zVVVWWFVETHlBYm51d01qMFhGdEtvWlBxRzVtUDBXX0RjVWZLdVRBLTF6SmlCZk1meTZVMUVwU1J2enZ4N0xJcEZxOXhhb3NMbU1QMU53WlNCZGNyRnJ5cDZxV0h4djhJSXdQaTdjeU9vQ2cwLU8xYnJsN2Y?oc=5"
         },
         {
-          "name": "36氪",
-          "url": "https://www.36kr.com/newsflashes/4095950854849027"
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
         }
       ],
       "card": {
         "category": "科技·安全",
-        "headline": "AI威胁加密，全网密码要换血",
-        "what": "12月3日美国国安局称，AI在密码分析上的进展对现有加密体系构成重大威胁，部分常用算法或比预期更早失效。",
-        "question": "我的支付和账号还安全吗？",
+        "headline": "AI逼近破解加密，各国要换锁",
+        "what": "美国国安局表示，AI企业近期技术突破对现有加密体系构成重大威胁，多家科技公司呼吁加强先进安全防护。",
+        "question": "我的支付和聊天还安全吗？",
         "means": [
-          "银行App与支付系统将陆续升级加密",
-          "密码安全与量子通信岗位需求会增加"
+          "银行和支付系统要花钱升级安全",
+          "网安岗位和合规改造需求会变多"
         ],
-        "note": "迁移时间表未定，个人无需自行操作，关注官方升级提示。"
+        "note": "威胁细节尚未公开，需看各国加密标准更新。"
       }
     },
     {
-      "title": "美战略石油储备降至历史低点",
-      "summary": "据凤凰视频12月3日报道，美国原油库存继续增加，而战略石油储备（SPR）已降至历史低点。商业库存累积与战略储备见底并存，意味着美国应对供应冲击的缓冲能力明显削弱，政策补库需求上升。同日，伊朗警告称若其能源设施遭袭将实施报复，中东风险溢价重新抬头。两相叠加，全球原油定价的政策敏感度提高：一旦出现供应中断，缺少SPR缓冲将使价格波动更加剧烈；反之，若美方启动大规模补库，将形成实质性的新增需求，改变当前供需平衡。对国内市场而言，国际油价波动直接传导至成品油调价窗口与化工产业链成本，战略储备低位亦可能改变全球原油贸易流向与运费结构。",
-      "reason": "战略储备创历史低位叠加中东风险预警，属典型消息面极值信号，直接影响油价与化工链",
+      "title": "欧洲天然气库存创十年最大降幅",
+      "summary": "数据显示，欧洲天然气库存出现近十年同期最大降幅，供暖季初期库存消耗速度显著快于往年。这一变化与冬季用气需求上升、部分地区供应偏紧以及补库节奏放缓有关，反映欧洲能源供需格局正重新趋紧。库存快速下滑将直接影响TTF气价走势与冬季供应安全预期，若寒潮持续，欧洲可能被迫高价补充现货，推升全球LNG现货价格并传导至亚洲市场。对化工、电力、化肥等能源密集型产业而言，成本压力或再度上升；对全球能源贸易与航运格局亦构成扰动。这是值得高度关注的能源价格与供需信号，后续库存与气温走势是关键变量。",
+      "reason": "欧洲天然气库存创近十年同期最大降幅，是能源供需与价格的重要消息面信号，直接影响全球气价与产业链成本。",
       "impact_areas": [
         "经济金融",
-        "地缘"
-      ],
-      "impact_level": "重大",
-      "sources": [
-        {
-          "name": "凤凰视频",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9Wbnc2S2lXYWRhVE02SWF4alFocjluangxWDQtaURVZHRkc3JqLTdEX0pBYWFYVUQ1STY2NDBTYkt0R1BLdURZbA?oc=5"
-        },
-        {
-          "name": "凤凰视频",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBPMHFqUVloX21vaXhKLUZmbUh5U3BGdFdrVmxnU1Iwd09hRmZFMWJycWpUeVNsTVFuUVdLTWgtZ2JHRXBNUDVncg?oc=5"
-        }
-      ],
-      "card": {
-        "category": "经济·油价",
-        "headline": "美国油储见底，油价波动变大",
-        "what": "12月3日报道，美国原油商业库存增加，战略石油储备降至历史低点；同日伊朗警告若能源设施遭袭将报复。",
-        "question": "下周加油会不会更贵？",
-        "means": [
-          "成品油调价窗口波动可能更频繁",
-          "化工、物流成本或先感受到压力"
-        ],
-        "note": "国内油价按十个工作日一调，以发改委公告为准。"
-      }
-    },
-    {
-      "title": "美铜进口骤降 贸易流向转向中国",
-      "summary": "据财新网12月3日报道，美国铜进口量骤降近半，全球铜贸易流向正在转向中国。此前美方关税预期引发的提前囤货效应消退，纽约、伦敦与上海三地价差结构随之重塑，亚洲尤其是中国市场重新成为铜资源的吸收端。同期，必和必拓批准智利Vicuña铜矿项目第一阶段投资，显示矿业资本开支在铜价高位下重启，但新增产能释放普遍需五至七年，短期供给弹性有限。铜作为电网、数据中心与新能源的关键原料，其贸易流向变化直接影响冶炼加工费、保税区库存与下游电缆、家电企业的原料成本。市场关注沪铜与伦铜价差是否出现新的极端偏离，以及中国冶炼端议价能力的边际变化。",
-      "reason": "铜全球贸易流向重新分配并伴随价差异动，对有色金属产业链与制造业成本影响直接",
-      "impact_areas": [
-        "经济金融",
-        "产业"
-      ],
-      "impact_level": "重大",
-      "sources": [
-        {
-          "name": "财新网",
-          "url": "https://database.caixin.com/2026-12-03/102511217.html"
-        },
-        {
-          "name": "36氪",
-          "url": "https://www.36kr.com/newsflashes/4095902887821826"
-        }
-      ],
-      "card": {
-        "category": "产业·有色",
-        "headline": "美国铜进口骤降，货源流向中国",
-        "what": "12月3日报道，美国铜进口量骤降近半，全球铜贸易流向转向中国，纽约、伦敦、上海三地价差结构随之重塑。",
-        "question": "家电和电线会跟着涨价吗？",
-        "means": [
-          "电缆、家电的原料成本可能抬升",
-          "有色冶炼与贸易岗位机会或有变化"
-        ],
-        "note": "新增铜矿产能需五到七年，短期供给弹性依然有限。"
-      }
-    },
-    {
-      "title": "潘功胜警示AI金融风险跨境传染",
-      "summary": "据财新网与36氪12月3日报道，央行行长潘功胜公开表示，全球人工智能产业链高度关联，金融风险的跨境传染需要高度警惕，并宣布将进一步完善人工智能企业融资支持体系；同时指出中国资本市场正从传统产业占较大比重，逐步转向科技创新企业占更大比重。这一表态明确了两个政策方向：一是对AI相关融资、估值与跨境资本流动加强监测，防范产业链单点风险向金融体系传导；二是通过债券、股权与信贷工具扩大对AI企业的资金供给。此前富时中国指数已完成调整，金融类权重下调、科技股下沉，反映指数层面的结构变迁。监管在“支持创新”与“防风险”之间的平衡节奏，将直接影响科技板块的融资环境与估值中枢。",
-      "reason": "央行行长同时定调AI风险监测与融资支持，是影响科技板块融资环境的关键政策信号",
-      "impact_areas": [
-        "经济金融",
-        "科技"
-      ],
-      "impact_level": "重大",
-      "sources": [
-        {
-          "name": "财新网",
-          "url": "https://finance.caixin.com/2026-12-03/102511263.html"
-        },
-        {
-          "name": "36氪",
-          "url": "https://www.36kr.com/newsflashes/4095843880534530"
-        },
-        {
-          "name": "36氪",
-          "url": "https://www.36kr.com/newsflashes/4095850800923400"
-        }
-      ],
-      "card": {
-        "category": "政策·金融",
-        "headline": "央行定调AI，支持融资也防风险",
-        "what": "12月3日央行行长潘功胜表示，要警惕AI产业链金融风险跨境传染，同时完善AI企业融资支持体系。",
-        "question": "AI公司融资会变容易吗？",
-        "means": [
-          "AI企业贷款和债券渠道可能更通畅",
-          "科技板块估值波动会更受监管影响"
-        ],
-        "note": "具体融资工具与监测细则尚未公布，以官方文件为准。"
-      }
-    },
-    {
-      "title": "DeepSeek开源昇腾推理代码",
-      "summary": "据澎湃新闻与虎嗅12月3日报道，DeepSeek开源了生产级昇腾推理代码，实现国产算力上大模型全链条跑通，昇腾算力对外报价为每小时118元。这是国产芯片与大模型协同从“能跑通”走向“可生产”的关键一步：此前国产算力在算子兼容、推理效率与部署工具链上存在明显短板，开源生产级代码意味着更多企业可直接复用，降低迁移成本。对产业链而言，受益环节包括国产AI芯片、服务器与液冷散热、算力租赁与推理服务商；对模型厂商而言，训练与推理成本的下降空间被打开，同时降低了对单一海外芯片供应的依赖。后续需观察昇腾产能供给、集群稳定性以及推理时延能否满足商业化场景要求。",
-      "reason": "国产算力与大模型全链条跑通并公开成本，直接关系到AI产业自主可控与推理成本曲线",
-      "impact_areas": [
-        "科技",
-        "产业"
-      ],
-      "impact_level": "重大",
-      "sources": [
-        {
-          "name": "澎湃新闻",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGbjE1ZjFzYnlDdWFVZVhLR3AwLUpQaFpJZmE4V1d6aDAwRWRoVm5zV1c4UDZyamlxZngyU2VxMDRwb2F3dlMwQTVUVERhOHh1WnVFVnhuVFpMMFo2ejZwRDgwY09hLWJwQzB5SEplcnRzdw?oc=5"
-        },
-        {
-          "name": "虎嗅",
-          "url": "https://www.huxiu.com/article/4910500.html"
-        }
-      ],
-      "card": {
-        "category": "科技·算力",
-        "headline": "国产芯片跑通大模型，成本降了",
-        "what": "12月3日DeepSeek开源生产级昇腾推理代码，国产算力上大模型全链条跑通，昇腾算力对外报价每小时118元。",
-        "question": "用AI会更便宜吗？",
-        "means": [
-          "AI服务价格和调用成本有下降空间",
-          "国产芯片、算力租赁岗位需求上升"
-        ],
-        "note": "昇腾产能与集群稳定性仍待观察，商业化时延需验证。"
-      }
-    },
-    {
-      "title": "12306上线静音车厢新功能",
-      "summary": "据财新网12月3日报道，铁路12306功能上新，围绕静音车厢推出新的选择机制，乘客可在购票时表达是否需要静音车厢，也可选择“不为我分配静音车厢”。这意味着静音车厢从少数车次的试点配置，逐步转为可自主勾选的常规服务选项，涉及车次覆盖范围、席位分配算法与车厢现场管理的配套调整。对通勤与长途出行的乘客而言，安静办公或休息的确定性提高，但同时需要遵守相应的行为规范，违规可能被劝离或调整席位。铁路客运服务持续向精细化、差异化演进，静音车厢、计次票、灵活改签等产品的迭代，正在重塑中长途出行的体验与定价逻辑，后续需关注是否延伸至更多车次与席别。",
-      "reason": "铁路客运服务规则调整，直接关系数亿人次出行体验，属全国范围有效的民生政策",
-      "impact_areas": [
-        "社会",
-        "出行"
-      ],
-      "impact_level": "重大",
-      "sources": [
-        {
-          "name": "财新网",
-          "url": "https://mini.caixin.com/2026-12-03/102511197.html"
-        }
-      ],
-      "card": {
-        "category": "社会·出行",
-        "headline": "12306可自选静音车厢了",
-        "what": "12月3日铁路12306上线新功能，购票时可选择是否需要静音车厢，也可选择不为我分配静音车厢。",
-        "question": "选了静音车厢要注意什么？",
-        "means": [
-          "长途办公和休息的确定性提高了",
-          "车厢内喧哗可能被劝离或调座"
-        ],
-        "note": "静音车厢覆盖车次与席别有限，以购票页面显示为准。"
-      }
-    },
-    {
-      "title": "槟榔企业暂停采购 多地校园禁售",
-      "summary": "据虎嗅12月3日报道，槟榔行业出现结构性转折：头部企业暂停采购槟榔果，多地推进“校园一公里”禁售令，千亿规模赛道步入深水区。暂停采购意味着上游种植端订单骤减，海南、湖南主产区收购价格与农户收入承压，中游加工企业面临库存与现金流压力。校园周边禁售则将渠道限制从广告管控延伸至终端零售，进一步压缩增量消费人群。此前槟榔已被多地纳入与烟草类似的健康警示管理框架，其致癌风险争议持续发酵。监管口径趋严叠加头部企业收缩，行业或加速向少数合规品牌集中，同时倒逼地方产业转型。对消费者而言，购买便利度下降与警示强化，构成实质性的健康风险提示。",
-      "reason": "头部企业停采叠加多地校园禁售令，千亿槟榔产业格局生变，涉及农户与消费者健康",
-      "impact_areas": [
         "产业",
-        "公共卫生",
-        "社会"
+        "生态"
       ],
       "impact_level": "重大",
       "sources": [
         {
-          "name": "虎嗅",
-          "url": "https://www.huxiu.com/article/4910504.html"
+          "name": "36氪",
+          "url": "https://www.36kr.com/newsflashes/4096352493961733"
         }
       ],
       "card": {
-        "category": "产业·健康",
-        "headline": "槟榔遇冷，头部企业暂停采购",
-        "what": "12月3日报道，槟榔头部企业暂停采购槟榔果，多地推进校园一公里禁售，海南、湖南主产区收购价承压。",
-        "question": "身边小店还能买到槟榔吗？",
+        "category": "经济·能源",
+        "headline": "欧洲气库掉得快，气价要抬头",
+        "what": "数据显示，欧洲天然气库存出现近十年同期最大降幅，供暖季初期消耗速度明显快于往年。",
+        "question": "今年冬天取暖费会贵多少？",
         "means": [
-          "校园周边渠道收窄，买起来不方便",
-          "种植户与加工厂收入短期承压"
+          "化工化肥等用气行业成本或再上升",
+          "亚洲LNG现货价可能被一起带高"
         ],
-        "note": "各地禁售范围与执行节奏不同，以当地公告为准。"
+        "note": "关键看后续气温与补库节奏，别只看一时。"
+      }
+    },
+    {
+      "title": "俄乌冲突升级 基辅遭袭",
+      "summary": "俄罗斯对乌克兰首都基辅发动新一轮打击，多处民用设施受损，其中包括靠近基辅歌剧院的无人机袭击，造成平民伤亡。乌方称防空系统拦截部分目标，但仍有多起命中。与此同时，俄外交部发言人扎哈罗娃明确表示，俄罗斯不会向乌克兰进行任何「赔偿」，显示双方在战后责任与谈判条件上的分歧依旧尖锐。美国方面警告乌克兰战争存在向其他国家外溢的风险。冲突进入新的高强度阶段，袭击波及文化设施与城市中心，加剧人道压力并推高欧洲安全风险溢价，对能源、粮食价格及地区局势稳定构成持续扰动。",
+      "reason": "俄乌冲突升级、基辅遭袭并波及民用设施，叠加外交僵局，跨BBC、NYTimes、央视多源报道，地缘热度高。",
+      "impact_areas": [
+        "地缘",
+        "政治",
+        "安全"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "央视网",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5CUXY0cUFWQWpPOWlEV1JPX001ZF9wVEdLVDd4NDBRdlk0NGtFcmNWTmdzMEIya2c3RmFjMXU0N3AwSzh0U00xRXlDSThkY1czNVhyZDNMcmVOcW02NUlnNzVRQlNRcVI5UGNRTmIydXF1Y05ZeWtucA?oc=5"
+        }
+      ],
+      "card": {
+        "category": "地缘·冲突",
+        "headline": "基辅再遭袭击，谈判更难了",
+        "what": "俄罗斯对乌克兰首都基辅发动新一轮打击，多处民用设施受损，含靠近歌剧院的无人机袭击，造成平民伤亡。",
+        "question": "油价和粮价会再涨吗？",
+        "means": [
+          "欧洲航线绕飞，机票和运费或变贵",
+          "小麦玉米等粮食价格波动会传导到餐桌"
+        ],
+        "note": "双方在赔偿和谈判条件上分歧仍大，短期难缓和。"
+      }
+    },
+    {
+      "title": "金价暴跌 印度借贷承压",
+      "summary": "国际金价近期大幅下跌，印度多家贷款机构正寻求央行提供缓解措施，因为金价下挫令以黄金作抵押的借款人面临压力。在印度，黄金是重要的抵押融资工具，价格下跌会压低抵押物估值，触发追加保证金或强制平仓，进而波及家庭与小微企业的信贷安全。与此同时，金价走低也被视为并购市场的一剂强心针，涉及约260亿美元规模的并购争夺因黄金资产重估而生变。金价剧烈波动反映全球避险情绪与美元流动性变化，对各国央行储备、黄金产业链及以金为锚的信贷体系均构成冲击，后续走势与印度央行应对值得关注。",
+      "reason": "金价暴跌造成印度黄金抵押信贷承压并牵动260亿美元并购，是贵金属价格异动的重要消息面信号。",
+      "impact_areas": [
+        "经济金融",
+        "产业"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbHdVQ19PREV2WUUyNlR2TTBfM3hWbXhMTTNoSXRyMUJZNkJJMUdqd0Q5OHpiV1dGQ2xSWFVpVWpMaExpajFxZ3c3eGV4aHU4ZlBNYVdwMGJzNG1reE1oSnhoXy1OX0hvRmU2NTRCcTVxUW9pb3l3UDczeEZQUjhlVTY0dFhjUmZVVlVMVFVOVHBVLXg1ZW9pdWNCcXpfMHdxYkpnN3RKTmI2ZGRqRFNRbEtUSDcxN1BFVVdsS2FtUFpTWjQ?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMk01d0pHWTRxemJNU2RPR3RwSTVRNzBCVWhXNEtFRndCODh3U2hPVm5vamZETEticVlySHA5UXhZMmFXRjA2SmhvVV9GRW1uUXA5Rl9KZ0tqU2NEOUJtY0xtV3BqTjVsSE4zY01hTnpfMGQ1X0V1blpOZm5nOWZva0xVcEhJYjZQTkI4OGNZZW9DNGFGc2E1Tm1CNHppVzg5dm9kNWlCSDhkUmVZ?oc=5"
+        }
+      ],
+      "card": {
+        "category": "经济·黄金",
+        "headline": "金价大跌，印度抵押贷款吃紧",
+        "what": "国际金价近期大幅下跌，印度多家贷款机构正寻求央行缓解措施，因黄金抵押物估值下降，借款人面临压力。",
+        "question": "现在买金饰算抄底吗？",
+        "means": [
+          "国内金饰和金条价格或跟着回调",
+          "黄金抵押类贷款审核可能变严"
+        ],
+        "note": "金价受美元和避险情绪影响，短期方向难判断。"
+      }
+    },
+    {
+      "title": "万科拟债务展期三年",
+      "summary": "万科公告拟将「22万科MTN004」部分本金展期三年，并提供相应增信措施。这是头部房企在债务到期压力下采取的流动性管理举措，折射出房地产行业现金流依然承压的现实。展期虽可短期缓解集中兑付压力，但也意味着债权人回收周期的拉长，可能影响市场对房企信用资质的定价。作为行业标杆企业，万科的债务处置方式具有一定的示范效应，关系到上下游供应商、购房者信心以及房地产融资环境的走向。房地产作为国民经济重要支柱，其债务化解进度直接影响银行资产质量、地方财政与居民资产负债表修复，是判断行业出清节奏的关键观察点。",
+      "reason": "头部房企万科拟将中期票据本金展期三年，牵动房地产信用与行业出清节奏，是经济金融重要信号。",
+      "impact_areas": [
+        "经济金融",
+        "产业"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "36氪",
+          "url": "https://www.36kr.com/newsflashes/4096380674114313"
+        }
+      ],
+      "card": {
+        "category": "经济·地产",
+        "headline": "万科要把一笔债再拖三年",
+        "what": "万科公告拟将《22万科MTN004》部分本金展期三年，并提供相应增信措施。",
+        "question": "我买的房子还能按时交吗？",
+        "means": [
+          "上下游供应商回款周期会更长",
+          "房企融资和房贷政策或继续调整"
+        ],
+        "note": "展期方案仍需债权人同意，以正式公告为准。"
+      }
+    },
+    {
+      "title": "12月暖冬反常破纪录",
+      "summary": "气象专家指出，12月出现异常偏暖天气，多地气温「穿越」回初夏，部分地区或打破百年气温纪录，其背后与厄尔尼诺现象密切相关。国际报道亦显示，破纪录的厄尔尼诺正将全球气温推向新高。这种反常暖冬对普通人生活有直接影响：供暖需求下降、能源消耗结构变化，同时也可能扰乱农业物候、增加病虫害风险，并对冰雪旅游、冬季服饰等行业造成冲击。气温剧烈波动还带来呼吸道疾病与健康风险。暖冬虽短期减少采暖成本，但其背后的气候异常信号更值得警惕，对农业生产、能源调度与生态系统的中长期影响不容忽视。",
+      "reason": "12月异常偏暖或破百年纪录，厄尔尼诺影响显现，直接关系能源、农业与普通人健康出行，属民生关注。",
+      "impact_areas": [
+        "生态",
+        "民生",
+        "健康"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "央视网",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QTEpIeUcxWFlCYXRGclZzOVVXajNCd2pMelNRV0Q3X01saWFPLXA4ZDVTSXZDNmw2aF9uREZadWlQR3VJRHFZODFnczdLSjUzSk5Bc2dXaENoSWRjZTBfdWRHSXYwSHpVclNuVlVMZmVxSmRNNUpMLQ?oc=5"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "虎嗅",
+          "url": "https://www.huxiu.com/article/4910688.html"
+        }
+      ],
+      "card": {
+        "category": "生态·气候",
+        "headline": "12月热回初夏，多地或破纪录",
+        "what": "气象专家指出，12月出现异常偏暖天气，多地气温接近初夏，部分地区或打破百年纪录，与厄尔尼诺现象有关。",
+        "question": "暖冬会影响到我的菜价吗？",
+        "means": [
+          "采暖用气用电少，但农作物可能减产",
+          "呼吸道疾病和过敏风险会抬头"
+        ],
+        "note": "气温起伏大，农事和健康都要多留个心眼。"
+      }
+    },
+    {
+      "title": "儿科门诊激增 流感高发",
+      "summary": "进入流感高发季，多地儿科门诊量明显激增，5岁以下儿童重症风险相对更高。医疗机构提示，流感并非「大号感冒」，需重视识别、规范用药、及时就医与日常防护。当前呼吸道传染病叠加流行，儿童作为易感人群集中就诊，给儿科医疗资源带来阶段性压力，也提醒家长关注早期症状与就医时机。对普通家庭而言，这直接关系到孩子的健康防护与就诊安排，涉及疫苗接种、居家护理与用药安全等具体决策。公共卫生部门与医院正加强门诊调度与分级诊疗，流感季的流行强度与医疗资源承压情况是近期值得持续关注的健康民生议题。",
+      "reason": "流感高发季儿科门诊量激增、5岁以下重症风险更高，直接关系家庭健康与就医，属公共卫生民生新闻。",
+      "impact_areas": [
+        "公共卫生",
+        "民生",
+        "健康"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "丁香园",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5wb0RDaFkybWJmNGZvY1Npd0xkZTUyd0dwVlEwY3h0UFVxSzNrMG9rbTRMTGpKZzlMMGgyYk1jLUE4TGV3d1M3NVRNbWtleGtnVl9rNHNMYw?oc=5"
+        }
+      ],
+      "card": {
+        "category": "健康·流感",
+        "headline": "流感高发，儿科门诊排长队",
+        "what": "进入流感高发季，多地儿科门诊量明显激增，5岁以下儿童重症风险相对更高，医院提示流感并非普通感冒。",
+        "question": "孩子发烧多少度该去医院？",
+        "means": [
+          "疫苗和抗病毒药最好提前备好",
+          "孩子生病请假，家长工作也要排班"
+        ],
+        "note": "流感不是大号感冒，用药和就医时机听医生的。"
       }
     }
   ],
-  "total_fetched": 220,
-  "generated_at": "2026-12-03T12:26:53.563836+08:00"
+  "total_fetched": 255,
+  "generated_at": "2026-12-03T19:26:42.766924+08:00"
 }
