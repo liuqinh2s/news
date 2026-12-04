@@ -1,72 +1,87 @@
-# 2026-12-04 原始新闻标题 (190 条)
+# 2026-12-04 原始新闻标题 (211 条)
 
-## 澎湃新闻 (9 条)
+## 澎湃新闻 (17 条)
+- ​筑造餐饮发展新支点！重固镇推出餐饮业高质量发展专项支持措施 - ThePaper.cn
+- 一针见血 | 何为“碑刻” - ThePaper.cn
+- 美国参议员称美国际开发署“介入”2014年乌克兰政变，不仅深度介入欧洲国家，还包括世界其他国家，是一个庞大的洗钱机构，决不能死灰复燃 - ThePaper.cn
+- 黄鹤楼被投射巨幅牛奶广告，网友调侃“此地空余鲜牛奶”，景区回应：商业合作，仅播放一晚，以后不会再出现 - ThePaper.cn
 - 知名油轮运营商Stena Bulk换帅：Philip Eriksson出任CEO - ThePaper.cn
+- 《青少年生涯规划》第1集：什么是生涯规划？ - ThePaper.cn
 - 炒掉“狠角色”赫格塞思？特朗普发声 - ThePaper.cn
+- 哈根达斯母公司要收购雀巢冰淇淋业务 中国市场份额合计不足5% - ThePaper.cn
+- 河北邢台发布通告！12 月 5 日 0 时起，解除主城区工作日尾号限行 - ThePaper.cn
 - 32岁汪顺无缘北京短池游泳世锦赛男子100米混合泳决赛，赛后首次明确回应未来计划：希望继续游 - ThePaper.cn
-- Tims咖啡要卖，问题可能出在顾客心里 - ThePaper.cn
-- 齐聪：痛经不用硬扛温和调理在家就能做 - ThePaper.cn
-- 让宪法精神在田野上扎根，2026年“宪法进农村”主场活动在江西兴国举办 - ThePaper.cn
+- 第三季度，我国食品安全监督抽检合格率97.54% - ThePaper.cn
 - 山西一男子取保候审后持箭杀害陌生司机：经鉴定涉案时伴精神病性躁狂，案件即将开庭 - ThePaper.cn
-- 不靠爆款靠商单，AI综艺赚走了短剧没赚到的钱 - ThePaper.cn
-- 50岁中国商人在菲律宾遭歹徒持枪杀害，监控拍下案发过程；亲属：受害者妻子及孩子在国内，怀疑系雇凶杀人；公司发布讣告：悲痛万分 - ThePaper.cn
-
-## 南方周末 (1 条)
-- 118家公司暴露ESG风险，国美零售高居风险榜首位丨善择ESG风险跟踪第165期
+- 文小刚：当年我觉得量子计算不着边际，后来发现错过重要机会 - ThePaper.cn
+- 局地可达10级！河北发布大风黄色预警 - ThePaper.cn
+- 船员们看过来，设有五星船员舱室，22000吨双燃料混合动力船交付 - ThePaper.cn
+- 1.7万个岗位定向释放，护航退役军人高质量就业 - ThePaper.cn
+- 慢性胃炎，日常照做这3点，可与烧心胃疼脱离关系！建议收藏转发 - ThePaper.cn
 
 ## 凤凰网 (20 条)
-- 顺丰回应子公司被暂停军采资格：已即时成立专项工作组，积极主动对接相关部门，依规提交申诉材料，并持续、如实配合核查
-- 人民日报调研，这三地领导班子主要负责人是如何变动交接的？
-- 冰岛飞机残骸景点发生四轮摩托事故，疑致一名中国游客身亡
-- 于东来：做胖东来并不是我喜欢的，甚至有点讨厌！
-- 许家印案，进入候选名单
-- 台媒：曾与李四川共事的他或任新北市副市长
-- 丈夫向6名女性转账100余万元，包括“520”“1314”等金额，妻子起诉追款
-- 延长义务教育年限，教育竞争也不会自动消失
-- 特朗普对比中美基建速度：中国4年建11座核电站，美国40年建了1座
-- 气场拉满！海军陆战队亮相珠海航展
-- 意大利约50辆车连环相撞，至少12人受伤
-- 绿营鼓噪“老人吃麻糬”恐“触法”，吴宗宪：这不是幽默而是冷血
-- 彰化县民代补选能否扳回一城？谢衣凤：势必得“蓝白合”
-- 菲律宾副总统莎拉·杜特尔特首次出席弹劾审理
-- 教育部：我国基础教育总体达到世界高收入国家平均水平
-- 伊朗格什姆岛的爆炸声中，孩子誓言与国家同在，母亲只求回归安宁
-- 2026年新增290件（套）文物史料，侵华日军南京大屠杀暴行再添铁证
-- 听证会一波接一波！民主党紧盯黄仁勋与特朗普关系
-- “反强拆致死案”当事人张恒：早知道全家吃那么多苦，拆迁时就不该坚持
-- 一夜之间，以色列组阁迎来“惊人转机”
+- 特朗普与埃森科特通话细节曝光，俩人还聊到内塔尼亚胡
+- 显卡翻倍式涨价，囤卡的网吧老板赚翻了？
+- 中国留学生在意大利身亡，中领馆回应
+- 金融监管部门要求“提前退保”系谣言（2026·12·04）
+- 《复仇者联盟5》开预售后票价引发热议，有影城定价259元
+- 中央决定，吴小龙履新
+- 歼‑10亮剑长空！特技炫舞震撼航展
+- 胡塞武装攻城略地，68岁沙特老将上阵“救火”
+- 美军通报日方：你们常用的运输机比预想中更危险
+- “提前迈入发达国家”，越南真的要起飞了？
+- 独居女生遭入室杀害，与凶手素不相识，父亲发声
+- 大限将至，艾森科特组阁仍面临两大关键变数
+- 菲副总统莎拉·杜特尔特出庭，称弹劾审判“政治化”
+- 日本官房长官：高市早苗以政治资金支付化妆费“没有任何问题”
+- 泰国警方发布7项保护外国游客安全措施
+- 两女子怀疑大爷地铁上偷拍，将其拦住大声斥责，经调查没拍
+- 探索延长义务教育年限：“九年”之外往哪延？
+- “小内阁”名单有黄国昌？李四川谈新北副市长3名人选：大家拭目以待
+- 日本大阪府藤井寺市多栋建筑起火
+- 新疆河水中现冰馕奇观
 
-## 财新网 (18 条)
-- 水还热着｜行走匈牙利⑨
-- 2027楼市股市能否持续复苏？一个因素最重要
-- 宽基指数样本调整在即 科技行业多股调入
-- 希腊电梯不着急｜奇行怪记
-- 全球股市反弹，难掩AI投资焦虑
-- 【行业深度】海外算力借道受阻 国产算力产业链受益几何？
-- 【华尔街原声】SpaceX与特斯拉拟于圣诞节前敲定合并协议
-- 【华尔街原声】比特币暴跌14% 投资人称市场反应欠理性
-- 研究：职场人抗压能力越来越弱了吗？｜热点
-- 羁押听证应当由法院进行
-- 人事观察｜西藏党委换届 胥红顶中将等四人新“入常”
-- 【市场动态】字节跳动巴西数据中心融资生变 美国芯片出口管制带来冲击
-- 【市场动态】匈牙利总理会晤比亚迪CEO王传福 强调必须严格遵守劳动及环保法规
-- 【市场动态】比特币暴跌至两年低点 市场担忧AI和量子计算威胁加密资产安全
-- 【市场动态】新云服务商Nscale推迟上市至明年 AI数据中心融资压力加剧
-- 【市场动态】欧盟升级对Meta的调查 因其涉嫌未有效打击AI诈骗广告
-- 【市场动态】美股即将开启通宵交易 华尔街迎来夜班时代
-- 【市场动态】港交所就延长股票交易时间征询意见 考虑增设早晚交易时段
+## 财新网 (19 条)
+- 下周前瞻：美联储年内最后一次议息；马来西亚东海岸铁路项目通车
+- 中国电信前10月智能服务收入超80亿元 将建设GW级算力园区
+- 观势｜AI安全问题暴增 美科技企业如何应对？
+- 人事观察｜57岁于海田、常戍 山东换届前“入常”
+- 颜宁团队顶刊论文数据引质疑 回应称已请求外部评估
+- 香港公务员假开会真娱乐还嫖娼 警方拘捕13人
+- 首笔债券二次展期方案曝光 万科欲将现金首付比例降至5%
+- 从中美货币双强之谜看全球经济大循环
+- 美方提高市场壁垒 国会拟立法进一步限制中国汽车进入当地市场
+- MSCI降级预警带来挑战 印尼证交所总裁：正积极回应指数机构关切
+- 【交易簿】特斯拉与SpaceX合并：马斯克的盘算与对中国的启示
+- 最高检、公安部规范涉案财物“查扣冻” 重点审查合法性和适当性
+- 松下在美国起诉亿纬锂能电池侵犯专利 下游客户遭波及
+- 【今日盘面】科技成长股再遭重挫 AI交易疑虑持续发酵
+- 一台刚刚分清左和右的机器｜AI历史⑨
+- 图集｜韩国大法院终审维持原判 前“第一夫人”金建希因“卖官鬻爵”案获刑5年
+- MiniMax2.74万亿大参数模型终发布 股价一度大涨48%
+- 绝味食品拟控股廖记棒棒鸡母公司 交易对价约2.64亿元
+- 黄仁勋“握手式合作”的利弊之辩
 
-## 央视网 (2 条)
-- 诵读法条、趣味普法 各地开展形式多样宪法宣传活动 - 央视网
+## 央视网 (6 条)
+- 菲律宾副总统莎拉·杜特尔特首次出席弹劾审理 - 央视网
+- 缉毒英雄牺牲五年后 孩子们说：长大也要当警察 - 央视网
+- 国家文物局成功追索中国被盗文物 - 央视网
+- 超五成、63993.9亿元、10.9% “数”里行间感知国际市场对中国服务旺盛需求 - 央视网
+- 156条！我国国际航空货运网络持续拓展 全球布局更趋均衡 - 央视网
 - 中国第21批援乍得医疗队队员获颁乍得国家勋章 - 央视网
 
-## BBC (18 条)
+## BBC (20 条)
+- Five dead in serious incident at Russian nuclear centre, officials say
 - Jensen Huang says AI chips were smuggled into China in bruising Senate hearing
-- US 'concerned' by reported plans to fund BBC with streaming service fee
+- Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder
+- BBC boss warns of 'real jeopardy' for UK media amid BBC funding debate
+- Exiled opposition leader Edmundo González returns to Venezuela
 - Carney abandons 2030 climate target as his major projects bill advances
 - Number of billionaires hits record high, banking giant says
-- China seeks to regulate relationships between humans and robots
+- Young Africans increasingly keen to study and work in China, report shows
+- From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria
 - New York City to ban fast e-bikes after fatal crashes
+- China seeks to regulate relationships between humans and robots
 - Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack
 - Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv
 - Australian grocery giant Woolworths misled customers with fake discounts, court rules
@@ -76,18 +91,22 @@
 - What we learned from Jensen Huang's tense Senate hearing
 - Watch: Key moments from Jensen Huang’s first public US Senate hearing
 - How El Niño is impacting global weather
-- No, the Taliban didn't ban the use of women's names - but it's complicated
-- Why is Russia making a big deal over a fake Burnham-Macron call?
-- What we know about the Senegal migrant boat tragedy
 
-## Reuters (5 条)
-- Stocks rise, bitcoin tumbles on encryption worries - Reuters
-- Crypto market value plunges below $2 trillion after big tech encryption warning - Reuters
+## Reuters (9 条)
+- India's JSW launches own-brand car leveraging Chinese technology - Reuters
 - EXCLUSIVE: Polish defence chief warns NATO lacks air defence to handle Russian threats, letter shows - Reuters
+- Round-the-clock trading looms, bringing headaches and opportunities - Reuters
+- Hong Kong court finds three guilty of model's gruesome murder - Reuters
+- 'Groundbreaking' Japan court ruling recognises overseas same-sex marriage - Reuters
 - California attorney general says he will no longer defend the death penalty - Reuters
 - PODCAST: Huang's Senate grilling, AI security fears, Fort Hood shooter (Updated) - Reuters
+- Wall Street gears up for 23/5 trading: What investors need to know - Reuters
+- First class: Notre Dame, Miami top recruiting rankings - Reuters
 
-## NYTimes (11 条)
+## NYTimes (17 条)
+- Spain Let 1 Million Migrants Apply for Amnesty. This Is the Story of One.
+- Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get them Back.
+- Nepal’s Official Death Toll From Summer Floods Rises Past 5,000
 - Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home
 - Catholic Religious Order Members Vulnerable to Abuse, Vatican Report Warns
 - Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu
@@ -95,9 +114,12 @@
 - Chinese Man Accused of Pushing Student to Her Death at Tokyo Train Station
 - Russian Strikes, Including on Opera House, Kill Civilians in Kyiv
 - Russia Pushes Widely Dismissed Tale of French-British Plot
+- Attacks on Black Sea Shipping Threaten Global Food Supplies
+- El Niño Drives Peru’s Anchovies Out of Reach
 - There’s More Than One Way to Smuggle a Story Out of Communist Poland
 - Prepping Goes Mainstream
 - Just How Hot Could It Get?
+- Leo Reich Says Gen Z Has No Real Problems (and That’s Hilarious)
 - Norway’s Governing Party Ousts Chair of Nobel Peace Prize Committee
 
 ## CNN (6 条)
@@ -109,121 +131,118 @@
 - Want Cash Out of Your Home? Here Are Your Best Options
 
 ## 微博热搜 (20 条)
-- 女子体内发现手套卫健部门已介入
-- 24岁独居女生被入室杀害遗体已安葬
-- 宪法是我们好好生活的底气
-- 唐嫣演技
-- 梁文锋身价近1.1万亿
-- 黄仁勋被问觉得猫王还活着吗
-- 迪奥二零二七秋季秀
-- 皮质醇高有什么表现
-- 后会友期中医挂号费
-- 沃伦 黄仁勋
-- 后会友期观察室集体沉默这段
-- 微信禁止账号多开
-- 张恒被押1023天无罪后申请国赔
-- 青稚打了146局白小纯打了193局
-- 古代女子裙子拖地天天洗吗
-- 吴奇隆半夜11点煮泡面
-- A股
-- 颜宁回应Nature论文质疑
-- 长期熬夜易致皮质醇异常升高
-- 丈夫被羁押1023天妻子独自扛下所有
+- 老板想7000块挖李佳琦
+- 颜宁Nature论文共同通讯作者回应质疑
+- 良法善治
+- 加油时不要让一次加满
+- FSD 推送
+- 曝后会友期制片人被领导骂了
+- 沈腾王鹤棣合体狂炫无穷早餐蛋
+- 九阳股份否认收购腾讯阿里
+- 黄仁勋频现无语表情包
+- 两京十五日豆瓣分型
+- 俄罗斯一核中心发生严重意外
+- 美发夫妻月入一万供儿读二本
+- Lisa圣诞节服装
+- 曝艺人杂志分成比例这么高
+- 曝青稚与前女友新合照
+- 无畏回应休息
+- 高迪因抑郁症住院
+- 张凌赫丞磊合作女主全重复了
+- 蔡天凤案警员听到裁决后落泪
+- 孙颖莎翻肖战包找糖吃
 
-## 知乎热榜 (1 条)
-- 🎉 巡礼靠岸！知乎黑客松大湾区十一站校园宣讲圆满收官 - 知乎专栏
+## 知乎热榜 (7 条)
+- Qwen4-35B-A3B，开源！ - 知乎专栏
+- 黄仁勋出席参议院听证会，称美国必须赢得全球AI竞争，力挺开源模型，未与婚外情对象分享机密，如何解读？ - 知乎
+- 颜宁否认Nature 论文造假，称是「电生理记录饱和阶段数据处理的常规操作」，如何看待这一回应？ - 知乎
+- 昇腾扛起3T大模型，国产芯上跑出开源「天花板」！MiniMax M4首发实测 - 知乎专栏
+- 一键调用！JoyMaaS首批接入MiniMax M4 - 知乎专栏
+- OpenAI刚官宣原生造蛋白？实测50道造药题，GPT-6和Claude全翻车 - 知乎专栏
+- 三度问天！天益空间生物载荷再出发，探索航天育种新突破！ - 知乎专栏
 
 ## B站热门 (20 条)
-- 《鸣潮》特别影像记录 | 联邦旧事
+- 鱼换万物之包子
+- 【105分钟/MC大电影】在一个区块生存3000天后，它变成了....
+- 月入10万到卖号赌博：百万粉丝高中生张忠兴的陨落史【网络狠人123】
+- 【独家】《罗小黑战记》第46话 叮铃当啷噼里啪啦咚锵【10月国创】
 - 《命运扳机》12月11日「双生测试」PV丨梦核撤离×战术竞技，双模式实机公开！
+- 【三国杀】魔曹植武将PV：何虑人世难知我，霄归再作白马篇！
 - 买瓜剧组的日常
-- 【纪录片】人生一串 第四季 05 往事回味
-- 即使只是感觉，也要义无反顾
-- 【BLG】Viper·新的约定
+- 《鸣潮》特别影像记录 | 联邦旧事
 - 《底层代码の冲突》
-- 挑战那些年我们拍过的写真，还记得当年这些风格吗？
-- 《背对背哈气》
-- 巴铁憋笑上天，印度酸到破防！论文化，我们不输出，只溢出【毒舌的南瓜】
-- 多 动 症 王 子
-- 《不完全燃烧》首曝PV | 原爆点
+- 【去你的岛】我们总会和好的
+- 一年一次，墨西哥人为什么在墓地过节？
+- 带着2026年的AI回到2008，它帮我抓到凶手之后，开始查我
+- 全球怎么同时陷入国债危机了？
+- 回声谷Echoranch：智能机器人带来末日，那人类应该……
+- 黑夜版100人躲猫猫！奖金10万元！
 - 异人之下游戏 | 联动PV | 中式异能宇宙
+- 《背对背哈气》
 - 开兰博基尼绕地球一周，成功完成车送你
-- 新三国up锐评老三国31：我就说老罗数学不好吧
-- 世界线混乱  我大意了没有闪
-- 《洛克王国：世界》皮卡月刊「其乐无穷大作战」限时上架
-- 又到凤凰花开的路口了
-- 冒险家欢迎来到中式美学！
-- 谭警官看遍了世间疾苦，却有心无力
+- 【某幻】《隐藏真探》再返民国，活下去！
+- 【纪录片】人生一串 第四季 05 往事回味
 
 ## 抖音热搜 (20 条)
-- 克莱升至NBA历史三分榜第三
-- 张安达6:1赵心童
-- 了不起的中餐正在被世界看见
-- 见到真的乌鸦喝水了
-- 阿尔山冬日不冻河奇景
-- 影石Ace Pro3开箱
-- AI女主米珂穿搭走进现实
 - 一汽大众宝来停产停售
-- 热刺1:1富勒姆
-- 最强厄尔尼诺预计持续至明年3月
-- 唐钱婷获短池世锦赛中国队首金
-- 阿什拉夫当选非洲最佳球员
+- 张安达6:1赵心童
+- 中餐申遗背后的多重文化内核
+- 当我2026年还坚持古早审美
+- 阿尔山冬日不冻河奇景
+- 克莱升至NBA历史三分榜第三
+- 黄仁勋听证会上多次称我不记得
+- AI女主米珂穿搭走进现实
+- 金铲铲棱彩音乐盛典阵容攻略
+- 蔡天凤案3人被判终身监禁
+- 王力宏温州演唱会
+- 星布谷地正式上线
+- 冷脸萌世伊摇挑战
 - 张展硕破男子400自世界纪录
-- 王楚钦3:0郭勇
-- BLG官宣Viper离队
 - 一人之下最新话黑管身份揭晓
-- 科学修仙秘诀涨粉20万
 - 知名主持人那威去世 年仅58岁
-- 邢台解除机动车尾号限行措施
-- 回望18岁终于懂了年轻真好的重量
+- 星布谷地开服攻略
+- 也是看到小鸡跳团舞了
+- 厦门晚霞染红整片海滩
+- 我就这样暴力长开
 
 ## 豆瓣讨论 (1 条)
-- plg是不是搞区别对待？ - Douban
+- 卖保险的要来了 - Douban
 
-## 丁香园 (13 条)
+## 丁香园 (2 条)
 - 2027 年备考军校警校，摘镜时间线一定要记牢！ - 丁香园
-- 61 岁阿姨肛门坠胀误当痔疮：一查，子宫上蹲着个 6 cm 肌瘤 - 丁香园
-- 管状视野，视力仅手动——视网膜色素变性合并白内障患者的手术体会 - 丁香园
-- 【二附院中医说】产后总是容易累，不是你矫情 - 丁香园
-- 面部年轻化，就是把凹陷填满、皱纹抹平吗？ - 丁香园
-- 广州明州康复医院康复五科正式开科！ - 丁香园
-- 【二附院中医说】冬季头痛别着急，穴位按摩助你缓解疼痛 - 丁香园
-- 南宁华厦吴西西教授组织开展2026年广西预防医学会眼科疾病防治专委会学术年会并作专题分享 - 丁香园
-- 三年砺行，笃行加冕！宁波明州东部康复医院斩获艾力彼2025 届两项荣誉，纳入省级脑血管意外康复协作网络 - 丁香园
-- 【喜报】挂牌示范基地赋能脊柱微创｜湘潭市脊柱单侧双通道UBE 内镜临床医疗技术示范基地落户我院 - 丁香园
-- 健嘉医疗 2026 年科主任培训-B 班圆满落幕 - 丁香园
-- 牙齿一碰冷热就“酸爽”上头？快检查下牙齿上是不是有个“小缺口”！ - 丁香园
-- 祝贺！吕毅院长荣获何梁何利基金科学与技术进步奖 - 丁香园
+- 气温骤降后老年人一定要警惕「眼中风」这种急症！！ - 丁香园
 
-## 雪球热帖 (2 条)
-- 寒武纪股价跌3.39%，华西基金旗下1只基金重仓，持有8402股浮亏损失31.09万元 - 新浪财经
-- 东南亚股市ETF前十大重仓股占比59.7004%，第一大重仓股为DBS Group Holdings Ltd ORD - 新浪财经
+## 雪球热帖 (1 条)
+- 最近访问债券 - 新浪网
 
 ## 36氪 (20 条)
-- “丛容地”完成数千万元种子轮融资
-- AI数据中心公司Terawulf拟发行50亿美元债券
-- 恒指午间休盘跌0.61%，恒生科技指数跌0.9%
-- Momenta获颁长沙自动驾驶汽车测试号牌
-- OpenAI回应营收增长放缓：广告业务快速扩张，正开拓网络安全等新商业机会
-- 半日主力资金加仓计算机板块，抛售电子板块
-- A股三大指数午间休盘集体下跌，白酒股走强
-- 创业板指跌超2%
-- 现货白银日内下跌超3%
-- 宁德时代在苏州成立储能技术公司，注册资本3500万
-- 先导基电：自研国产先进制程低能大束流离子注入机已向国内头部客户交付
-- 美团等入股月比特科技公司
-- 小红书在广州成立新门诊部
-- 阿里巴巴向全球科学家开放科研大模型服务
-- 现货白银跌超2%
-- 铠侠拟收购日本北上工厂附近38英亩土地
-- 三大指数全部翻绿
-- 贵州茅台股价收复1500元
-- 千问Qwen4-35B-A3B正式开源
-- 华熙生物：PDRN原料已实现千万量级销售收入
+- 华锐精密：拟购买江西明和通达精工有限公司100%股权，股票下周一复牌
+- 精智达：拟发行H股并在香港联交所主板上市
+- 大唐电信：目前公司抗量子密码芯片相关研发处于预研阶段
+- *ST清越：收到股票终止上市决定，将于12月11日摘牌
+- 深交所：本周对138起证券异常交易行为采取了自律监管措施
+- “中关村指数2026”发布，产业竞争力和生态支撑力显著提升
+- 国芯科技：抗量子金融POS机芯片和抗量子密码卡处于市场推广及产业化初期
+- 中证协发布进一步深化证券行业文化建设与廉洁从业工作的意见
+- 国泰航空开通哈尔滨直航航班，集团中国内地网络扩展至27个目的地
+- 中国人民银行和国际货币基金组织联合举办“人工智能、货币政策和金融稳定”高级别会议
+- 中国证券业协会公布2026年证券公司投行业务质量评价结果
+- 剑桥科技：拟出售镭芯光电12.87%股权，预计产生收益不超8.53亿元
+- 上交所：本周对*ST瑞茂等退市风险警示股票、全筑股份等波动幅度较大的股票进行重点监控
+- 信濠光电：拟9.5亿元收购迪滴新能源100%股权
+- 龙虎榜机构今日买入三未信安等23股，抛售楚天龙1.4亿元
+- 乘联分会：10月，乘用车市场销量为159.8万辆，同比下降24.0%
+- 常山北明：前三季度向华为采购昇腾服务器金额占采购总额的2.30%，相关业务规模较小
+- 国家发改委：电网互联项目应符合政府批准的规划
+- 兴图新科：基于量子可信的视频指挥体系主要服务于特种行业，对目前经营业绩不构成影响
+- 国家发改委发布能源行业行政处罚案件违法所得认定办法
 
-## 虎嗅 (1 条)
+## 虎嗅 (3 条)
+- 裸辞、gap，人不工作到底会怎样？ - 虎嗅网
 - 蔚来2026年三季度净亏损收窄至3280万元，李斌回应规模不经济与产品空窗期 - 虎嗅网
+- 湖南零食帮进入下半场：量贩零食门店破3万家，新鲜零食探索第二曲线 - 虎嗅网
 
-## 少数派 (2 条)
+## 少数派 (3 条)
+- 怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本
 - 为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器
 - 派早报：微信适配液态玻璃和 iPhone Duo 等
