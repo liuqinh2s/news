@@ -1,0 +1,297 @@
+{
+  "date": "2026-12-07",
+  "news": [
+    {
+      "title": "以色列新政府组阁成功",
+      "summary": "以色列正直党领导人、前国防军总参谋长加迪·埃森科特宣布已成功组建新政府，将取代执政多年的内塔尼亚胡出任总理。央视、路透社与《纽约时报》均予报道，新政府仍需完成宣誓等程序，组阁方案涉及多个中间与右翼政党。直接影响是以色列战时决策层更替，加沙停火谈判、被扣押人员交换及对伊朗政策均面临重新校准。深层意义在于以色列政治版图从长期由内塔尼亚胡主导转向中间力量主导，美以协调方式与地区联盟结构可能随之调整，中东局势不确定性上升。",
+      "reason": "以色列政府更迭终结内塔尼亚胡时代，直接牵动加沙战事、美以关系与中东地缘格局，多源密集报道。",
+      "impact_areas": [
+        "地缘",
+        "政治"
+      ],
+      "impact_level": "现象级",
+      "sources": [
+        {
+          "name": "央视网",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fV2xOOExNSnpnM2l0WUIxQnBmb3hYc2NqZGt5dGdfV2tMNjdsWUw0eG1YNXNZMEhtUGxhcFpMdmtWZkRHdlJtS01nVmFhdGZIeUItVS1RV1c3bzZWbUlIamlFTnBzVEZhZ0RiUHp4a1oyZGVCUFotXw?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNXy14TkYtVU50S1pnS3FGd2dXNHFSVWo3UkVjdkpaamdRdWtZaUlKTUJpODR0T1pFTXdUWS15RE5UU2RyakNTNk5jc01oMmNSek15bk5WbjdBUU5OVWtZLTgtWUZIaDhKWXdIRUtNZnhwQkNaVjZBWkR6UFd4Yi0yZmhyTXQwcjFiRlJDWXk0QU5rb29OVXZxdUxuZ05fLWJlOHdGTm9KeFVKSEE?oc=5"
+        },
+        {
+          "name": "NYTimes",
+          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html"
+        }
+      ],
+      "card": {
+        "category": "地缘·中东",
+        "headline": "以色列换总理，停火谈判重排",
+        "what": "以色列正直党领导人埃森科特宣布已成功组建新政府，将取代内塔尼亚胡出任总理，方案涉及多个中间与右翼政党。",
+        "question": "加沙停火会跟着变吗？",
+        "means": [
+          "国际油价和金价可能跟着波动",
+          "中东出差与航运保险成本或上升"
+        ],
+        "note": "新政府仍需完成宣誓程序，最终人事以官方公告为准。"
+      }
+    },
+    {
+      "title": "胡塞无人机袭利雅得高楼",
+      "summary": "也门胡塞武装发射的无人机击中沙特首都利雅得标志性建筑费萨尔塔，造成建筑受损。这是一次针对沙特政治与商业核心区的罕见远程打击，此前胡塞袭击多集中于红海航运与边境地区。直接后果是沙特本土安全风险溢价上升，外资与航空、会展活动面临重新评估，红海至波斯湾航运保险成本可能走高。深层意义在于胡塞远程打击能力已能覆盖沙特腹地，沙特与伊朗缓和进程、也门停火谈判以及全球原油运输通道的安全预期都受到考验。",
+      "reason": "胡塞武装首次打击沙特首都核心地标，冲突升级直接影响海湾能源与航运安全预期。",
+      "impact_areas": [
+        "地缘",
+        "能源"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5"
+        },
+        {
+          "name": "NYTimes",
+          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html"
+        }
+      ],
+      "card": {
+        "category": "地缘·能源",
+        "headline": "胡塞无人机打到沙特首都",
+        "what": "也门胡塞武装发射的无人机击中沙特首都利雅得的费萨尔塔，造成建筑受损，此前袭击多集中在红海航运与边境。",
+        "question": "我的油费和机票会涨吗？",
+        "means": [
+          "加油和机票钱可能小幅变贵",
+          "走红海的货运周期会拉长"
+        ],
+        "note": "袭击是否常态化尚不明确，油价反应以实际供应为准。"
+      }
+    },
+    {
+      "title": "特朗普敦促美联储大幅降息",
+      "summary": "美国总统特朗普公开敦促美联储大幅降息，要求货币政策更快转向宽松。这是白宫对央行独立性的又一次直接施压，正值市场对利率路径与通胀数据高度敏感之际。直接影响体现在美债收益率曲线、美元指数与黄金价格的短期波动，交易员对降息幅度与时点的定价可能被重新调整。深层意义在于行政权与央行独立性的边界持续被侵蚀，若市场对政策可信度产生疑虑，长期利率中的风险溢价可能上升，并外溢至新兴市场资本流动。",
+      "reason": "总统直接施压货币政策，牵动美债、美元与黄金定价，对全球资金流向有直接影响。",
+      "impact_areas": [
+        "经济金融",
+        "政治"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "央视网",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5aWjhVMzFjT1ZUWU5VRWs3VVZMTTlFbEhtQ2VMbmR4UlRiLU9vZG1nZ2dfV1NJcnl0Y0J1akhHMTFRMXJ0a1FqbnRPbkhoS203ZVdfTE1JSlVPMUczN3VEOHZHQWNtekd4aWRaVFBpZUxjbGt6bTdVOA?oc=5"
+        }
+      ],
+      "card": {
+        "category": "经济·利率",
+        "headline": "特朗普催降息，美元资产要晃",
+        "what": "美国总统特朗普公开敦促美联储大幅降息，要求货币政策更快转向宽松，正值市场对利率路径与通胀数据高度敏感。",
+        "question": "我的美元理财要调整吗？",
+        "means": [
+          "美元和黄金短期波动会更明显",
+          "换汇和外币消费可分批操作"
+        ],
+        "note": "美联储是否降息由其会议决定，总统表态不构成政策承诺。"
+      }
+    },
+    {
+      "title": "美军在阿曼湾瘫痪油轮",
+      "summary": "美国中央司令部称在阿曼湾使一艘商用油轮丧失航行能力。该海域紧邻霍尔木兹海峡，是全球约两成原油海运量的必经通道。直接后果是相关船东、保险机构与航线运营方需重新评估风险，原油与航运运费的风险溢价上升。深层意义在于美伊对抗从制裁与网络领域向海上实际拦截扩展，若类似行动增多，油轮绕行与保费上涨将推高亚洲炼厂到岸成本，并通过成品油价格传导至下游产业。",
+      "reason": "全球原油关键通道发生军事拦截，直接抬升航运与能源风险溢价，波及国内成品油成本。",
+      "impact_areas": [
+        "地缘",
+        "能源",
+        "经济金融"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "央视网",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE93RVdlWEVGemNYc1VSVXhnclpVcjhhUUNNdnBpOUNWd0xlczFSWUVyUnpja1RIM3FJd2U3TGczOVJWTVowbjhXSWNZNGJ6NzFtd2RtMDBBdlc0WWpNNWNQdzdlamdLV3ZDN1h5SkxMWWp5OVluNkRBVQ?oc=5"
+        }
+      ],
+      "card": {
+        "category": "地缘·能源",
+        "headline": "阿曼湾拦油轮，油价添变数",
+        "what": "美国中央司令部称在阿曼湾使一艘商用油轮丧失航行能力，该海域紧邻霍尔木兹海峡，是全球约两成原油海运通道。",
+        "question": "国内油价会被带上去吗？",
+        "means": [
+          "航运保费上涨或推高到岸成本",
+          "成品油价格和化工原料易受扰动"
+        ],
+        "note": "事件细节仍待核实，油价影响取决于后续是否再有拦截。"
+      }
+    },
+    {
+      "title": "舒默宣布2028年不连任",
+      "summary": "美国参议院民主党领袖舒默宣布将不在2028年寻求连任，结束其长期国会生涯。央视与BBC均报道这一消息。直接影响是民主党在参议院的领导层将提前进入接班竞争，党内进步派与温和派围绕议程主导权展开博弈。深层意义在于参议院民主党领导核心的更替恰逢中期选举后的格局调整，将影响拨款、司法提名与对特朗普政府议程的制衡力度，也为2028年总统初选版图增加变数。",
+      "reason": "美国会参院民主党领袖退场，牵动中期选举后的立法议程与2028年两党布局。",
+      "impact_areas": [
+        "政治"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "央视网",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LYjI2aGRsMW1CVkhDUi1ySW9LVmoxWUR2Uy0xSGsweUZJY21iVnJ1ajNBUUI4aERheXVWeWVfRzNBdjBYYzdhVmpOblVCSGRTMVZERzBKeFRidmg2eW9LNExGN2Y4Z2RFV0trcGJFVHljZlVvTlJtSA?oc=5"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "card": {
+        "category": "政治·美国",
+        "headline": "舒默不再连任，民主党换班",
+        "what": "美国参议院民主党领袖舒默宣布不再参加2028年连任竞选，结束长期国会生涯，党内领导层提前进入接班竞争。",
+        "question": "这会影响中美关系吗？",
+        "means": [
+          "美国拨款与立法节奏可能变慢",
+          "留学与签证政策添更多不确定"
+        ],
+        "note": "距2028年尚远，人事与议程仍可能再变，以官方宣布为准。"
+      }
+    },
+    {
+      "title": "美NSA拟限制AI密码学",
+      "summary": "路透社独家报道，美国国家安全局正评估对人工智能驱动的密码学研究与相关技术工作实施限制。讨论中的措施涉及研究成果发布、与外国机构合作以及相关软件出口。直接影响是从事密码学、隐私计算与大模型安全的科研机构和企业面临合规不确定性，部分国际合作项目可能延后。深层意义在于AI与加密技术的交叉正成为国家安全审查的新前沿，若限制落地，开源密码学社区与全球标准制定进程将受冲击，技术生态可能出现分化。",
+      "reason": "AI与密码学成为美国国安审查新领域，可能重塑全球开源技术合作与出口合规格局。",
+      "impact_areas": [
+        "科技",
+        "政治"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5"
+        }
+      ],
+      "card": {
+        "category": "科技·AI",
+        "headline": "人工智能碰密码学，美国要设限",
+        "what": "路透社独家报道，美国国家安全局正评估对人工智能驱动的密码学研究与技术工作实施限制，涉及成果发布、对外合作与出口。",
+        "question": "我用开源加密会受影响吗？",
+        "means": [
+          "加密软件更新和合规审查变严",
+          "做安全方向的国际合作或延后"
+        ],
+        "note": "措施仍在讨论阶段，尚未出台，具体口径以美方文件为准。"
+      }
+    },
+    {
+      "title": "天津暴雪预警升级",
+      "summary": "天津出现较强降雪，气象部门将暴雪预警升级，为今冬首轮明显降雪过程。降雪集中影响早晚高峰通勤，道路结冰风险上升，高速公路、机场航班与城市公交可能出现延误或临时管控，中小学到校安排与供暖负荷同步受到关注。直接影响是华北地区居民出行成本与时间明显增加，物流配送时效下降。深层意义在于极端降水事件频率上升正在考验城市除雪与应急调度能力，也推高冬季能源与保险赔付压力。",
+      "reason": "华北今冬首轮强降雪，直接影响通勤出行、航班与供暖，属贴近日常生活的天气影响事件。",
+      "impact_areas": [
+        "社会",
+        "生态"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "澎湃新闻",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oWC1lRk83ZzFzRUJzYW9SOGRjZkxYZm0tS0pMeG1ZcHJkS0tEZVdGanBxbUFwYzZsa0FxUkRvNEJHQTdLV211Sk05akFpemhvVG9XbXRzbTFVbWhkZDlaUQ?oc=5"
+        }
+      ],
+      "card": {
+        "category": "社会·天气",
+        "headline": "天津暴雪预警升级，通勤变难",
+        "what": "天津出现较强降雪，气象部门将暴雪预警升级，为今冬首轮明显降雪过程，道路结冰风险上升。",
+        "question": "今天上班路上会堵多久？",
+        "means": [
+          "公交和航班延误可能性明显上升",
+          "外卖快递时效可能拖慢半天"
+        ],
+        "note": "预警级别与到校安排以气象和教育部门最新通知为准。"
+      }
+    },
+    {
+      "title": "美军F-16遭友机误击",
+      "summary": "美军证实一架F-16战斗机被友军误瞄并遭误击，飞行员紧急弹射逃生。凤凰网与央视网均报道此事，具体地点与时间未完全披露。直接影响是美军敌我识别程序与联军协同机制受到质疑，相关训练科目可能暂停审查。深层意义在于高强度多国演训条件下，识别系统与指挥链条的可靠性直接关系飞行安全与作战效能，此类事故往往推动识别应答与数据链规程的修订。",
+      "reason": "美军主力战机遭友军误击，暴露敌我识别与联军协同漏洞，引发对作战体系的审视。",
+      "impact_areas": [
+        "地缘",
+        "政治"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "凤凰网",
+          "url": "https://news.ifeng.com/c/8yeIYqrdZwd"
+        },
+        {
+          "name": "央视网",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LRXRKbFQybG9mT2tlTHp2REQ1cG53SGZiSWNUNVo1eXhiZmNOdjRJYl9CMzZEREhkVkY4c0N4N200Z3ZsTWZSLVlKVnE4NnlGbFF1aXBEZFBfR041eksybkJuSFUwV1BQYUxjOWJxd3c5T3pqcXhpWQ?oc=5"
+        }
+      ],
+      "card": {
+        "category": "军事·安全",
+        "headline": "美军战机遭友军误击，识别漏洞",
+        "what": "美军证实一架F-16战斗机被友军误瞄并遭误击，飞行员紧急弹射逃生，具体地点与时间未完全披露。",
+        "question": "这种事会不会越来越多？",
+        "means": [
+          "多国联演的协同风险被摆上台面",
+          "相关训练和演习或先暂停审查"
+        ],
+        "note": "事故调查尚未公布结论，细节以美军官方通报为准。"
+      }
+    },
+    {
+      "title": "中方就南海言论表态",
+      "summary": "中国驻菲律宾使馆就美国驻菲使馆涉南海错误言论表明立场，指出相关表态不符合事实，重申中方在南海的主权与海洋权益主张。直接影响是中菲围绕海上争议的舆论与外交摩擦再度升温，涉海磋商氛围趋紧。深层意义在于美方借驻外使馆发声介入南海议题，使地区争端进一步嵌入大国竞争框架，菲律宾在安全合作与对华经贸之间的平衡难度加大。",
+      "reason": "中美菲围绕南海的舆论外交交锋升级，涉及地区安全与双边关系走向。",
+      "impact_areas": [
+        "地缘",
+        "政治"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "凤凰网",
+          "url": "https://news.ifeng.com/c/8ydXw0iX19B"
+        }
+      ],
+      "card": {
+        "category": "地缘·南海",
+        "headline": "南海又起口水战，中菲再交锋",
+        "what": "中国驻菲律宾使馆就美国驻菲使馆涉南海言论表明立场，指其不符合事实，重申中方在南海的主权与海洋权益主张。",
+        "question": "会影响我去菲律宾旅游吗？",
+        "means": [
+          "赴菲签证与航班安排多留意变动",
+          "涉海行业合作氛围短期偏紧"
+        ],
+        "note": "外交表态尚未涉及具体措施，后续以双方官方发布为准。"
+      }
+    },
+    {
+      "title": "055大驱珠海舰亮相",
+      "summary": "中国海军055型万吨驱逐舰珠海舰首次在命名城市珠海公开亮相，向公众展示。该型舰是当前中国海军吨位最大、综合作战能力最强的水面战斗舰艇之一，配备大型垂直发射系统与相控阵雷达。直接影响是公众与外界得以近距离观察其舰体设计与武器配置，相关军工产业链关注度上升。深层意义在于主力舰艇以城市命名并常态化开放，体现海军装备透明度与国防宣传策略的调整，也反映远海编队建设持续加速。",
+      "reason": "海军主力万吨大驱首次以命名城市公开亮相，是装备建设与国防宣传的标志性动作。",
+      "impact_areas": [
+        "科技",
+        "地缘"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "凤凰网",
+          "url": "https://news.ifeng.com/c/8ydPiUT1ISn"
+        }
+      ],
+      "card": {
+        "category": "军事·装备",
+        "headline": "万吨大驱珠海舰首次公开亮相",
+        "what": "中国海军055型万吨驱逐舰珠海舰首次在命名城市珠海公开亮相，该型舰配备大型垂直发射系统与相控阵雷达。",
+        "question": "军工相关的工作会变多吗？",
+        "means": [
+          "军工产业链的招聘和订单受关注",
+          "珠海本地展馆与旅游热度上升"
+        ],
+        "note": "开放展示的具体安排以海军与地方官方通告为准。"
+      }
+    }
+  ],
+  "total_fetched": 131,
+  "generated_at": "2026-12-07T07:26:41.523851+08:00"
+}
