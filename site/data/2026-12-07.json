@@ -2,9 +2,44 @@
   "date": "2026-12-07",
   "news": [
     {
-      "title": "以色列变天：内塔尼亚胡将下台",
-      "summary": "以色列正直党领导人、前国防军总参谋长埃森科特12月7日宣布已成功组建新政府，将取代执政多年的内塔尼亚胡出任总理，新政府仍需完成议会信任投票程序。直接影响：以色列在加沙军事行动节奏、司法改革争议以及与美国的关系走向均可能调整，内塔尼亚胡所涉腐败案审理压力同步上升。深层意义：中东政治格局进入新阶段，以色列对伊朗核问题、以沙关系正常化的立场或将重新校准，地区资产的风险溢价面临重估，而组阁后的执政联盟稳定性仍是后续最大变量。",
-      "reason": "以色列政府更迭，内塔尼亚胡下台，多家中外媒体同步报道，牵动整个中东地缘格局。",
+      "title": "政治局会议部署2027经济工作",
+      "summary": "中共中央政治局12月7日召开会议，研究部署2027年经济工作，要求强化宏观政策与改革举措协同配合。会议在财政货币政策取向、扩大内需、稳定楼市股市、防范化解风险、扩大开放等方面释放多项信号。作为定调来年经济工作的最高层会议，其部署将直接影响2027年财政赤字安排、货币宽松节奏及产业政策方向，是市场判断明年政策力度的关键依据。财新等媒体解读认为，政策将更注重改革与宏观调控的协同，以应对内需偏弱和外部不确定性。",
+      "reason": "最高层定调2027年经济政策，直接决定财政货币取向与市场预期",
+      "impact_areas": [
+        "经济金融",
+        "政治"
+      ],
+      "impact_level": "现象级",
+      "sources": [
+        {
+          "name": "财新网",
+          "url": "https://economy.caixin.com/2026-12-07/102512917.html"
+        },
+        {
+          "name": "财新网",
+          "url": "https://opinion.caixin.com/2026-12-07/102512831.html"
+        },
+        {
+          "name": "虎嗅",
+          "url": "https://www.huxiu.com/article/4911578.html"
+        }
+      ],
+      "card": {
+        "category": "经济·政策",
+        "headline": "明年经济怎么走，最高层定了调",
+        "what": "12月7日，中共中央政治局召开会议，研究部署2027年经济工作，要求宏观政策与改革举措协同配合。",
+        "question": "明年我的钱袋子会松一点吗？",
+        "means": [
+          "房贷利率和存款收益可能跟着调",
+          "换工作、做生意前先看政策风向"
+        ],
+        "note": "具体政策力度以明年两会公布的数字为准。"
+      }
+    },
+    {
+      "title": "以军前总长组阁将取代内塔尼亚胡",
+      "summary": "以色列正直党领导人、前国防军总参谋长埃森科特12月7日宣布已成功组建新政府，将取代执政多年的内塔尼亚胡出任总理。新政府仍需议会批准，组阁过程面临右翼阵营博弈。埃森科特以中间立场参选，其上台可能调整以色列在加沙战事、司法改革及对美关系上的路线。此举标志以色列政坛重大转向，对中东局势、巴以冲突走向及地区外交格局产生深远影响，多国密切关注其组阁能否最终落地并维持执政稳定。",
+      "reason": "以色列政坛更迭，牵动巴以冲突与中东格局，多国媒体密集报道",
       "impact_areas": [
         "地缘",
         "政治"
@@ -12,42 +47,73 @@
       "impact_level": "现象级",
       "sources": [
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNXy14TkYtVU50S1pnS3FGd2dXNHFSVWo3UkVjdkpaamdRdWtZaUlKTUJpODR0T1pFTXdUWS15RE5UU2RyakNTNk5jc01oMmNSek15bk5WbjdBUU5OVWtZLTgtWUZIaDhKWXdIRUtNZnhwQkNaVjZBWkR6UFd4Yi0yZmhyTXQwcjFiRlJDWXk0QU5rb29OVXZxdUxuZ05fLWJlOHdGTm9KeFVKSEE?oc=5"
-        },
-        {
           "name": "BBC",
           "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "央视网",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fV2xOOExNSnpnM2l0WUIxQnBmb3hYc2NqZGt5dGdfV2tMNjdsWUw0eG1YNXNZMEhtUGxhcFpMdmtWZkRHdlJtS01nVmFhdGZIeUItVS1RV1c3bzZWbUlIamlFTnBzVEZhZ0RiUHp4a1oyZGVCUFotXw?oc=5"
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNXy14TkYtVU50S1pnS3FGd2dXNHFSVWo3UkVjdkpaamdRdWtZaUlKTUJpODR0T1pFTXdUWS15RE5UU2RyakNTNk5jc01oMmNSek15bk5WbjdBUU5OVWtZLTgtWUZIaDhKWXdIRUtNZnhwQkNaVjZBWkR6UFd4Yi0yZmhyTXQwcjFiRlJDWXk0QU5rb29OVXZxdUxuZ05fLWJlOHdGTm9KeFVKSEE?oc=5"
         },
         {
-          "name": "纽约时报",
-          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html"
+          "name": "NYTimes",
+          "url": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html"
+        },
+        {
+          "name": "央视网",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fV2xOOExNSnpnM2l0WUIxQnBmb3hYc2NqZGt5dGdfV2tMNjdsWUw0eG1YNXNZMEhtUGxhcFpMdmtWZkRHdlJtS01nVmFhdGZIeUItVS1RV1c3bzZWbUlIamlFTnBzVEZhZ0RiUHp4a1oyZGVCUFotXw?oc=5"
         }
       ],
       "card": {
-        "category": "地缘·政治",
-        "headline": "以色列换总理，内塔尼亚胡下台",
-        "what": "12月7日，以色列正直党领导人埃森科特宣布已组建新政府，将取代内塔尼亚胡出任总理，新政府仍待议会信任投票。",
-        "question": "中东局势会因此降温吗？",
+        "category": "地缘·中东",
+        "headline": "以色列要换总理，中东棋局生变",
+        "what": "12月7日，以色列正直党领导人、前国防军总参谋长埃森科特宣布已组建新政府，将取代内塔尼亚胡出任总理。",
+        "question": "中东变天，油价机票会跟着动吗？",
         "means": [
-          "国际油价和金价短期波动或加大",
-          "中东相关航班与航运路线或再调整"
+          "国际油价短期可能跟着波动",
+          "中东航线和外贸订单变数增多"
         ],
-        "note": "新政府还需通过议会信任投票，结果以官方公布为准。"
+        "note": "新政府还需议会批准，能否落地待观察。"
       }
     },
     {
-      "title": "胡塞袭利雅得 美军战机遭误击",
-      "summary": "12月7日中东冲突多点升温：也门胡塞武装无人机袭击沙特首都利雅得地标费萨利亚塔，造成建筑受损，为对沙特核心城区罕见的直接打击；同日美军证实一架F-16在霍尔木兹海峡附近被友军错误瞄准后飞行员紧急弹射；美中央司令部另称在阿曼湾使一艘商用油轮丧失航行能力。直接影响：波斯湾—红海航运风险再度抬升，油轮战争险保费与原油风险溢价面临上行压力。深层意义：伊朗阵营与美国、沙特、以色列的对抗呈现多线联动，霍尔木兹通行安全已成为全球能源定价的关键变量，任何误判都可能放大为供应冲击。",
-      "reason": "胡塞无人机打入沙特首都核心区，叠加美军战机误击与油轮事件，霍尔木兹航运与油价风险骤升。",
+      "title": "张国清兼任上海市委书记",
+      "summary": "据官方12月7日消息，中央政治局委员、国务院副总理张国清兼任上海市委书记。张国清长期在工业与国资领域任职，此次兼任中国最大经济中心城市一把手，凸显中央对上海经济稳增长、科技创新和改革开放的重视。上海作为长三角龙头和国际金融中心，其人事调整将影响区域经济政策走向、营商环境及重大产业布局，市场关注新任书记在稳外资、促消费和金融开放方面的施政重点。",
+      "reason": "中国最大经济中心城市党政一把手调整，影响区域经济与产业布局",
+      "impact_areas": [
+        "政治",
+        "经济金融"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "凤凰网",
+          "url": "https://news.ifeng.com/c/8yfKXlVku6v"
+        },
+        {
+          "name": "财新网",
+          "url": "https://china.caixin.com/2026-12-07/102512832.html"
+        }
+      ],
+      "card": {
+        "category": "政治·人事",
+        "headline": "上海迎来新书记，经济信号浓",
+        "what": "12月7日官方消息，国务院副总理张国清兼任上海市委书记，他长期在工业与国资领域任职。",
+        "question": "上海会有新的就业和创业机会吗？",
+        "means": [
+          "金融和科创岗位可能加速增加",
+          "外资与营商环境变化值得留意"
+        ],
+        "note": "施政重点需看后续官方会议与文件。"
+      }
+    },
+    {
+      "title": "胡塞袭利雅得高楼推升油价",
+      "summary": "也门胡塞武装12月7日以无人机袭击沙特首都利雅得地标费萨利亚塔，造成建筑受损。同期阿曼湾及霍尔木兹海峡局势紧张，美中央司令部称使一艘商用油轮丧失航行能力，另有一架战机被'友军误击'。受供应担忧与油轮遇袭影响，国际油价当日上涨近2%。与此同时，俄罗斯表示OPEC+将维持现有石油产量配额至2027年。海湾冲突升级叠加产量政策不变，令全球能源供应与油价走势面临更大不确定性。",
+      "reason": "海湾冲突叠加OPEC+维持配额，油价异动影响全球能源与通胀",
       "impact_areas": [
         "地缘",
-        "能源",
-        "经济金融"
+        "经济金融",
+        "产业"
       ],
       "impact_level": "重大",
       "sources": [
@@ -56,69 +122,134 @@
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5"
         },
         {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "央视网",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LRXRKbFQybG9mT2tlTHp2REQ1cG53SGZiSWNUNVo1eXhiZmNOdjRJYl9CMzZEREhkVkY4c0N4N200Z3ZsTWZSLVlKVnE4NnlGbFF1aXBEZFBfR041eksybkJuSFUwV1BQYUxjOWJxd3c5T3pqcXhpWQ?oc=5"
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2xEOUVaLU81akVkdzBqc0NJRVUzOElhT3RPOUE3NHhEekhwTnZVaFliT0xmQ2l6N3JOSkJ0b2ZMRnRULXNweWo2V3haQ1hLTWkzTzhoUmhxUm82UUZmRG1wS2Zja0o1OFNLSWFLeXlaemE0UDhxXzlKS1dRVEt4MGoxUFl4WHBBdDJuNjdUX3RGM1pxT2R4UHBhUWxSVDFhd1g5dUVrXzc2UGVjMm9md1AyZHZlSllk?oc=5"
         },
         {
           "name": "央视网",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE93RVdlWEVGemNYc1VSVXhnclpVcjhhUUNNdnBpOUNWd0xlczFSWUVyUnpja1RIM3FJd2U3TGczOVJWTVowbjhXSWNZNGJ6NzFtd2RtMDBBdlc0WWpNNWNQdzdlamdLV3ZDN1h5SkxMWWp5OVluNkRBVQ?oc=5"
-        },
-        {
-          "name": "纽约时报",
-          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html"
         }
       ],
       "card": {
         "category": "地缘·能源",
-        "headline": "胡塞无人机打到沙特首都",
-        "what": "12月7日胡塞武装无人机袭击利雅得费萨利亚塔，同日美军一架F-16在霍尔木兹海峡附近被友军误瞄，飞行员弹射逃生。",
-        "question": "油价会跟着涨吗？",
+        "headline": "沙特首都遇袭，油价单日涨近2%",
+        "what": "12月7日，也门胡塞武装用无人机袭击沙特首都利雅得地标费萨利亚塔，同日国际油价上涨近2%。",
+        "question": "下周加油是不是又要多花钱？",
         "means": [
-          "加油和机票价格可能小幅上行",
-          "海运绕行会让部分进口货变贵"
+          "国内成品油价下一轮或小幅上调",
+          "机票和物流成本可能慢慢传导"
         ],
-        "note": "波斯湾航运风险仍在变化，油价波动以市场实际反应为准。"
+        "note": "OPEC+维持配额至2027年，后续看冲突是否扩大。"
       }
     },
     {
-      "title": "以军击杀哈马斯军事翼领导人",
-      "summary": "以色列军方12月7日宣布在加沙地带空袭中击杀哈马斯武装翼（卡桑旅）高级指挥官，为冲突以来对哈马斯军事指挥层最高级别的定点清除之一。直接影响：加沙停火与人员交换谈判前景更加复杂，哈马斯可能发动报复性袭击，以军地面行动范围存在进一步扩大的可能。深层意义：在以色列政局更迭的时点上，军事行动延续显示安全政策的连续性，但新政府上台后如何收束加沙战事、安排战后治理，将直接影响其执政稳定性与地区斡旋空间。",
-      "reason": "以军对哈马斯军事高层实施定点清除，加沙停火谈判与地区局势更趋复杂。",
+      "title": "纽约华人厨师遇袭身亡引抗议",
+      "summary": "广东恩平籍42岁华人厨师梁杰财在纽约地铁遭多名未成年人围殴后身亡，事件持续发酵。12月7日纽约举行万人集会声援遇害者，抗议者呼吁保障移民与公共安全，现场有人为施暴者开脱被驱离。中国驻纽约总领馆已发声。该案引发在美华人群体对治安和仇恨犯罪的强烈担忧，未成年嫌疑人如何处置成为焦点。美国总统特朗普称愿协助纽约市改善治安，事件政治化趋势明显。",
+      "reason": "华人遇袭致死引发跨平台关注与万人集会，牵动海外华人安全议题",
       "impact_areas": [
-        "地缘",
-        "政治"
+        "社会",
+        "地缘"
       ],
       "impact_level": "重大",
       "sources": [
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2g1LVZBTkxrY1ItYlVhXzhDSEZmMVpoRnZXVFpGekk1WWNXekhhandGWG9YbVR3UVpEek5ESE9uNldjUHFfNVZHV3JYa2FGQXVZcF9OWTJQWi0yMjZUZjRZYTJWNVdmWmRWRkozczBSMkJIRDFjSlI1ckVpWE1GU0p3WWNtRmx0YkZoZHVjX01VMWoyOEs5TzlqMGdwYi03VkpiNUZxTV8wbnplaTExTDB6eDFuaDA0?oc=5"
+          "name": "澎湃新闻",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yc0RVNjd2VndaRkk4UDJSMUNoTGI4bk1peDFtd2FHMUpNNGNPUGk0Q05URkxYNUhVYkctYzhkclZYamgxbmprZGRLLUlHUVZWS0RwSktCNFUtYzRCM3g2TQ?oc=5"
+        },
+        {
+          "name": "财新网",
+          "url": "https://international.caixin.com/2026-12-07/102512866.html"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "凤凰网",
+          "url": "https://news.ifeng.com/c/8yfJHPN3gmj"
         }
       ],
       "card": {
-        "category": "地缘·冲突",
-        "headline": "以军定点清除哈马斯高层",
-        "what": "以色列军方12月7日宣布，在加沙空袭中击杀哈马斯卡桑旅一名高级指挥官，为冲突以来最高级别定点清除之一。",
-        "question": "停火谈判还有希望吗？",
+        "category": "社会·安全",
+        "headline": "华人厨师纽约遇袭身亡，万人集会",
+        "what": "42岁广东恩平籍华人厨师梁杰财在纽约地铁遭多名未成年人围殴后身亡，12月7日当地举行万人集会。",
+        "question": "在海外遇到危险，我该怎么求助？",
         "means": [
-          "加沙停火与人员交换或再推迟",
-          "地区局势紧张会推高避险资产需求"
+          "出国前记好使领馆的求助电话",
+          "华人社区安全问题或持续发酵"
         ],
-        "note": "哈马斯可能报复，局势变化快，出行与投资决策需谨慎。"
+        "note": "未成年嫌疑人如何处置，仍需等待司法程序。"
       }
     },
     {
-      "title": "NSA拟限制AI密码学研究",
-      "summary": "路透独家报道，美国国家安全局正评估对AI辅助密码学研究施加限制，谷歌、OpenAI、Anthropic等前沿实验室已暂停相关工作。争议核心在于强AI模型可能大幅加速密码分析，削弱现有加密体系，进而威胁政府、金融与关键基础设施安全。直接影响：前沿AI实验室的科研边界被国家安全介入，相关项目进度与人才流向或受冲击。深层意义：AI能力与国家安全红线的碰撞开始进入规则化阶段，各国对前沿模型的用途管控可能进一步收紧，AI监管从内容与出口层面延伸到基础能力层面。",
-      "reason": "美国安局介入AI密码学研究，三大前沿实验室暂停项目，AI监管进入能力管控新阶段。",
+      "title": "一次性补缴居民养老金窗口收紧",
+      "summary": "南方周末12月7日报道，多地仍允许城乡居民养老保险一次性补缴，但政策窗口正在收紧，部分地区已提高门槛或设置截止时间。一次性补缴可让缴费年限不足者凑够15年、按期领取养老金，直接影响临近退休人群的养老待遇。随着人口老龄化加剧和基金可持续压力上升，补缴政策趋严反映制度规范化方向。对灵活就业者、农民工等群体而言，能否赶上窗口期关系到退休后的基本保障，需密切关注各地细则。",
+      "reason": "养老保险补缴政策收紧，直接关系临近退休人群的养老金待遇",
+      "impact_areas": [
+        "社会",
+        "经济金融"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "南方周末",
+          "url": "https://www.infzm.com/contents/346682"
+        }
+      ],
+      "card": {
+        "category": "社会·养老",
+        "headline": "养老金一次性补缴，窗口正在收紧",
+        "what": "南方周末12月7日报道，多地仍允许城乡居民养老保险一次性补缴，但部分已提高门槛或设置截止时间。",
+        "question": "我快到退休年龄，还赶得上吗？",
+        "means": [
+          "断缴多年的人可能凑不够15年",
+          "灵活就业者要尽早查本地细则"
+        ],
+        "note": "各地政策差异大，以当地社保部门说法为准。"
+      }
+    },
+    {
+      "title": "珠海航展开幕运-20B首次亮相",
+      "summary": "第十六届中国国际航空航天博览会12月7日在广东珠海开幕，参展规模再创新高。首次参展的运-20B大型运输机开放货仓，展示战略投送能力；陆军以'打什么仗就造什么武器'理念展出全体系作战链，'狼''虎'等机器人扛枪扛炮整体亮相。路透社称美方军官在场观摩。航展集中展示中国军工与无人化、智能化装备进展，是观察国防科技产业和军事能力的重要窗口，也牵动国际军贸格局。",
+      "reason": "珠海航展集中展示军工与无人化装备，是观察国防科技能力的重要窗口",
       "impact_areas": [
         "科技",
-        "政治",
-        "网络安全"
+        "产业"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "央视网",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9aSWtzdG5aWF91UEFjOFB4R2YxbXNPZ3dtaDdPaWUzaVAtSDhrRXgxVWtmQlg1b0s5WmFpNnotbjlnYkt2YV9ZUng3Z3o3YTFMOUxMR2UxaUFLWmhKSm1mU0pTUXJ0b1c3ak5ZaURqZnhxTkxHM1JKWA?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRWlCZ19pMjZJRGJqOGQwWjRNQTZBVXBnLURLMWwzcVF3QV95SHpKWVE1b05SQlJ6VENjY1BaaE0xdjVIQllZZjREQkYtcWNRVWNsVXUwNUxhWVh2OWJLN2dVTTJ6dHpXMWlLempLQ3ZpVXdrN3FLVTQ0V2FYM1oyWGtYNHVqU3FfNUNHLVJJU2pmRGQ1MnUzVVBQcFBmYzJDcVV4NGdValhzelhiUFI2V0Y4UTNnMDZGMHFFM1dudGF1MjQ?oc=5"
+        },
+        {
+          "name": "凤凰网",
+          "url": "https://original.ifeng.com/c/8yfG28LH7Q1"
+        }
+      ],
+      "card": {
+        "category": "科技·军工",
+        "headline": "珠海航展开幕，运-20B首次亮相",
+        "what": "第十六届中国国际航空航天博览会12月7日在广东珠海开幕，运-20B大型运输机首次参展并开放货仓。",
+        "question": "这些军工技术会用到民用上吗？",
+        "means": [
+          "无人机、机器人相关岗位需求增加",
+          "军工产业链订单或持续放量"
+        ],
+        "note": "展品参数多为展示时公布的数据，要以官方发布为准。"
+      }
+    },
+    {
+      "title": "美NSA拟限制AI加密研究",
+      "summary": "路透社12月7日独家报道，美国国家安全局（NSA）正权衡对AI驱动的密码学研究的限制，谷歌、OpenAI、Anthropic等机构已暂停相关工作。美方担忧先进AI可能加速密码破解、削弱现有加密体系与国家安全。此举反映各国对前沿AI能力的监管正从内容安全延伸至底层安全技术。若限制落地，将影响AI安全研究生态、密码学创新及科技企业合规成本，也为中美AI竞争增添新的敏感议题，多家媒体跟进报道。",
+      "reason": "美监管延伸至AI底层密码学，多家头部AI企业暂停工作，科技影响深远",
+      "impact_areas": [
+        "科技",
+        "政治"
       ],
       "impact_level": "重大",
       "sources": [
@@ -133,183 +264,70 @@
       ],
       "card": {
         "category": "科技·AI",
-        "headline": "美国安局要管AI密码研究",
-        "what": "路透报道，美国国安局正评估限制AI辅助密码学研究，谷歌、OpenAI、Anthropic等实验室已暂停相关项目。",
-        "question": "我的账号密码会更不安全吗？",
+        "headline": "美国要管AI研究，这次盯上加密",
+        "what": "路透社12月7日报道，美国国安局正权衡限制AI驱动的密码学研究，谷歌、OpenAI等机构已暂停相关工作。",
+        "question": "我的账号密码会变得更不安全吗？",
         "means": [
-          "银行和支付平台的加密或加速升级",
-          "AI安全岗与研究岗需求可能增加"
+          "常用App可能被迫加快换加密方式",
+          "AI安全方向的岗位和合规成本上升"
         ],
-        "note": "限制仍在评估阶段，具体范围与生效时间未定。"
+        "note": "限制仍在权衡阶段，是否落地尚无定论。"
       }
     },
     {
-      "title": "软银信用风险创2009年来最高",
-      "summary": "软银集团信用风险指标升至2009年以来最高水平，市场对其以AI为核心的大规模投资回报前景产生明显疑虑。此前软银通过大额负债加码AI基础设施与算力布局，杠杆水平持续抬升。直接影响：融资成本上行将压缩其后续投资能力，并可能传导至所投AI企业的估值与扩张节奏。深层意义：AI资本开支热潮开始接受信用市场的检验，若融资环境进一步收紧，全球算力投资节奏与科技股估值中枢可能面临重新定价，围绕“AI泡沫”的分歧将继续放大。",
-      "reason": "软银信用风险创金融危机以来新高，是AI巨额资本开支遭遇融资市场质疑的重要信号。",
+      "title": "大范围雨雪来袭北方雪最强",
+      "summary": "中央气象台12月7日预报，大范围雨雪降温天气来袭，北方进入本轮降雪最强时段，多地出现明显降温和道路结冰风险。强降雪将影响公路、铁路和航空运输，给早晚通勤、物流配送和节前出行带来压力。气象部门提醒防范低温对供暖、电力和农业的影响。此轮寒潮覆盖范围广、强度大，公众需关注临近预警，合理安排出行并做好防寒保暖，交通部门也需做好除雪保通准备。",
+      "reason": "大范围寒潮雨雪影响通勤出行与生产生活，直接关系公众日常",
       "impact_areas": [
-        "经济金融",
-        "科技"
-      ],
-      "impact_level": "重大",
-      "sources": [
-        {
-          "name": "36氪",
-          "url": "https://www.36kr.com/newsflashes/4101613000393989"
-        }
-      ],
-      "card": {
-        "category": "经济·金融",
-        "headline": "软银借钱押AI，市场开始担心",
-        "what": "软银集团信用风险指标升至2009年以来最高，因大额负债加码AI算力投资，市场对其回报前景存疑。",
-        "question": "AI概念股还能追吗？",
-        "means": [
-          "持AI基金的人短期波动或变大",
-          "算力扩张放缓会影响相关岗位"
-        ],
-        "note": "信用指标反映市场情绪，不等于违约，需看后续融资情况。"
-      }
-    },
-    {
-      "title": "存储芯片基板采购价再上调",
-      "summary": "三星电子与SK海力士再次提高通用DRAM基板采购价格，为本轮存储涨价周期中的又一次提价。直接影响：内存成本上行将向下游传导至PC、手机、服务器整机价格，并推高数据中心建设与运营成本，消费电子终端明年的定价空间被压缩。深层意义：AI服务器需求持续挤占通用存储产能，定价权明显回归上游原厂，涨价周期可能延续至明年，对云厂商资本开支、终端厂商毛利与消费者换机成本构成多重压力，存储行业景气度成为观察半导体周期的重要先行指标。",
-      "reason": "存储原厂再度提价，内存涨价沿产业链向下游传导，直接影响电子产品价格与数据中心成本。",
-      "impact_areas": [
-        "产业",
-        "科技",
-        "经济金融"
-      ],
-      "impact_level": "重大",
-      "sources": [
-        {
-          "name": "36氪",
-          "url": "https://www.36kr.com/newsflashes/4101515406509312"
-        }
-      ],
-      "card": {
-        "category": "产业·芯片",
-        "headline": "内存又涨价，手机电脑跟着贵",
-        "what": "三星电子与SK海力士再次上调通用DRAM基板采购价，为本轮存储涨价周期中的又一次提价。",
-        "question": "明年换手机会更贵吗？",
-        "means": [
-          "手机电脑内存配置可能缩水或涨价",
-          "云计算与网盘会员费有上涨压力"
-        ],
-        "note": "涨价向下游传导有滞后，实际零售价以厂商发布为准。"
-      }
-    },
-    {
-      "title": "特斯拉上海工厂500万辆下线",
-      "summary": "特斯拉上海超级工厂累计下线第500万辆整车，产量约占特斯拉全球累计产量的一半，该工厂同时是其最大出口基地。直接影响：规模效应进一步摊薄单车成本，强化特斯拉在价格竞争中的底气，对国内新能源车企形成持续压力，也带动长三角零部件供应链订单。深层意义：外资车企在华“本地化生产＋全球出口”模式趋于成熟，中国新能源汽车产业链的制造效率与成本优势再度得到验证，行业整合与出口竞争预计进一步加速，同时也使海外市场的贸易政策风险更受关注。",
-      "reason": "单一外资工厂产量占全球一半，反映中国新能源制造规模优势与全球产业格局变化。",
-      "impact_areas": [
-        "产业",
-        "科技"
-      ],
-      "impact_level": "重大",
-      "sources": [
-        {
-          "name": "36氪",
-          "url": "https://www.36kr.com/newsflashes/4101640552973312"
-        }
-      ],
-      "card": {
-        "category": "产业·汽车",
-        "headline": "特斯拉上海工厂造出500万辆",
-        "what": "特斯拉上海超级工厂累计下线第500万辆整车，约占其全球累计产量一半，该厂同时是最大出口基地。",
-        "question": "国产车还会继续降价吗？",
-        "means": [
-          "买电车可再等等价格战的结果",
-          "长三角零部件厂订单和招工更稳"
-        ],
-        "note": "出口表现受海外贸易政策影响，后续关税变化需留意。"
-      }
-    },
-    {
-      "title": "医保钱包2.0支持跨省使用",
-      "summary": "医保钱包2.0上线新功能，全面支持跨省使用，参保人个人账户资金的使用范围与地域限制进一步放开。直接影响：职工医保个人账户资金长期滞留本地、异地难以使用的问题得到缓解，跨省流动人口、随迁老人异地就医购药的结算便利度明显提升。深层意义：个人账户共济范围与地域壁垒持续打破，是全国统一医保信息平台建设的实质性进展，也为门诊统筹扩围、商业健康险与基本医保衔接等后续改革留出空间，对医药零售与互联网医疗渠道格局亦有影响。",
-      "reason": "医保个人账户资金实现跨省使用，直接惠及跨省流动人口与随迁老人，属实质性民生改善。",
-      "impact_areas": [
-        "公共卫生",
+        "生态",
         "社会"
       ],
       "impact_level": "重大",
       "sources": [
         {
-          "name": "36氪",
-          "url": "https://www.36kr.com/newsflashes/4101639535625475"
-        }
-      ],
-      "card": {
-        "category": "民生·医保",
-        "headline": "医保个人账户的钱能跨省花了",
-        "what": "医保钱包2.0上线，全面支持跨省使用，参保人个人账户资金的使用范围与地域限制进一步放开。",
-        "question": "在外地看病买药能直接刷吗？",
-        "means": [
-          "随迁老人异地买药少跑腿了",
-          "账户余额能给家人共济的范围扩大"
-        ],
-        "note": "各地开通进度不同，使用前建议先在医保App确认。"
-      }
-    },
-    {
-      "title": "天津暴雪预警升级",
-      "summary": "天津市暴雪预警升级，当地已出现较强降雪，气象部门提示道路结冰、能见度下降与交通受阻风险。直接影响：今日晚高峰通勤、高速公路通行及航班起降可能受到影响，市内学校与部分单位或调整安排；本轮寒潮同时影响华北多地，供暖负荷明显上升。深层意义：这是今冬首轮强降温降雪过程，对城市运行保障、能源保供与农产品运输构成阶段性压力，也检验各地入冬前的应急准备与清雪除冰能力，后续需关注降温对电力与燃气峰值的冲击。",
-      "reason": "华北强降雪与寒潮直接影响通勤出行和供暖用电，是典型的极端天气民生事件。",
-      "impact_areas": [
-        "社会",
-        "生态"
-      ],
-      "impact_level": "重大",
-      "sources": [
-        {
-          "name": "澎湃新闻",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oWC1lRk83ZzFzRUJzYW9SOGRjZkxYZm0tS0pMeG1ZcHJkS0tEZVdGanBxbUFwYzZsa0FxUkRvNEJHQTdLV211Sk05akFpemhvVG9XbXRzbTFVbWhkZDlaUQ?oc=5"
+          "name": "央视网",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqZ0d6YUlKM1JUVFE4eW9TdlJGd1M1MlRoTjJxdVBhWGgzUHlFQWxpaTVjT0RYS3ZuWEJSU2ZwUHREZkl6SXBHcFlpTUczUHZUb0dURTBqVGgzSGhBVHZTVGpMeW9HQ1B5X2JQSkZCeS16OGRKbzhNeQ?oc=5"
         }
       ],
       "card": {
         "category": "社会·天气",
-        "headline": "天津暴雪预警升级，出行当心",
-        "what": "天津市暴雪预警升级，当地已出现较强降雪，气象部门提示道路结冰、能见度下降与交通受阻风险。",
-        "question": "今晚下班还能正常回家吗？",
+        "headline": "大范围雨雪来了，北方雪最大",
+        "what": "中央气象台12月7日预报，大范围雨雪降温来袭，北方进入本轮降雪最强时段，多地道路结冰风险高。",
+        "question": "明天上班要提前多久出门？",
         "means": [
-          "晚高峰和高速可能堵或管制",
-          "华北供暖用气用电负荷会上去"
+          "早晚高峰和快递时效都会受影响",
+          "供暖用电和菜价可能小幅波动"
         ],
-        "note": "航班与学校安排以当地气象和交通部门通知为准。"
+        "note": "关注临近预警，出行前再查一次路况。"
       }
     },
     {
-      "title": "全球交易所竞相延长交易时间",
-      "summary": "华尔街23小时交易时段在亚洲正式启动，全球多家交易所也在评估延长交易时间，以争夺跨境交易量与定价影响力。直接影响：交易时段拉长将改变亚洲投资者参与美股的时间结构，对券商交易系统容量、做市安排与流动性日内分布带来实质调整，夜间风控与保证金管理压力上升。深层意义：交易所竞争正从上市资源延伸到交易时段，全天候交易渐成趋势，跨市场套利、指数跟踪与风险对冲模式将被重塑，也对跨境监管协调与投资者保护提出新要求。",
-      "reason": "华尔街23小时交易落地亚洲、多交易所酝酿延长时段，全球市场交易结构出现实质变化。",
+      "title": "11月末外汇储备33841亿美元",
+      "summary": "国家外汇管理局12月7日公布数据，截至11月末，我国外汇储备规模为33841亿美元。外储规模保持总体稳定，反映跨境资金流动相对平衡、人民币汇率预期趋稳。作为衡量对外偿付能力和金融安全的重要指标，外储变动受汇率折算、资产价格波动和资本流动共同影响。市场关注后续外贸出口、外资流入及美元走势对外储的影响，以及央行在汇率和国际收支管理上的政策取向。",
+      "reason": "外储规模是衡量对外偿付能力与金融安全的关键指标，市场高度关注",
       "impact_areas": [
         "经济金融"
       ],
       "impact_level": "重大",
       "sources": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "36氪",
-          "url": "https://www.36kr.com/newsflashes/4101567056249859"
+          "name": "央视网",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1hZ2pqdXJnVmxkd2ZrU3NjVy1WeTZwcGxtSmNxbVJOWDNta2M5MF9xUm5FbC14SzdmSkVJbVA2bVhWLVcwOVNXVnloUnp4QlZ2dFczMXZhenVzdXF0czB1R0Z2MW1qVVdPeU5pVkJ2dmJObmR0eU1JdQ?oc=5"
         }
       ],
       "card": {
-        "category": "金融·市场",
-        "headline": "美股23小时交易在亚洲启动",
-        "what": "华尔街23小时交易时段在亚洲正式启动，全球多家交易所也在评估延长交易时间，以争夺跨境交易量。",
-        "question": "我买的QDII要半夜盯着吗？",
+        "category": "经济·外汇",
+        "headline": "外汇储备稳住，人民币汇率有支撑",
+        "what": "国家外汇管理局12月7日公布，截至11月末我国外汇储备规模为33841亿美元，总体保持稳定。",
+        "question": "人民币汇率接下来会升还是贬？",
         "means": [
-          "买美股基金的净值波动更贴近实时",
-          "券商夜盘风控与保证金压力上升"
+          "换汇和海淘成本短期相对平稳",
+          "出口企业换汇和结算节奏可能更从容"
         ],
-        "note": "各交易所时间表与规则不同，具体以券商通知为准。"
+        "note": "后续还要看美元走势和外贸数据变化。"
       }
     }
   ],
-  "total_fetched": 189,
-  "generated_at": "2026-12-07T12:27:02.905206+08:00"
+  "total_fetched": 290,
+  "generated_at": "2026-12-07T19:27:03.921968+08:00"
 }
