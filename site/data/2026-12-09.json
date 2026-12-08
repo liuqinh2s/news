@@ -1,0 +1,302 @@
+{
+  "date": "2026-12-09",
+  "news": [
+    {
+      "title": "德国极右翼首掌州政权",
+      "summary": "德国选择党（AfD）在萨克森-安哈尔特州牵头组建州政府，成为二战结束以来德国首个由极右翼政党主导的州级政府。此举标志德国政治版图明显右移，主流政党长期奉行的对极右翼'防火墙'策略出现松动。AfD以反移民、反欧盟立场崛起，其进入州执政层可能影响德国移民政策、对欧盟预算与气候政策的配合，并对2027年联邦大选格局产生示范效应。近年欧洲多国极右势力同步上升，作为欧盟核心国家的德国政治转向，令欧洲一体化与财政协调面临新的不确定性。",
+      "reason": "二战后极右翼首次主导德国州级政府，多源交叉报道，标志欧洲政治格局右转。",
+      "impact_areas": [
+        "政治",
+        "地缘"
+      ],
+      "impact_level": "现象级",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUFpbnozb2JZY1hHSDVrRHVzMTVDYWhMMDRVckp5Znp1bkZnRF9udklzQW1jZE9iM0YxVlpYZG8yMlRHcXpYQkpOY2x5SzRIZ0g4WVhxZHFVaFdoSDctVWt2RGV0TWVIX2JtbFkxd0NjQnpsd1plcTlyOXh4TERKTXFMUjd4YmtsUnVRRF9KamJkV1VMcjZwNzd4LTlnbk9w?oc=5"
+        },
+        {
+          "name": "纽约时报",
+          "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html"
+        }
+      ],
+      "card": {
+        "category": "地缘·政治",
+        "headline": "德国极右翼首次拿下州政府",
+        "what": "德国选择党在萨克森-安哈尔特州牵头组建州政府，成为二战后首个主导州级政府的极右翼政党。",
+        "question": "欧洲右转，跟我的钱有关吗？",
+        "means": [
+          "欧元资产和出口订单或更波动",
+          "在欧洲留学打工的政策或收紧"
+        ],
+        "note": "州政府具体施政方案未定，联邦层面政策仍待观察。"
+      }
+    },
+    {
+      "title": "美诉高管走私英伟达芯片",
+      "summary": "美国检方指控一名中国籍高管与新加坡服务器供应商Megaspeed合作，将价值数十亿美元的英伟达AI芯片及服务器转运至中国，规避美国出口管制。案件揭示美国对华高端AI算力管制的执行漏洞，涉及第三国转口贸易链条。若指控成立，可能促使美方收紧对东南亚转口渠道的审查，进一步冲击全球AI芯片供应链与合规成本，也令在新加坡等地运营的中资科技企业面临更严格审视。",
+      "reason": "数十亿美元英伟达芯片经第三国流向中国，出口管制漏洞牵动全球AI供应链。",
+      "impact_areas": [
+        "科技",
+        "地缘",
+        "产业"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5"
+        },
+        {
+          "name": "纽约时报",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html"
+        }
+      ],
+      "card": {
+        "category": "科技·芯片",
+        "headline": "数十亿美元芯片被指转运中国",
+        "what": "美国检方指控一名中国籍高管与新加坡服务器供应商合作，将价值数十亿美元的英伟达芯片转运至中国，规避出口管制。",
+        "question": "芯片管制会影响到我买电脑吗？",
+        "means": [
+          "显卡与算力租赁价格或上涨",
+          "新加坡中资科技公司审查变严"
+        ],
+        "note": "案件仍在指控阶段，最终认定以法院判决为准。"
+      }
+    },
+    {
+      "title": "AI安全警报升级 监管呼声高",
+      "summary": "微软总裁警告人工智能正'逐步脱离人类掌控'，呼吁各国尽快出台安全监管法规；同一天，Anthropic宣布即日起禁止所有用户利用Claude开发或改进破解加密技术的方法。两家头部AI企业的动作，反映行业对前沿模型被滥用于攻破加密、网络攻击等风险的担忧加剧。随着AI能力快速提升，如何在开放创新与安全护栏间取得平衡，正成为各国立法与行业自律的核心议题，相关监管框架或加速落地。",
+      "reason": "微软警告AI脱离掌控、Anthropic同步设限，头部企业集体拉响AI安全警报。",
+      "impact_areas": [
+        "科技"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "36氪",
+          "url": "https://www.36kr.com/newsflashes/4103782446777857"
+        },
+        {
+          "name": "36氪",
+          "url": "https://www.36kr.com/newsflashes/4104156184758019"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUVRid2VBRzhHSnVMcWh0NmhmVGdVa2UxNFJGbHpHYUdQVlJDRllsdmVtNmhBMEFQVG1IMnRma0dSX1NiUGQxR2V0OVIyR3hyWE5VMXJqLU15MHJkQUg0OWNBMmx1NTRvU2RCdlJSMjFuZ0E2RG82V19SdmxvM2pIMjlMV1hHQmg2ZHZFUE5GWWNCVDZ2WWIzVlU4M3B4ei01WS1UZmxuczd3eElUZV8yREVqaEJlQlpXUTBMdHNlOVlBQQ?oc=5"
+        }
+      ],
+      "card": {
+        "category": "科技·监管",
+        "headline": "微软警告AI正在脱离掌控",
+        "what": "微软总裁警告人工智能正逐步脱离人类掌控，呼吁尽快立法；同日另一家AI公司宣布禁止用户用其模型破解加密技术。",
+        "question": "AI越来越强，我的隐私还安全吗？",
+        "means": [
+          "AI生成内容或需实名标注",
+          "网银和账号被盗风险要留意"
+        ],
+        "note": "监管细则尚未出台，执行范围与时间仍不确定。"
+      }
+    },
+    {
+      "title": "中央定调明年经济\"稳\"字当头",
+      "summary": "围绕明年经济工作，中央明确以'稳'为主基调，强调稳增长、稳就业、稳预期。在外部需求波动、房地产市场调整与地方财政承压的背景下，'稳'字释放政策连续性与托底信号，预示财政货币政策将保持支持性取向，重点或在扩大内需、稳定投资与防范风险间寻求平衡。作为定调来年宏观政策方向的关键信号，其对市场预期、资产定价与地方经济工作部署具有重要指引意义。",
+      "reason": "中央定调来年经济政策方向，直接影响宏观政策取向与市场预期。",
+      "impact_areas": [
+        "经济金融",
+        "政治"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "央视网",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrSTBodkxNUzQ4ai0tRTlmdmRKTHJyajlQZDB1SlBTQ3R6RFJpMl83ajhBaVlmWU9IMGVoVk95NjFOWFRzV1dGM2otS0ozWURRNmhqR1dtN0F3VngyaVFEUVhFd0Q3cUlzMS1FRFA3MHlVbHBBMTAzZw?oc=5"
+        }
+      ],
+      "card": {
+        "category": "政策·经济",
+        "headline": "明年经济定调，稳字排第一",
+        "what": "中央明确明年经济工作以稳为主，强调稳增长、稳就业、稳预期，财政货币政策预计保持支持性取向。",
+        "question": "明年我的工作和收入会更稳吗？",
+        "means": [
+          "就业和社保支持力度或加大",
+          "存款利率短期难有明显回升"
+        ],
+        "note": "具体政策指标待明年两会前后公布。"
+      }
+    },
+    {
+      "title": "比特币创史上最长下跌周期",
+      "summary": "比特币本轮下跌持续时间创历史最长纪录，市场情绪持续低迷，资金从加密资产持续流出。分析认为，美联储政策路径不确定、风险资产整体承压以及加密市场内部杠杆出清，共同拖累比特币走势。作为全球风险偏好的风向标之一，比特币的长期疲软反映投机资金退潮，也可能传导至矿业、交易所及相关金融产品，加剧加密行业洗牌。",
+      "reason": "比特币创史上最长下跌周期，反映风险偏好退潮与加密市场深度调整。",
+      "impact_areas": [
+        "经济金融"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "虎嗅",
+          "url": "https://www.huxiu.com/article/4911973.html"
+        }
+      ],
+      "card": {
+        "category": "金融·加密",
+        "headline": "比特币跌出史上最长下跌周期",
+        "what": "比特币本轮下跌持续时间创历史最长纪录，资金持续流出加密市场，美联储政策路径不确定与杠杆出清共同拖累走势。",
+        "question": "我买的加密货币还要跌多久？",
+        "means": [
+          "矿机与显卡二手价或继续走低",
+          "挂钩加密资产的理财产品要谨慎"
+        ],
+        "note": "加密资产波动剧烈，勿据单一指标决策。"
+      }
+    },
+    {
+      "title": "美股开启23小时交易",
+      "summary": "美国股市启动接近全天候的23小时交易机制，延长交易时段以覆盖亚洲与欧洲时段。此举将改变全球投资者的交易节奏，对A股、QDII基金及跨境投资的估值、流动性与风险管理带来新挑战。分析指出，延长交易时段有助于提升美股全球吸引力，但也可能加大隔夜波动、增加做市与结算压力，境内投资者需适应更连续的价格发现与更复杂的汇率、时差风险。",
+      "reason": "美股交易机制重大变革，直接影响A股、QDII及全球跨境投资节奏。",
+      "impact_areas": [
+        "经济金融"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "财新网",
+          "url": "https://finance.caixin.com/2026-12-09/102513358.html"
+        }
+      ],
+      "card": {
+        "category": "金融·市场",
+        "headline": "美股近乎全天候交易，节奏变了",
+        "what": "美国股市启动接近23小时的全天候交易机制，覆盖亚洲与欧洲时段，改变全球投资者的交易节奏与风险管理方式。",
+        "question": "买美股基金要开始熬夜了吗？",
+        "means": [
+          "隔夜波动加大，止损更难把握",
+          "跨时区交易需调整下单习惯"
+        ],
+        "note": "境内投资者参与渠道与结算规则仍待明确。"
+      }
+    },
+    {
+      "title": "余额宝收益率跌破0.8%",
+      "summary": "余额宝7日年化收益率再度跌破0.8%，仅为2014年高点约八分之一。作为规模最大的现金管理类产品之一，其收益率下行反映市场利率持续走低、货币基金收益整体承压。对普通储户而言，活期理财回报进一步缩水，'把钱放哪儿'的配置难题加剧，可能推动部分资金流向存款、债券基金或其他资产。这也折射低利率环境下居民财富管理收益普遍下行的趋势。",
+      "reason": "余额宝收益率创阶段新低，直接关系亿万普通储户的活钱收益。",
+      "impact_areas": [
+        "经济金融"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "财新网",
+          "url": "https://finance.caixin.com/2026-12-09/102513364.html"
+        }
+      ],
+      "card": {
+        "category": "金融·理财",
+        "headline": "余额宝收益率跌破0.8%，钱往哪放",
+        "what": "余额宝7日年化收益率再度跌破0.8%，仅为2014年高点的约八分之一，反映市场利率走低、货币基金收益整体承压。",
+        "question": "我的零钱还能放到哪里去？",
+        "means": [
+          "活期理财利息几乎可以忽略",
+          "部分资金或转向存款和债基"
+        ],
+        "note": "收益率随市场利率浮动，非承诺收益。"
+      }
+    },
+    {
+      "title": "研究生再扩招纾解就业",
+      "summary": "多所高校继续扩大研究生招生规模，将研究生教育作为吸纳青年、缓冲就业压力的'蓄水池'。在高校毕业生人数高企、就业市场竞争激烈的背景下，扩招短期内可延缓部分毕业生进入劳动力市场，但中长期也带来学历贬值、培养质量与就业结构性错配等隐忧。此举反映当前青年就业形势的严峻，以及教育系统在稳就业中的调节作用。",
+      "reason": "研究生持续扩招，折射青年就业压力与教育作为就业缓冲的角色。",
+      "impact_areas": [
+        "社会",
+        "教育"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "财新网",
+          "url": "https://www.caixin.com/2026-12-09/102513355.html"
+        }
+      ],
+      "card": {
+        "category": "教育·就业",
+        "headline": "研究生再扩招，就业压力往后挪",
+        "what": "多所高校继续扩大研究生招生规模，在毕业生人数高企、就业竞争激烈的背景下，扩招短期延缓部分毕业生进入劳动力市场。",
+        "question": "我还要不要再读个研究生？",
+        "means": [
+          "本科学历在招聘中更不吃香",
+          "两三年后硕士竞争或更激烈"
+        ],
+        "note": "各校招生计划与专业差异较大，以官方简章为准。"
+      }
+    },
+    {
+      "title": "欧盟汽车新政剑指中国",
+      "summary": "欧盟推出新的汽车产业政策，被指主要针对中国电动车的竞争优势，同时波及日本车企。政策或涉及本地化生产、补贴与碳排规则调整，旨在保护欧洲本土汽车业。在中欧电动车贸易摩擦背景下，此举可能加剧全球汽车产业链重组，促使中国车企加快海外建厂与供应链本地化，也令日系车企在欧布局承压。",
+      "reason": "欧盟汽车新政重塑中欧日汽车竞争格局，影响全球产业链布局。",
+      "impact_areas": [
+        "产业",
+        "贸易"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "虎嗅",
+          "url": "https://www.huxiu.com/article/4911979.html"
+        }
+      ],
+      "card": {
+        "category": "产业·汽车",
+        "headline": "欧盟出新政，中国电动车承压",
+        "what": "欧盟推出新的汽车产业政策，主要针对中国电动车的竞争优势，同时波及日本车企，或涉及本地化生产与补贴规则调整。",
+        "question": "我买的电动车会因此涨价吗？",
+        "means": [
+          "国产车出口欧洲成本或上升",
+          "车企海外建厂，国内岗位或外迁"
+        ],
+        "note": "政策细则尚未完全公布，落地方式待观察。"
+      }
+    },
+    {
+      "title": "理想L2辅助驾驶不另收费",
+      "summary": "理想汽车宣布，在L2阶段不对高阶辅助驾驶软件额外收费，相关功能随车标配。此举在智能驾驶软件付费模式上作出差异化选择，与部分车企按功能订阅收费形成对比。对消费者而言，降低了智能驾驶功能的使用门槛；对行业而言，可能加剧智能电动车在智驾配置上的竞争，推动软件'标配化'趋势，也考验车企在研发投入与盈利模式间的平衡。",
+      "reason": "理想宣布智驾软件不额外收费，影响消费者购车成本与行业竞争模式。",
+      "impact_areas": [
+        "产业",
+        "消费"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "36氪",
+          "url": "https://www.36kr.com/newsflashes/4103783053231621"
+        }
+      ],
+      "card": {
+        "category": "消费·汽车",
+        "headline": "理想宣布智驾软件不再另收费",
+        "what": "理想汽车宣布，L2阶段高阶辅助驾驶软件不再额外收费，相关功能随车标配，与部分车企按功能订阅收费形成对比。",
+        "question": "以后买电动车能省下这笔钱吗？",
+        "means": [
+          "同价位车型智驾配置更划算",
+          "其他品牌或跟进免费标配"
+        ],
+        "note": "免费范围限L2阶段，高阶功能收费方式待定。"
+      }
+    }
+  ],
+  "total_fetched": 201,
+  "generated_at": "2026-12-09T07:26:41.407362+08:00"
+}
