@@ -2,49 +2,80 @@
   "date": "2026-12-09",
   "news": [
     {
-      "title": "胡塞袭利雅得地标 伊朗宣布备战",
-      "summary": "12月9日，也门胡塞武装袭击沙特首都利雅得地标建筑王国中心大厦，造成13人受伤、建筑受损；沙特方面称防空系统已拦截部分来袭目标（路透）。同期伊朗宣布进入全面战备状态，警告将打击域外目标，一艘美军护航油轮触雷起火；美国财长贝森特称伊朗经济正在崩溃，新一轮制裁直指伊朗石油运输链条（凤凰网、路透）。利雅得核心商务区首次遭袭，表明冲突已外溢至海湾腹地，红海与霍尔木兹海峡航运风险陡升，油价与航运保险费面临上行压力。若伊朗直接卷入，中东可能滑向更大规模对抗，对全球能源供应和通胀形成直接冲击。",
-      "reason": "胡塞武装袭击沙特首都核心地标，伊朗同步宣布全面战备，中东冲突向海湾腹地外溢，直接牵动全球能源供应与航运安全。",
+      "title": "德国极右翼首夺州政权",
+      "summary": "德国萨克森-安哈尔特州选举结果揭晓，极右翼选择党（AfD）候选人乌尔里希·西格蒙德当选州长，成为二战结束以来德国首位极右翼州长。传统主流政党长期对AfD的“防火墙”策略出现明显松动，部分政党在地方层面已与其展开合作。此举震动欧洲政坛：欧盟内部对德国政治稳定性、2027年联邦大选走向的担忧上升，极右翼势力在欧洲多国持续扩张的趋势进一步显现，德国对乌克兰、移民与财政政策的连贯性面临考验。",
+      "reason": "二战后德国首次出现极右翼州长，多家中外媒体密集报道，被视为欧洲政治版图的重要转折点。",
+      "impact_areas": [
+        "政治",
+        "地缘"
+      ],
+      "impact_level": "现象级",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "纽约时报",
+          "url": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html"
+        },
+        {
+          "name": "财新网",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rOHUtRS14RGFGbUhpOWdYeXMzYWFyb0M0bUdvXzB1d05LYm1kOHluWTY4QXlhaTkxcWlfZUtZT2R3UzZNN1ZXYjU5bVZtR0hhd01rYUpxVE9acmlIWmJJRndCRHQ0V212eVE?oc=5"
+        }
+      ],
+      "card": {
+        "category": "政治·欧洲",
+        "headline": "德国二战后首个极右翼州长",
+        "what": "德国萨克森-安哈尔特州选举揭晓，选择党候选人西格蒙德当选州长，成为二战结束以来首位极右翼州长。",
+        "question": "欧洲右转会影响我的生活吗",
+        "means": [
+          "欧元资产波动可能加大",
+          "赴欧留学旅游的政策环境或生变"
+        ],
+        "note": "州长权力有限，联邦政策走向仍待2027年大选验证。"
+      }
+    },
+    {
+      "title": "胡塞袭击利雅得王国塔",
+      "summary": "也门胡塞武装发射的飞行器击中沙特首都利雅得地标建筑王国塔，造成至少13人受伤，建筑外立面受损。沙特官方谴责袭击并表示将采取回应措施。这是胡塞武装近期对沙特首都核心区最深入的一次打击，此前红海航运已持续受到威胁。事件直接影响三方面：一是沙特与胡塞的停火谈判进程受挫；二是红海航运保险与绕行成本再度抬升；三是原油市场的地缘风险溢价面临重估，亚洲炼厂采购成本可能同步上行。",
+      "reason": "胡塞武装首次重创沙特首都地标建筑并造成多人受伤，涉及能源与红海航运全局，多家国际媒体滚动报道。",
       "impact_areas": [
         "地缘",
         "能源",
         "经济金融"
       ],
-      "impact_level": "现象级",
+      "impact_level": "重大",
       "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
+        },
         {
           "name": "路透社",
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5"
-        },
-        {
-          "name": "凤凰网",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBfVnBnamg1UEZkWC1FMnMwTlZ0c0lYdGFlYWxDQzJQam9EUldxU0hPVzFJSU9jemlRdk9OeXBIZVFsNEFRZVZ5Rg?oc=5"
-        },
-        {
-          "name": "路透社",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5"
         }
       ],
       "card": {
         "category": "地缘·能源",
-        "headline": "利雅得地标遭袭，油价要跟着抖",
-        "what": "12月9日，也门胡塞武装袭击沙特首都利雅得的王国中心大厦，造成13人受伤，伊朗同期宣布全面战备。",
-        "question": "加油和机票会变贵吗？",
+        "headline": "胡塞击中利雅得地标建筑",
+        "what": "也门胡塞武装的飞行器击中沙特首都利雅得地标王国塔，至少13人受伤，沙特称将回应。",
+        "question": "油价这周会跟着涨吗",
         "means": [
-          "国内油价下一轮调价或小幅上调",
-          "途经红海的货运绕行，到货会变慢"
+          "加油和机票钱可能又贵一点",
+          "海淘与外贸货运时效或延长"
         ],
-        "note": "冲突是否进一步扩大尚无定论，具体涨幅以发改委通知为准。"
+        "note": "停火谈判与航运保费仍在变化，以官方通报为准。"
       }
     },
     {
-      "title": "美指控高管向中国走私英伟达芯片",
-      "summary": "美国司法部对一名中国籍高管提起诉讼，指控其与服务器供应商Megaspeed合作，将价值数十亿美元的英伟达AI芯片及服务器转运至中国，以规避美国出口管制（BBC、路透）。起诉书称相关芯片经由第三国中转，美方正追查分销链条中英伟达的合规责任。案件发生在中美科技管制持续收紧的背景下，凸显高端算力跨境流动的灰色渠道。若美方据此扩大对东南亚中转地的审查，区域数据中心与算力租赁业务将首当其冲；英伟达的合规成本与中国企业获取先进算力的难度将同步上升，全球AI产业链的分割进一步加深。",
-      "reason": "涉及数十亿美元英伟达AI芯片流向中国，是中美算力管制博弈的标志性刑事案件，将影响全球AI芯片贸易与合规格局。",
+      "title": "美指控对华转运英伟达芯片",
+      "summary": "美国司法部对一名中国籍企业高管提起诉讼，指控其与服务器供应商Megaspeed合作，将价值数十亿美元的英伟达AI芯片及服务器违规转运至中国，手法涉及第三国中转与虚假申报。这是美方对AI算力出口管制执法的最新升级，首次将矛头对准具体企业高管个人。同期美国众议院将审议含新一轮对华芯片限制条款的国防授权法案。中美在算力领域的博弈正从行政许可延伸至刑事执法与供应链溯源层面，第三方转口贸易通道面临全面收紧。",
+      "reason": "AI芯片出口管制首次进入刑事追责层面，多家中英文媒体同步报道，直接冲击算力供应链与转口贸易格局。",
       "impact_areas": [
         "科技",
         "地缘",
-        "产业"
+        "经济金融"
       ],
       "impact_level": "重大",
       "sources": [
@@ -55,117 +86,60 @@
         {
           "name": "路透社",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5"
+        },
+        {
+          "name": "纽约时报",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html"
         }
       ],
       "card": {
         "category": "科技·芯片",
-        "headline": "芯片走私案，算力账又紧了",
-        "what": "美国司法部起诉一名中国籍高管，指其经第三国中转，把价值数十亿美元的英伟达AI芯片运往中国。",
-        "question": "国内算力价格会涨吗？",
+        "headline": "美方首次刑事追责芯片转运",
+        "what": "美国司法部起诉一名中国籍企业高管，指其经第三国中转，将数十亿美元英伟达AI芯片违规运至中国。",
+        "question": "国内算力价格会再涨吗",
         "means": [
-          "租用AI算力的成本可能往上走",
-          "芯片相关岗位与订单更看政策脸色"
+          "AI服务器租赁报价或继续走高",
+          "转口贸易相关岗位风险上升"
         ],
-        "note": "案件仍在诉讼阶段，最终认定以法院裁决为准。"
+        "note": "案件仍在审理，指控未经法院判决确认。"
       }
     },
     {
-      "title": "德国极右翼政党首次州级执政",
-      "summary": "德国选择党（AfD）在萨克森-安哈尔特州获得执政地位，这是该党1945年以来首次进入州级政府，也是二战后德国极右翼政党首次掌权（BBC）。此举打破了战后德国主流政党对极右翼的防火墙惯例，该州移民、教育与财政政策预计将明显右转，并被视作2027年联邦选举的示范样本。欧洲多国极右翼势力同步上升，德国政治碎片化加剧，可能削弱其在欧盟财政规则、气候政策与对乌援助上的稳定性。欧元资产与德国国债的风险溢价面临重估，欧洲一体化进程的不确定性上升。",
-      "reason": "二战后德国极右翼政党首次在州一级执政，打破主流政党防火墙，对德国及欧盟政治格局具有历史性影响。",
+      "title": "AI厂商为模型破解加密设限",
+      "summary": "Anthropic宣布更新使用政策，禁止用户利用Claude开发新的或改进的密码破解、加密攻击方法，成为首家就“AI辅助攻破加密”划定明确红线的前沿模型厂商。此前多国研究机构已演示大模型可显著加速漏洞挖掘与密码分析，引发安全界警觉。同日微软警告，全球在AI安全治理上“时间所剩无几”。该举措意味着头部模型公司开始主动收紧军民两用能力，同时也加剧了监管层关于强制安全护栏与开源边界的争论，网络安全行业的技术路线与合规成本将随之调整。",
+      "reason": "首家头部模型厂商就对密码破解能力设限，叠加微软AI安全警告，触及网络安全与AI监管核心议题。",
       "impact_areas": [
-        "政治",
-        "地缘"
+        "科技"
       ],
       "impact_level": "重大",
       "sources": [
         {
           "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "card": {
-        "category": "政治·欧洲",
-        "headline": "德国极右翼首次拿下州政府",
-        "what": "12月9日消息，德国选择党在萨克森-安哈尔特州获得执政地位，为二战后极右翼政党首次进入州级政府。",
-        "question": "德国的钱和订单会受影响吗？",
-        "means": [
-          "对德出口和在德投资要多留个心眼",
-          "欧元资产波动可能传导到你的基金"
-        ],
-        "note": "该州政策落地节奏待观察，联邦层面影响尚需时间。"
-      }
-    },
-    {
-      "title": "中方就涉日事件连续强硬表态",
-      "summary": "12月9日，中国驻日本使馆再次要求日方依法严惩施暴者，并提醒在日中国公民注意安全；国防部就相关问题表态，称公理昭彰、容不得日方狡辩抵赖；同日中俄蒙第二次国安事务高级代表会晤在北京举行，王毅表示要警惕日本开历史倒车（凤凰网、澎湃新闻）。多条线索显示，中日围绕历史认识与安全议题的摩擦同步升温，涉日人员安全事件与外交交涉相互叠加。中日关系走低将影响双边人员往来、旅游与经贸，并牵动东北亚安全格局与中俄蒙协调机制的走向。",
-      "reason": "外交交涉、使馆安全提醒与国防部表态同日叠加，中日摩擦多线升温，影响双边人员往来与东北亚安全格局。",
-      "impact_areas": [
-        "地缘",
-        "政治",
-        "社会"
-      ],
-      "impact_level": "重大",
-      "sources": [
-        {
-          "name": "澎湃新闻",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LVUl5ZGhDb1pacDJ1YTRnZ1NXQ2dnQ3dBOXFMdm5JLVBuLVZsTHBDandvYW1ydFFMODJ0RGNzeDM4S0UxbjVtY01MN1VEdGtFRk5CU0NzWTRONkwyVjlEMg?oc=5"
+          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "凤凰网",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9kYU1QM2dZTFo1ZERwZnlnS0o3SEl1N3J6cWxJT1hiME0tWVVPUzRqRlZBcXRIRFJrUUh0SmlqV3A0SjNVc09uLU8zV0U?oc=5"
-        },
-        {
-          "name": "凤凰网",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBX1gwNVR0MENzd01NLXl4YkMyUlF1cnFqWV95aExlaXVoTWl2ODMwdFRlNnYwNlJYTjVOdmp4NThJd0M2SGpPLWlZbHVNWVEyeWc?oc=5"
+          "name": "路透社",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1p4MDMydFNTcGt2WEZaWFA2OW9FbklWbEVHLVhWR0RBMEdVTTNFYktqZXZfbXF2QnA5MFJidUloYi1WQnR3dXVvSkdUaXdFYlJfZVhGRzNINm1RbWR5QXQ2MWRnUjFZLWZzZHZkcHZwWm5hWV9lbEE4dDdFWS0zdlRFclRwTVo3eG85dXdsWTdUUFljdWUtT0NRUjNuMENyTFAxanNhQVM1SW8?oc=5"
         }
       ],
       "card": {
-        "category": "地缘·中日",
-        "headline": "中日摩擦升温，赴日行程先缓缓",
-        "what": "12月9日，中国驻日使馆再要求日方严惩施暴者，并提醒在日公民注意安全，国防部同日就相关问题表态。",
-        "question": "现在还能去日本旅游吗？",
+        "category": "科技·AI",
+        "headline": "大模型开始给破解能力设限",
+        "what": "Anthropic更新使用政策，禁止用Claude开发或改进密码破解与加密攻击方法，为首家划红线的前沿模型厂商。",
+        "question": "我的账号数据会更安全吗",
         "means": [
-          "近期赴日行程建议先看使馆提醒",
-          "日货代购与相关行业订单或变慢"
+          "公司网络安全合规成本或上升",
+          "开源模型的用法边界会被追问"
         ],
-        "note": "使馆提醒会持续更新，出行前请以最新公告为准。"
+        "note": "行业标准尚未统一，各国监管口径仍在讨论。"
       }
     },
     {
-      "title": "中央定调明年经济工作稳字当头",
-      "summary": "12月9日，央视网刊发解读，围绕明年经济工作为何锚定稳字展开：在外部环境不确定性上升、国内需求恢复基础仍不牢固的背景下，政策取向强调稳增长、稳就业、稳预期，并要求财政、货币等政策协同发力（央视网）。市场关注赤字率、专项债额度、降准降息空间，以及房地产、消费领域增量举措的具体表述。作为年末最重要的政策信号之一，明年宏观政策力度将影响基建投资节奏、房地产止跌回稳进程与居民消费修复，并直接作用于A股盈利预期、债市收益率与人民币汇率走向。",
-      "reason": "年末最高层面对明年经济工作的定调，直接决定财政货币力度与市场预期，是影响明年投资与就业的关键政策信号。",
+      "title": "美联储加息在即美元走强",
+      "summary": "美联储议息会议临近，市场普遍预期将宣布加息，美元指数升至21个月高位附近，美股在科技股带动下走高。与此同时，有报道称特朗普助手致信美联储理事，要求其推动降息，白宫与美联储围绕货币政策独立性的紧张关系再度公开化。华尔街分析认为，美联储正走在通胀韧性与经济增速之间的钢丝上，本次会议的利率路径指引将决定美元、美债与全球风险资产的短期定价方向，新兴市场资本流动与人民币汇率也将受到直接传导。",
+      "reason": "美联储加息决议叠加白宫施压央行独立性，多家外媒跟踪报道，对全球资产定价与资金流向影响直接。",
       "impact_areas": [
-        "经济金融",
-        "政治"
-      ],
-      "impact_level": "重大",
-      "sources": [
-        {
-          "name": "央视网",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrSTBodkxNUzQ4ai0tRTlmdmRKTHJyajlQZDB1SlBTQ3R6RFJpMl83ajhBaVlmWU9IMGVoVk95NjFOWFRzV1dGM2otS0ozWURRNmhqR1dtN0F3VngyaVFEUVhFd0Q3cUlzMS1FRFA3MHlVbHBBMTAzZw?oc=5"
-        }
-      ],
-      "card": {
-        "category": "经济·政策",
-        "headline": "明年经济定调稳字，钱往哪放",
-        "what": "12月9日央视网解读明年经济工作，强调稳增长、稳就业、稳预期，要求财政货币政策协同发力。",
-        "question": "我的房贷利率还能再降吗？",
-        "means": [
-          "降准降息若落地，月供或再轻一点",
-          "找工作与做生意，明年环境或缓和"
-        ],
-        "note": "具体赤字率与政策工具以官方文件为准。"
-      }
-    },
-    {
-      "title": "美元逼近21个月高位待议息",
-      "summary": "12月9日，美元指数维持在近21个月高位，市场在美联储议息会议前押注政策将进一步收紧，黄金价格承压走低（路透）。美元走强反映美国通胀韧性与降息预期降温，全球流动性边际收紧。对新兴市场而言，本币贬值与资本外流压力上升，人民币汇率与跨境融资成本面临新的外部约束；对大宗商品，美元计价品种普遍承压，黄金在实际利率上行预期下短期失去动能。若美联储确认继续加息，全球股债汇市场波动率将显著抬升，套息交易与跨境资金配置面临重新定价。",
-      "reason": "美联储议息前美元逼近21个月高位、金价承压，是全球流动性与大类资产定价的关键信号，直接影响汇率与资金流向。",
-      "impact_areas": [
-        "经济金融",
-        "地缘"
+        "经济金融"
       ],
       "impact_level": "重大",
       "sources": [
@@ -175,135 +149,164 @@
         },
         {
           "name": "路透社",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ1pJVUVtNUNpMUhlN1ljVF9adF9nVlNVNXMtYjdBWTdOSm9FY2Y4SGFFQVJtQ0oyVExZVEM4VlBhSndsWkcwM2R0QU5lQmItQ2k4LW1Jd0dBSnI3RDVsSDB2Wjd5VXduNjc1SVp6VTBFUmxlZkd6UDNSLUYzSTVNSHJjSVdqUWNoby1XbDdYUzZwd0RyR3lna3JYQTY4cFFPbWFz?oc=5"
         }
       ],
       "card": {
         "category": "经济·汇率",
-        "headline": "美元逼近高点，黄金先歇一歇",
-        "what": "12月9日，美元指数维持在近21个月高位，市场在美联储议息前押注政策收紧，金价承压走低。",
-        "question": "现在换美元还划算吗？",
+        "headline": "美联储要加息，美元先走强",
+        "what": "美联储议息会议临近，市场普遍预期加息，美元指数升至21个月高位，美股在科技股带动下走高。",
+        "question": "人民币换美元现在划算吗",
         "means": [
-          "换汇和跨境购物成本可能变高",
-          "黄金短期别急着追，波动会加大"
+          "海淘、出境游成本可能变高",
+          "外资流向变化会传导到A股"
         ],
-        "note": "议息结果公布前市场分歧大，勿单边押注。"
+        "note": "加息幅度与路径以会议声明为准，市场预期可能落空。"
       }
     },
     {
-      "title": "前11月集成电路出口额翻倍",
-      "summary": "财新报道，2026年前11个月中国集成电路出口额同比翻倍，占货物贸易出口总值约9%，成为出口结构中权重上升最快的品类之一（财新）。在存储芯片涨价与全球AI算力需求扩张带动下，芯片贸易从进口替代转向双向循环。这一变化对贸易顺差结构、产业升级评价与外部管制博弈均有指标意义：一方面显示中国在成熟制程与部分细分环节的供给能力显著增强，另一方面也提高与美欧在出口管制、补贴调查上的摩擦概率，相关产业链订单、汇率敏感度与设备投资节奏随之变化。",
-      "reason": "集成电路出口额一年翻倍并占出口总值约9%，是出口结构升级与全球AI算力需求共振的关键经济数据。",
+      "title": "阿富汗巴基斯坦互相空袭",
+      "summary": "阿富汗与巴基斯坦先后证实对彼此境内目标发动空袭，阿方称系报复性打击。此前巴基斯坦境内一处由巴里克运营的矿区遭武装袭击。两国矛盾由此从边境武装渗透升级为国家层面的军事行动，南亚安全局势显著恶化。该矿区为重要的铜金资产，冲突若持续，将扰动相关金属的供应预期，并使中巴经济走廊沿线的项目安保成本上升。地区大国与联合国的斡旋压力同步增加。",
+      "reason": "两国由边境摩擦升级为相互空袭，且涉及重要铜金矿区，地缘与大宗商品供应双重敏感。",
       "impact_areas": [
-        "科技",
-        "经济金融",
-        "产业"
-      ],
-      "impact_level": "重大",
-      "sources": [
-        {
-          "name": "财新网",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4WTItRGQ5cWxrblJOT3JPSTROYm9PVzlmVXJsazB5a0R1VWcxZC1VZDloVllRWjhyS1V3NGw2SnFkTVRiS0sxdXhDMk5ZVXdNcFlPMkI3djJENXhzLTNDaXdaYWM?oc=5"
-        }
-      ],
-      "card": {
-        "category": "产业·出口",
-        "headline": "芯片出口翻倍，外贸结构在换血",
-        "what": "财新报道，2026年前11个月中国集成电路出口额同比翻倍，占货物贸易出口总值约9%。",
-        "question": "这跟我找工作有什么关系？",
-        "means": [
-          "半导体相关岗位和薪资更有底气",
-          "存储涨价或传导到手机电脑售价"
-        ],
-        "note": "翻倍含涨价因素，结构数据以海关口径为准。"
-      }
-    },
-    {
-      "title": "AI安全警报密集拉响",
-      "summary": "微软警告，全球在AI安全治理上已经时日无多，前沿模型能力扩张快于监管与防护体系建设（BBC）。同日，Anthropic宣布禁止用户利用Claude开发新的代码破解或加密突破方法，理由是此类能力可能被用于攻击关键系统（路透）。两项动态共同指向同一趋势：AI在攻防两端的能力正在失衡，现有加密与网络防护体系的窗口期收窄。这可能推动各国加快加密标准升级、限制高风险模型用途，并提高金融、政务与关键基础设施的安全投入，AI企业的合规义务与产品限制将同步增加。",
-      "reason": "微软就AI安全治理窗口期发出警告，Anthropic同日限制模型用于破解加密，AI攻防失衡对网络安全构成系统性风险。",
-      "impact_areas": [
-        "科技",
-        "网络安全"
-      ],
-      "impact_level": "重大",
-      "sources": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "路透社",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUVRid2VBRzhHSnVMcWh0NmhmVGdVa2UxNFJGbHpHYUdQVlJDRllsdmVtNmhBMEFQVG1IMnRma0dSX1NiUGQxR2V0OVIyR3hyWE5VMXJqLU15MHJkQUg0OWNBMmx1NTRvU2RCdlJSMjFuZ0E2RG82V19SdmxvM2pIMjlMV1hHQmg2ZHZFUE5GWWNCVDZ2WWIzVlU4M3B4ei01WS1UZmxuczd3eElUZV8yREVqaEJlQlpXUTBMdHNlOVlBQQ?oc=5"
-        }
-      ],
-      "card": {
-        "category": "科技·AI安全",
-        "headline": "AI攻防失衡，加密防线在收窄",
-        "what": "微软警告AI安全治理窗口期所剩无几，同日Anthropic禁止用户用Claude开发破解加密的方法。",
-        "question": "我的账号和存款还安全吗？",
-        "means": [
-          "银行政务系统会加密升级，验证更繁",
-          "AI工具的使用限制会越来越多"
-        ],
-        "note": "相关监管规则尚未定稿，具体限制以平台公告为准。"
-      }
-    },
-    {
-      "title": "前11月医保基金预付927亿",
-      "summary": "国家医保局数据显示，2026年1至11月医保基金预付金额达927亿元，主要用于缓解定点医药机构垫资压力、缩短回款周期（央视网）。预付机制是医保支付方式改革的配套环节，与即时结算、按病种付费改革同步推进。对患者而言，医院现金流改善有助于减少因垫资导致的用药与检查限制；对医药企业，回款加快将改善应收账款和经营现金流。下一步若预付范围和比例扩大，将进一步影响地方医保基金收支平衡、医疗机构运行与药品耗材企业的资金链。",
-      "reason": "医保基金年内预付927亿元，直接关系医院垫资、患者就医与医药企业回款，是医保支付改革的重要落地进展。",
-      "impact_areas": [
-        "公共卫生",
-        "经济金融"
+        "地缘",
+        "大宗商品"
       ],
       "impact_level": "重大",
       "sources": [
         {
           "name": "央视网",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBHYUpON0lkMFh4Y2ZsN0tmenJRbHA3VGYtSUs1SWw5c2hhQ0Judlc2bW5MQTJDMUtNSHdvX1JHS1l1amlzSkluSVBzMjd0WTBXV0oyc3Y0eHFIQWtVekRRdzhESHlSVGdGSXlqRUlpRmVsUHVMWDVzVw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WbFJYMGpwTFRrdEhZWjlZQ0lGVWYwRkRLdm9wSjEyeVhwVXlJR190VUtXTldDbzk4aVZ1Qzg5UTVtdU9VN3ROaDI4c2VKRlB1TWJXNm92QWFWMEROZnFvYURqazVqOHhXcktJa0Ryb2F6a18xNG1FLQ?oc=5"
+        },
+        {
+          "name": "路透社",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5"
         }
       ],
       "card": {
-        "category": "社会·医保",
-        "headline": "医保预付927亿，医院不再垫钱",
-        "what": "国家医保局数据显示，2026年1至11月医保基金预付达927亿元，用于缓解定点医院垫资压力、缩短回款周期。",
-        "question": "看病开药会更方便吗？",
+        "category": "地缘·冲突",
+        "headline": "阿富汗巴基斯坦互射空袭",
+        "what": "阿富汗与巴基斯坦先后证实对彼此境内目标发动空袭，阿方称系报复，此前巴境内一矿区遭武装袭击。",
+        "question": "铜价和金价会被推高吗",
         "means": [
-          "医院现金流宽松，用药限制或减少",
-          "医药企业回款变快，链条更稳"
+          "相关金属价格波动可能加大",
+          "中巴走廊项目安保成本上升"
         ],
-        "note": "预付范围是否扩大，要看明年地方医保安排。"
+        "note": "冲突仍在演进，具体损失与调解进展待官方确认。"
       }
     },
     {
-      "title": "多家地方银行下架存款产品",
-      "summary": "12月9日，多家地方银行宣布下架部分存款产品，涉及中长期限、相对较高利率的存款品类（澎湃新闻）。在净息差持续收窄、负债成本管控压力上升的背景下，中小银行正主动压降高成本存款，存款利率下行与产品期限缩短趋势延续。对储户而言，中长期高息存款的可选空间进一步收窄，资金向理财、债基和保险产品搬家的动力增强；对银行体系而言，负债结构短期化可能加大流动性管理难度，并影响信贷投放的稳定性与地方实体经济的融资可得性。",
-      "reason": "多家地方银行下架中长期高息存款，直接改变储户收益选择与银行负债成本，是存款利率下行趋势的明确信号。",
+      "title": "三星百亿美元收购加码散热",
+      "summary": "三星电子宣布以约145亿美元收购Modexus，为其史上规模最大的并购交易之一，标的是数据中心冷却（散热）领域资产。随着AI算力集群功耗快速攀升，散热已成为数据中心扩容的核心瓶颈。该交易使三星从存储、代工进一步延伸至AI基础设施配套环节，也意味着AI硬件竞争正从芯片本身扩散到电力与温控等外围系统。行业资本运作同步分化：近期已有AI基础设施公司因资金压力取消十余亿美元级收购，估值与融资环境的冷热不均正在显现。",
+      "reason": "三星史上最大并购之一，直指AI数据中心散热瓶颈，反映AI基础设施投资重心转移。",
       "impact_areas": [
-        "经济金融",
-        "民生"
+        "科技",
+        "产业"
       ],
       "impact_level": "重大",
       "sources": [
         {
-          "name": "澎湃新闻",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Tek9sOUNfTkFXVU5ia2I4YkRWaVJmLXI1cE5RZUhVN19XaF91Qi1qZVVJMlRPNTUtT1dwMUZGTnJHbmlhNnBwU1JTU0FOVXAtTXFFSzlKVlpxbGQxbTA4Ng?oc=5"
+          "name": "路透社",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMW9GTThRcjN1WUxKd0hqbk1Bb0c4TUR4Z1dpWUJ3aGZXNm5lYzk5V3RpdGpRYjZMbXJsUWdQR2NndS1TbWdBYUo1Zi10Y3haUEExM3FYb3RzSzJ2UEVMemNhc3ZoVlo0LTRKNEozdXNVMmQ3akRkb09CMFdyNmFuUU1sWnZReVZ3RFJ4Wm91UUdoV2NCOFgtNFhLSnBPZm1pOTJLazJ1ZlNMTGlmSEE?oc=5"
         }
       ],
       "card": {
-        "category": "经济·存款",
-        "headline": "地方银行下架高息存款，钱往哪挪",
-        "what": "12月9日，多家地方银行下架部分存款产品，涉及中长期限、利率相对较高的存款品类。",
-        "question": "我的存款利息还会再降吗？",
+        "category": "科技·产业",
+        "headline": "三星百亿美元收购散热资产",
+        "what": "三星电子宣布以约145亿美元收购Modexus，为其史上最大并购之一，标的是数据中心冷却散热资产。",
+        "question": "AI服务器会更便宜还是更贵",
         "means": [
-          "中长期高息存款越来越难抢到",
-          "钱可能被推向理财债基保险"
+          "AI算力租赁价格短期难降",
+          "散热与电力岗位需求在增加"
         ],
-        "note": "各家银行调整节奏不同，以网点与App公告为准。"
+        "note": "交易仍需监管批准，落地时间与金额或有调整。"
+      }
+    },
+    {
+      "title": "余额宝收益率跌破0.8%",
+      "summary": "天弘余额宝7日年化收益率再度跌破0.8%，仅为2014年高位时的约八分之一，创下产品成立以来低位区间。货币基金收益率持续下行，反映银行间流动性宽松与存款利率下调的传导效应。对普通居民而言，活期理财与货基的实际回报已接近零，资金可能加速向债券基金、保险储蓄型产品与定期存款转移，低利率环境下的“资产荒”压力再度凸显。对银行体系来说，负债端成本下行也意味着净息差压力阶段性缓解。",
+      "reason": "与居民钱袋子直接相关的理财收益率创历史低位，是低利率环境传导至普通储户的直接信号。",
+      "impact_areas": [
+        "经济金融"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "财新网",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ybTU1QjJEb0FwY0liQXp5VkVZNU56SEtvbjZ2bmFUU295OTlpejRiZmNHWllUS2tZeDlxOHJyd2d1T0JJNUQyQTRzbVREb2t6OVdKVmpjQ1hoQ01XTEJpaHJ3?oc=5"
+        }
+      ],
+      "card": {
+        "category": "经济·理财",
+        "headline": "余额宝收益率跌破0.8%",
+        "what": "天弘余额宝7日年化收益率跌破0.8%，处于成立以来低位，约为2014年高位时的八分之一。",
+        "question": "闲钱还能放在哪里",
+        "means": [
+          "货基利息几乎可以忽略不计",
+          "定存和债基可能更受青睐"
+        ],
+        "note": "收益率每日浮动，产品选择需按自身流动性需求判断。"
+      }
+    },
+    {
+      "title": "生育保险参保达2.6亿人",
+      "summary": "国家医保局披露，全国生育保险参保人数已达2.6亿人，216个统筹地区已将灵活就业人员纳入生育保险覆盖范围。此前灵活就业者多无法享受生育医疗费用报销与生育津贴，此次扩围直接关系其生育成本负担。在出生人口持续下降的背景下，生育保险覆盖面扩大被视为生育支持政策体系补短板的一环。后续需观察待遇水平、津贴发放标准以及地方财政承受能力，能否真正降低生育家庭的现金支出。",
+      "reason": "灵活就业人员纳入生育保险，直接关系就业群体生育成本，属全国性社保制度扩围。",
+      "impact_areas": [
+        "社会",
+        "公共卫生"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "36氪",
+          "url": "https://www.36kr.com/newsflashes/4104831254693639"
+        }
+      ],
+      "card": {
+        "category": "社会·社保",
+        "headline": "灵活就业也能领生育津贴了",
+        "what": "国家医保局披露，全国生育保险参保人数达2.6亿人，216个统筹地区已将灵活就业人员纳入覆盖范围。",
+        "question": "我能报销多少生育费用",
+        "means": [
+          "灵活就业者生育自付或减少",
+          "津贴标准各地差异仍不小"
+        ],
+        "note": "待遇标准与申领流程以参保地医保部门规定为准。"
+      }
+    },
+    {
+      "title": "南京22亿巨贪被执行死刑",
+      "summary": "南京市经济技术开发区管委会原常务副主任杨有林因受贿、贪污、洗钱等六项罪名并罚，被执行死刑，涉案金额达22亿余元。法院认定其长期利用土地出让、项目审批等权力敛财，并通过多种渠道转移资产。该案为近年职务犯罪领域涉案金额最大、刑罚最重的案例之一，释放对巨额贪腐从严惩处的信号。案件同时再度引发对开发区权力高度集中、土地与项目审批监管缺口的讨论，地方平台与园区治理透明度问题受到关注。",
+      "reason": "涉案22亿元的厅官被执行死刑，为近年最重职务犯罪判决之一，反腐信号明确、社会关注度高。",
+      "impact_areas": [
+        "政治",
+        "社会"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "凤凰网",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1CMEtJa0hPU1RqRlF3NV81SDFmdDEtX0Y4dTZZS3JOX2t2aEozTFhHeDFqbERXNHdnSUVjNEJEek9tamhNVUJoWQ?oc=5"
+        },
+        {
+          "name": "财新网",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LMUpRNnZSR0hiTk9yelN3NzhwdUhiTG5KY2hwVDJxdlZrQWpiZHQxTGNuRDJ2MUVqc2U3UW80TXdYUFJmRllnekZ6eGZtYk1fT1BfQlh2SE5aMldfdnhV?oc=5"
+        }
+      ],
+      "card": {
+        "category": "政治·反腐",
+        "headline": "涉案22亿的厅官已被执行死刑",
+        "what": "南京市经开区管委会原常务副主任杨有林因受贿、贪污、洗钱等六项罪名并罚被执行死刑，涉案22亿余元。",
+        "question": "园区审批的权力谁来盯",
+        "means": [
+          "园区土地项目审批将更透明",
+          "地方开发区招商节奏或受影响"
+        ],
+        "note": "案件为终审判决，后续涉案资产追缴仍待披露。"
       }
     }
   ],
-  "total_fetched": 177,
-  "generated_at": "2026-12-09T12:27:19.353478+08:00"
+  "total_fetched": 258,
+  "generated_at": "2026-12-09T19:26:55.251410+08:00"
 }
