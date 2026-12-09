@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-10",
+  "news": [
+    {
+      "title": "美联储加息25基点并暗示继续加息",
+      "summary": "12月10日，美联储在2026年最后一次议息会议上宣布将联邦基金利率目标区间上调25个基点，并释放2027年可能进一步加息的信号。美联储官员沃什表示通胀仍然过高，并暗示点阵图的指引作用将弱化。这一决定是在特朗普公开施压要求降息的背景下作出的，被市场解读为偏鹰派。美元指数随即跳涨至21个月高位，美股三大指数收盘涨跌不一，英伟达涨超2%。美债收益率上行，新兴市场资本流动承压。对中国而言，中美利差再度走阔，货币政策操作空间受到约束，输入型金融条件收紧。多家机构提示，全球流动性拐点尚未到来，高利率持续时间可能超出此前预期。",
+      "reason": "美联储鹰派加息叠加2027年继续加息指引，直接改变全球流动性预期与汇率、资产定价。",
+      "impact_areas": [
+        "经济金融",
+        "地缘"
+      ],
+      "impact_level": "现象级",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "央视网",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBILXdRcnBLbnhyWUs1UWdYcVl2bzZaSnJvUU9iLTk5RFBYajZ5Yjl3TDU5S3Q0dnJfSVZZMnF3NlpDR1Q1SVFyZkpfLWh3Zy14a2RRMFRIa0lVSWREY3RYUHpVU0NJdTNMOE42WkJKbkVrWno0aC1yag?oc=5"
+        },
+        {
+          "name": "36氪",
+          "url": "https://www.36kr.com/newsflashes/4105592853431813"
+        },
+        {
+          "name": "财新网",
+          "url": "https://finance.caixin.com/2026-12-10/102513784.html"
+        }
+      ],
+      "card": {
+        "category": "经济·美联储",
+        "headline": "美联储又加息，明年还可能加",
+        "what": "美联储12月10日宣布加息25个基点，并在今年最后一次议息会议上释放2027年可能继续加息的信号。",
+        "question": "我的房贷和汇率会受影响吗？",
+        "means": [
+          "换美元、海淘的成本可能变高",
+          "高利率拖得更久，理财收益更难涨"
+        ],
+        "note": "加息节奏取决于通胀数据，后续以官方决议为准。"
+      }
+    },
+    {
+      "title": "巴阿互射空袭 边境冲突骤然升级",
+      "summary": "12月10日，巴基斯坦与阿富汗在边境地区相互发动空袭与炮击，双方均声称打击了对方境内目标，此前一处由巴里克黄金公司参与的矿业项目遭到武装袭击。边境口岸关闭，伤亡情况仍在统计中。该矿区是巴基斯坦最重要的外资矿业项目之一，袭击导致项目一度停摆。事件使本就紧张的巴阿关系进一步恶化，也令外资在南亚资源类投资的风险溢价上升，铜金等有色金属的供应预期受到扰动。区域安全形势恶化还可能影响中巴经济走廊沿线项目的施工进度与人员安全，并对阿富汗塔利班政权与邻国的关系形成新的考验。",
+      "reason": "两国互相空袭且牵涉大型外资矿项目，直接冲击南亚安全格局与铜金供应预期。",
+      "impact_areas": [
+        "地缘",
+        "产业",
+        "经济金融"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5"
+        },
+        {
+          "name": "NYTimes",
+          "url": "https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html"
+        }
+      ],
+      "card": {
+        "category": "地缘·南亚",
+        "headline": "巴阿边境互射空袭，口岸已关闭",
+        "what": "12月10日，巴基斯坦与阿富汗在边境互相发动空袭和炮击，边境口岸关闭，伤亡仍在统计。",
+        "question": "铜和金的价格会被推高吗？",
+        "means": [
+          "有色基金和黄金持仓会更波动",
+          "在南亚做工程的人要多留意安全"
+        ],
+        "note": "具体伤亡与冲突规模仍待核实，勿轻信传言。"
+      }
+    },
+    {
+      "title": "以色列组阁成功 内塔尼亚胡出局",
+      "summary": "12月10日，以色列前国防军总参谋长艾森科特与极端正统派政党达成组阁协议，在议会投票前完成关键的政治拼图，成功组建不包括内塔尼亚胡的新执政联盟。这意味着长期执政的内塔尼亚胡可能被排除在下一届政府之外，以色列政坛出现近十年来最大规模的重组。新联盟在安全政策、极端正统派征兵豁免等议题上的妥协安排，将影响以军在加沙与黎巴嫩方向的行动节奏，也牵动美国对以政策与地区停火谈判的走向。以色列国内政治版图的重构，可能为加沙战后安排带来新的变数。",
+      "reason": "以色列执政联盟重组、内塔尼亚胡被排除，直接改变中东停火与安全政策走向。",
+      "impact_areas": [
+        "政治",
+        "地缘"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NYTimes",
+          "url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html"
+        }
+      ],
+      "card": {
+        "category": "政治·中东",
+        "headline": "以色列换联盟，内塔尼亚胡出局",
+        "what": "12月10日，以色列艾森科特与极端正统派政党达成组阁协议，将组建不包括内塔尼亚胡的新联盟。",
+        "question": "加沙停火还会不会有进展？",
+        "means": [
+          "中东局势若缓和，油价压力会小些",
+          "但新联盟内部妥协，停火仍有变数"
+        ],
+        "note": "新政府还需议会投票通过，结果尚未落定。"
+      }
+    },
+    {
+      "title": "美乌裂痕公开化 普京誓言夺两州",
+      "summary": "12月10日，美国国务卿鲁比奥公开批评乌克兰总统泽连斯基对特朗普政府的支持“不知感恩”，要求其表达感谢，美乌矛盾在停火方案谈判的关键阶段公开化。同日，俄罗斯总统普京表示将夺取自2022年以来一直未能完全控制的乌克兰两个地区，显示俄方在领土问题上无意让步。两件事叠加，令外界对短期内达成停火协议的预期降温，欧洲安全格局与能源、粮食供应链的不确定性继续升高。美国国内对援乌的分歧与乌克兰的谈判筹码同时被削弱，欧洲国家在防务开支与对乌援助上的压力进一步加大。",
+      "reason": "美乌公开争执与俄方强硬表态同时出现，直接影响停火谈判与欧洲安全格局。",
+      "impact_areas": [
+        "地缘",
+        "政治",
+        "经济金融"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLVlwbGdyaXBPMWdyT0JpdFV3a0pBN2hnVGk5QmFpYVg5UUdTRUxhY2NFR3BJMk1nVmxRbVlTd1NfYklMelhPSUJ2VGYwSW1iU0EtVmZ3ZFFWa0dXbGtXSWRyUTJtcGRHLVhXVUo2QndKNmp5S3gta2YtNjBKMlJObTI0eWpMT000ek9yNC1KUEo0NmxZQi04ek9mQ1VPSzRKdWY5RE1mU2hFT0luM1llT3UtVE14N3Y3MXB6SXdVQQ?oc=5"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdnFCM0tSU01xOUQ0cGRDcGxLdWF4Wm1OTHRuTzdPMWpCMFJCVG1FY0VSVnM2RVUwelc0T3FaREZsRVRRbXdwRHVWdDFiV2J1cGhqcG9taWdwdmZ4bDI2MExMMVlaOVhTZHJlRFdRTXpFbVJleUpHcHJDaF9ZN1BzWHI3SzU3bmtBeHJQYUJIaHpnWGRLSlRnSG5aeW8zdldXdEJJcVlsUVY3aEY0TWNSSFByZjRLdw?oc=5"
+        }
+      ],
+      "card": {
+        "category": "地缘·俄乌",
+        "headline": "美乌公开闹别扭，停火更难了",
+        "what": "12月10日，美国国务卿鲁比奥公开批评泽连斯基不知感恩，同日普京称将夺取乌克兰两个地区。",
+        "question": "欧洲的物价和能源账单会涨吗？",
+        "means": [
+          "天然气和电费价格可能再度走高",
+          "欧洲订单与外贸岗位需早做打算"
+        ],
+        "note": "停火谈判仍在推进，最终走向有待观察。"
+      }
+    },
+    {
+      "title": "日本安保战略草案涉核表述松动",
+      "summary": "12月10日，日本媒体报道称，“允许运进核武器”的表述已被写入日本安保战略修订草案，涉及对无核三原则中“不引进”条款的实质松动。若最终获得通过，将意味着日本在美日同盟框架下对核共享的态度发生转折，直接冲击东亚核不扩散体系。草案预计还涉及防卫费进一步提升与远程打击能力建设。周边国家很可能作出强烈反应，地区军备竞赛风险与台海、朝鲜半岛安全评估面临重估，日本防务产业链也将迎来新一轮订单扩张。该草案的最终文本与内阁审议时间表，将成为观察日本安全政策转向的关键节点。",
+      "reason": "日本安保文件涉核表述松动，触及东亚核不扩散底线，地区安全格局面临重估。",
+      "impact_areas": [
+        "地缘",
+        "政治",
+        "产业"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "凤凰网",
+          "url": "https://news.ifeng.com/c/8yj488WJMds"
+        }
+      ],
+      "card": {
+        "category": "地缘·东亚",
+        "headline": "日本涉核表述松动，周边国家警惕",
+        "what": "12月10日，日媒称允许运进核武器的表述被写入日本安保战略修订草案，涉及无核三原则松动。",
+        "question": "东亚局势变紧，会影响我的生活吗？",
+        "means": [
+          "日本防务相关订单和股票或走强",
+          "区域紧张会推高避险与出行成本"
+        ],
+        "note": "草案尚未通过内阁审议，最终文本待定。"
+      }
+    },
+    {
+      "title": "黄仁勋年薪降至1美元 国会问询英伟达",
+      "summary": "12月10日，英伟达披露CEO黄仁勋年薪降至1美元，其报酬主要依靠股权激励与长期业绩挂钩。同日，黄仁勋在美国国会出席听证会并接受议员问询，议题涉及AI芯片出口管制与市场支配地位。英伟达还提交了10-Q季度报告，公司股价当日收涨超2%。薪酬安排与国会问询同日出现，反映市场与监管对这家AI算力龙头的关注正从业绩增长转向公司治理与地缘合规。若出口管制进一步收紧，其中国区收入与全球AI算力供应链将受到直接影响，上下游厂商的排产与定价也将随之调整。",
+      "reason": "AI算力龙头CEO薪酬异动叠加国会问询，折射监管与地缘合规风险上升。",
+      "impact_areas": [
+        "科技",
+        "经济金融"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "凤凰网",
+          "url": "https://news.ifeng.com/c/8yjPZPpNvWb"
+        },
+        {
+          "name": "虎嗅",
+          "url": "https://www.huxiu.com/article/4912304.html"
+        },
+        {
+          "name": "36氪",
+          "url": "https://www.36kr.com/newsflashes/4105598400595716"
+        }
+      ],
+      "card": {
+        "category": "科技·芯片",
+        "headline": "黄仁勋年薪1美元，赴国会听证",
+        "what": "12月10日，英伟达披露CEO黄仁勋年薪降至1美元，同日他出席美国国会听证会，议题涉及芯片出口管制。",
+        "question": "显卡和AI服务会更贵还是更便宜？",
+        "means": [
+          "高端显卡的价格可能继续坚挺",
+          "国产替代和云算力成本值得留意"
+        ],
+        "note": "出口管制细则未定，以官方公告为准。"
+      }
+    },
+    {
+      "title": "谷歌企业AI智能体可调用竞品模型",
+      "summary": "12月10日，谷歌宣布其企业级AI智能体平台将支持调用OpenAI与Anthropic的模型，用户可在同一平台编排来自不同厂商的大模型。这意味着企业AI市场正从“模型入口之争”转向“调度层之争”，谷歌选择以开放换取平台黏性。对客户而言，多模型切换可以降低成本、减少对单一供应商的锁定；对OpenAI与Anthropic而言，则获得新的分发渠道，但议价能力可能被平台挤压。云厂商与模型厂商的边界进一步模糊，企业AI采购的定价方式与数据合规框架将随之调整，行业竞争焦点转向上下文与工作流控制权。",
+      "reason": "主流模型跨平台互调，标志企业AI竞争从模型转向调度层，行业格局生变。",
+      "impact_areas": [
+        "科技",
+        "产业"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "36氪",
+          "url": "https://www.36kr.com/newsflashes/4105129080227587"
+        }
+      ],
+      "card": {
+        "category": "科技·大模型",
+        "headline": "谷歌平台能调用竞品大模型了",
+        "what": "12月10日，谷歌宣布企业级AI智能体平台将支持调用OpenAI与Anthropic的模型，可同平台编排。",
+        "question": "企业用AI的成本会降下来吗？",
+        "means": [
+          "公司买AI服务的选择更多、更便宜",
+          "被单一供应商绑定的风险在变小"
+        ],
+        "note": "各家定价与数据合规规则仍在调整中。"
+      }
+    },
+    {
+      "title": "韩国将建第二座航天中心 主攻可复用火箭",
+      "summary": "12月10日，韩国宣布将建设第二座航天中心，重点发展可重复使用火箭技术，并配套推进发动机试验与发射基础设施建设。此前韩国仅有一座位于高兴的罗老航天中心，发射窗口与试验资源长期受限。新中心将支撑民营航天企业参与低轨星座与商业发射，目标是在全球可复用火箭赛道上缩小与中美的差距。此举也将带动韩国在卫星、新材料与精密制造环节的投资，并可能深化与美日的航天合作，重塑东北亚商业航天的竞争格局。可复用技术能否按期验证，将决定韩国在全球发射市场中的实际份额。",
+      "reason": "韩国加码可复用火箭与第二发射场，商业航天竞争格局与产业链投资受影响。",
+      "impact_areas": [
+        "科技",
+        "产业"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "36氪",
+          "url": "https://www.36kr.com/newsflashes/4105124191454724"
+        }
+      ],
+      "card": {
+        "category": "科技·航天",
+        "headline": "韩国建新航天中心，主攻可复用",
+        "what": "12月10日，韩国宣布建设第二座航天中心，重点发展可重复使用火箭，并配套发动机试验设施。",
+        "question": "商业航天的岗位和投资会变多吗？",
+        "means": [
+          "卫星与发射相关岗位会慢慢增加",
+          "航天产业链的长期竞争在加剧"
+        ],
+        "note": "可复用技术能否按期验证，仍是关键。"
+      }
+    },
+    {
+      "title": "外卖平台取消超时扣款引关注",
+      "summary": "12月10日，人民锐评就外卖平台取消超时扣款发表评论，称此举“增添算法温度”。近期多家平台相继调整配送规则，取消对骑手因超时产生的直接扣款，改为对极端场景的弹性处理与申诉机制。这直接关系到全国数以千万计外卖骑手的收入稳定性与配送安全，也意味着平台以罚款驱动的效率模式面临调整。业内认为，规则改变将推高单均配送成本，平台需在履约时效、用户补贴与骑手收入之间重新平衡，劳动权益保障的相关规则也可能随之完善。骑手端的实际收入变化与平台的成本转嫁方式，将是后续观察重点。",
+      "reason": "涉及数千万骑手收入与平台算法规则，是直接影响就业与消费的民生政策变化。",
+      "impact_areas": [
+        "社会",
+        "产业",
+        "劳动就业"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "凤凰网",
+          "url": "https://news.ifeng.com/c/8yjUtBf2JIO"
+        }
+      ],
+      "card": {
+        "category": "社会·劳动",
+        "headline": "外卖取消超时扣款，骑手收入要变",
+        "what": "12月10日，人民锐评关注外卖平台取消超时扣款，近期多家平台改为弹性处理与申诉机制。",
+        "question": "以后点外卖会更慢、更贵吗？",
+        "means": [
+          "骑手少被罚，但单均成本可能上升",
+          "配送费和等待时间或将小幅变化"
+        ],
+        "note": "各平台规则不同，骑手收入变化待观察。"
+      }
+    },
+    {
+      "title": "广州鼓励养老信托对接长护险",
+      "summary": "12月10日，广州市发文鼓励发展养老服务信托，明确可与长期护理保险对接，支持信托公司为老年人提供养老资金托管、支付与照护服务安排。这一模式试图解决失能老人照护费用支付链条长、资金监管难的问题，把长护险给付与信托账户打通。对家庭而言，意味着养老资金可以定向用于护理服务、避免被挪用；对养老机构而言，打开了服务支付的新渠道。作为超大城市的试点，其经验可能向全国推广，为养老金融与社保体系衔接提供样本。信托与长护险的账户打通细节、以及受托机构的准入标准，将决定该模式能否规模化复制。",
+      "reason": "养老金融与长护险打通，关系失能老人照护支付，是可直接感知的民生制度创新。",
+      "impact_areas": [
+        "社会",
+        "经济金融",
+        "公共卫生"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "财新网",
+          "url": "https://www.caixin.com/2026-12-10/102513786.html"
+        }
+      ],
+      "card": {
+        "category": "社会·养老",
+        "headline": "广州试点养老信托，能对接长护险",
+        "what": "12月10日，广州市发文鼓励发展养老服务信托，明确可与长期护理保险对接，用于资金托管与支付。",
+        "question": "我爸妈的护理费能更好报销吗？",
+        "means": [
+          "养老钱可定向付护理，不易被挪用",
+          "失能照护的支付渠道会逐步变多"
+        ],
+        "note": "账户打通细则与机构准入标准尚未明确。"
+      }
+    }
+  ],
+  "total_fetched": 175,
+  "generated_at": "2026-12-10T07:26:44.033096+08:00"
+}
