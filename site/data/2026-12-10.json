@@ -2,22 +2,49 @@
   "date": "2026-12-10",
   "news": [
     {
-      "title": "美联储加息25基点",
-      "summary": "美联储在12月议息会议上宣布加息25个基点，为年内第二次收紧，并释放2027年再加息两到三次的信号。新任主席沃什称通胀仍然过高，市场对点阵图指引的依赖正在下降。美元指数维持21个月高位，美股与新兴市场货币承压，加拿大央行同日跟进加息。对国内而言，中美利差进一步走阔，人民币汇率与跨境资本流动压力上升，也为国内货币政策宽松空间带来约束；全球融资成本抬升将压制高估值资产以及房地产和信用债市场。",
-      "reason": "全球最重要的货币政策转向事件，多源密集报道，直接影响汇率、资本流动与各类资产定价",
+      "title": "中央经济工作会议部署明年经济",
+      "summary": "中央经济工作会议12月10日在北京举行，对2027年经济工作作出部署。会议指出当前我国经济发展环境出现许多新变化，明年要把握好6个重大问题。货币政策定调为适度宽松，要求综合运用降准降息等多种工具保持流动性充裕；财政上要整体优化扩大内需政策，推动消费扩容提质、促进投资止跌回稳；房地产方面推动发展新模式基础制度平稳落地、努力稳住市场；资本市场要完善稳市机制；同时提高劳动报酬和居民收入两个比重，加强对AI就业影响的监测和应对，深入推进人工智能+行动。会议为明年宏观政策定下基调，直接影响利率、楼市、股市与居民收入预期。",
+      "reason": "年度最高规格经济会议定调明年货币政策、楼市、资本市场与收入分配，宏观影响深远",
       "impact_areas": [
         "经济金融",
-        "全球市场"
+        "政治"
+      ],
+      "impact_level": "现象级",
+      "sources": [
+        {
+          "name": "凤凰网",
+          "url": "https://news.ifeng.com/c/8ykKC52Drnv"
+        },
+        {
+          "name": "36氪",
+          "url": "https://www.36kr.com/newsflashes/4106247397770757"
+        }
+      ],
+      "card": {
+        "category": "经济·政策",
+        "headline": "会议定调：明年降准降息",
+        "what": "中央经济工作会议12月10日在北京举行，部署2027年经济工作，货币政策定调适度宽松，将综合运用降准降息等工具保持流动性充裕。",
+        "question": "我的房贷月供会降吗？",
+        "means": [
+          "存款利息可能变少，贷款更便宜",
+          "楼市股市或有支撑，但别急着押注"
+        ],
+        "note": "具体降准降息时点和幅度尚未公布，以官方为准。"
+      }
+    },
+    {
+      "title": "美联储加息25基点释放鹰派信号",
+      "summary": "美联储12月议息会议如期加息25个基点，并释放偏鹰信号，点阵图显示2027年加息预期跳升至两到三次。受此影响，欧洲股市承压回落，全球风险资产普遍走弱。市场担忧在通胀尚未完全回落背景下，主要央行将维持紧缩立场。同日加拿大央行亦宣布加息。分析人士指出，美联储政策路径转向将对全球资本流动、汇率与新兴市场构成压力，也加大国内货币政策操作的外部约束。叠加日本央行12月加息预期升温，全球利率中枢上移趋势更加明确。",
+      "reason": "全球最重要央行的加息路径变化牵动汇率、资本流动与各类资产定价",
+      "impact_areas": [
+        "经济金融",
+        "地缘"
       ],
       "impact_level": "现象级",
       "sources": [
         {
           "name": "财新网",
-          "url": "https://international.caixin.com/2026-12-10/102513790.html"
-        },
-        {
-          "name": "央视网",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBILXdRcnBLbnhyWUs1UWdYcVl2bzZaSnJvUU9iLTk5RFBYajZ5Yjl3TDU5S3Q0dnJfSVZZMnF3NlpDR1Q1SVFyZkpfLWh3Zy14a2RRMFRIa0lVSWREY3RYUHpVU0NJdTNMOE42WkJKbkVrWno0aC1yag?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XVVQ4dUtBdDRBYTlOZ2wweDVXWXVRbEZ6dnNhNGVaNUF0MmVZd3VybHpLX2tfY1A3cWtKdHlYS0RBV1RmY1MySzVvMktvRlFDanBOcVc4SkdUejZQYmQ3ZnBsVVNaVGNUN1E?oc=5"
         },
         {
           "name": "BBC",
@@ -25,244 +52,240 @@
         },
         {
           "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5"
-        },
-        {
-          "name": "澎湃新闻",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zU0NuYm93clZiUU56MktITnVNZjlrWUtHS3paeEdhcW5oMHpsdGNHcEdPbFZHTERfdmRIVUVwM1dGc1BXLW1KQTI3M08wMmljV1JybHpWa3JYTXNiNUVHRw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PbVRRbzZDZXZrUXNNOVNteFhjMDZlejdqMFREclFDS3V4cGtyQjVSWXlIVUJLVlk1Sk10MmRYZFVsV0hCX0VGR2VSbWQ2WDVZbmVfZVd0ZGdwOHVOWVNTVVVVRTdRSEFqN2o0OGxQTHpUUzBUellvZmZVaw?oc=5"
         }
       ],
       "card": {
-        "category": "金融·利率",
-        "headline": "美联储再加息，全球钱更贵了",
-        "what": "美联储在12月议息会议上宣布加息25个基点，为年内第二次收紧，并释放2027年可能再加息两到三次的信号。",
-        "question": "我的房贷利率会跟着涨吗",
+        "category": "经济·利率",
+        "headline": "美联储又加息，全球资金变贵",
+        "what": "美联储12月议息会议如期加息25个基点，点阵图显示2027年可能再加息两到三次，欧洲股市承压回落，加拿大央行同日也加息。",
+        "question": "人民币汇率会跟着跌吗？",
         "means": [
-          "换美元和出国旅游要更贵了",
-          "高估值资产和债市压力会加大"
+          "留学旅游换汇，成本可能上升",
+          "进口商品和海外代购或涨价"
         ],
-        "note": "后续关键看2027年加息路径，具体以官方点阵图为准。"
+        "note": "加息路径取决于后续通胀数据，仍有变数。"
       }
     },
     {
-      "title": "美众院通过限制中国汽车法案",
-      "summary": "美国众议院通过限制中国汽车法案，拟以国家安全和数据风险为由限制比亚迪、吉利等中国车企进入美国市场，限制期最长可达15年。法案仍需参议院通过并签署生效。近年来中国车企通过墨西哥、东南亚布局规避关税，若法案最终落地，北美市场通道将被基本封死。此举延续美方在电动车、动力电池与智能驾驶领域对华设限的趋势，可能引发中方反制，并加速全球汽车产业链按地缘阵营分割。",
-      "reason": "直接影响中国车企最大海外市场准入，是产业格局与中美经贸关系的重要变量",
-      "impact_areas": [
-        "经济金融",
-        "产业",
-        "地缘"
-      ],
-      "impact_level": "重大",
-      "sources": [
-        {
-          "name": "财新网",
-          "url": "https://database.caixin.com/2026-12-10/102513819.html"
-        }
-      ],
-      "card": {
-        "category": "产业·汽车",
-        "headline": "中国车企进美国，或被挡15年",
-        "what": "美国众议院通过法案，拟以国家安全和数据风险为由，限制比亚迪、吉利等中国车企进入美国市场，限制期最长15年，尚需参议院通过。",
-        "question": "车厂出海受阻，我会受影响吗",
-        "means": [
-          "相关车企海外销量和股价会承压",
-          "汽车产业链或加速按地区分割"
-        ],
-        "note": "法案仍需参议院通过并签署，最终结果待定。"
-      }
-    },
-    {
-      "title": "美收紧对华芯片设备管制",
-      "summary": "美国拟进一步收紧对华芯片制造设备出口管制，范围可能扩展至更多成熟制程设备与关键零部件。阿斯麦警告，管制升级将冲击全球半导体设备供应链，导致客户订单延后、行业投资节奏紊乱。中国晶圆厂扩产与设备国产替代进程将被迫加速。这是美方对华科技限制的延续，短期内抬高全球芯片制造成本，中长期加剧产业链按地缘阵营分裂，设备、材料与零部件环节的国产化率有望被动提升。",
-      "reason": "半导体是科技竞争核心，管制升级波及全球供应链与中国晶圆厂扩产节奏",
-      "impact_areas": [
-        "科技",
-        "产业",
-        "地缘"
-      ],
-      "impact_level": "重大",
-      "sources": [
-        {
-          "name": "财新网",
-          "url": "https://database.caixin.com/2026-12-10/102513827.html"
-        }
-      ],
-      "card": {
-        "category": "科技·芯片",
-        "headline": "芯片设备管制收紧，国产替代加速",
-        "what": "美国拟进一步收紧对华芯片制造设备出口管制，范围或扩至更多成熟制程设备与关键零部件，阿斯麦警告将冲击全球供应链。",
-        "question": "芯片涨价会传导到手机吗",
-        "means": [
-          "国产设备厂订单和招人会变多",
-          "短期芯片制造成本可能上升"
-        ],
-        "note": "管制范围仍在讨论，最终清单以官方公布为准。"
-      }
-    },
-    {
-      "title": "普京誓言夺取乌两地区",
-      "summary": "俄罗斯总统普京表示将夺取俄军自2022年以来一直未能完全控制的乌克兰两个地区，显示俄方无意在当前战线停火。同期美国国务卿鲁比奥公开批评乌克兰总统泽连斯基对美方支持不知感恩，敦促其表达感激。美乌公开摩擦与俄方强硬表态叠加，令外界对停火谈判前景更趋悲观。欧洲安全格局、对俄制裁走向以及能源与粮食市场继续承压，北约内部对援乌力度也可能出现新的分歧。",
-      "reason": "俄乌战事走向与美乌关系生变，牵动欧洲安全、能源与粮食市场",
+      "title": "普京称将完全控制顿涅茨克",
+      "summary": "俄罗斯总统普京12月10日举行年度记者会，就俄乌冲突表态。他表示将在完全控制顿涅茨克地区后再决定如何采取下一步行动，并称俄军已完全掌握战略主动、进攻速度正在加快。此前一日，普京还表示认为俄罗斯人和乌克兰人是一个民族，并承认克里米亚局势艰难。同时，美国国务卿鲁比奥批评乌克兰总统泽连斯基不知感恩，北约在黑海的无人机袭击威胁民用船只。冲突在军事、外交、舆论多条战线持续，和谈前景仍不明朗。",
+      "reason": "俄乌战争关键节点表态，涉及顿涅茨克战事、北约与美欧关系走向",
       "impact_areas": [
         "地缘",
-        "政治",
-        "能源"
-      ],
-      "impact_level": "重大",
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdnFCM0tSU01xOUQ0cGRDcGxLdWF4Wm1OTHRuTzdPMWpCMFJCVG1FY0VSVnM2RVUwelc0T3FaREZsRVRRbXdwRHVWdDFiV2J1cGhqcG9taWdwdmZ4bDI2MExMMVlaOVhTZHJlRFdRTXpFbVJleUpHcHJDaF9ZN1BzWHI3SzU3bmtBeHJQYUJIaHpnWGRLSlRnSG5aeW8zdldXdEJJcVlsUVY3aEY0TWNSSFByZjRLdw?oc=5"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLVlwbGdyaXBPMWdyT0JpdFV3a0pBN2hnVGk5QmFpYVg5UUdTRUxhY2NFR3BJMk1nVmxRbVlTd1NfYklMelhPSUJ2VGYwSW1iU0EtVmZ3ZFFWa0dXbGtXSWRyUTJtcGRHLVhXVUo2QndKNmp5S3gta2YtNjBKMlJObTI0eWpMT000ek9yNC1KUEo0NmxZQi04ek9mQ1VPSzRKdWY5RE1mU2hFT0luM1llT3UtVE14N3Y3MXB6SXdVQQ?oc=5"
-        },
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "card": {
-        "category": "地缘·俄乌",
-        "headline": "普京拒绝停火，俄乌谈判更难了",
-        "what": "普京表示将夺取俄军自2022年以来未完全控制的乌克兰两个地区，显示无意在当前战线停火；美方同期公开批评泽连斯基。",
-        "question": "油价和粮价还会再涨吗",
-        "means": [
-          "欧洲航线与能源价格更易波动",
-          "小麦玉米等进口成本可能抬升"
-        ],
-        "note": "停火谈判暂无时间表，后续看美乌沟通进展。"
-      }
-    },
-    {
-      "title": "特朗普称逐步赢得对伊战争",
-      "summary": "美国总统特朗普称美国正逐步赢得对伊朗的战争，并拒绝民主党提出的撤军呼声。此前美伊冲突已持续多日，涉及军事打击、霍尔木兹海峡航运安全与油价波动。特朗普的表态意味着冲突短期内难以收束，中东地缘风险溢价维持高位，对全球原油供应、航运保险成本与区域盟友关系构成持续压力。若冲突进一步升级，能源价格与通胀预期可能再度联动上行。",
-      "reason": "中东冲突走向直接影响原油供应与全球通胀预期，是当前最大地缘风险源之一",
-      "impact_areas": [
-        "地缘",
-        "能源",
         "政治"
       ],
       "impact_level": "重大",
       "sources": [
         {
-          "name": "央视网",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LbWE4Z1RMZTc1NEZDWEd2Q3lsS0pHWHNwZFFneXhOZlIxWmxqbTlGc1JQbEFJU0daVk1pYWFOTWEyVmJBaUJVdlhvTzdpTl9Vcm1kRC10UnpMQUZBak5oZm1qNkxETHEtNWhJZnU4M29jakFmbmUtWg?oc=5"
+          "name": "澎湃新闻",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zYVVDdTlqY1R5ZjRDQ1EtVHZMdGtieEdxWHlEeWxKT1lBRF96VUl3ZFdBWWxrZlBmTmwyOG5COGNQZFk1ZlpLRmF2dkphMXZZRjYzVmFCSl9rMldWUU5GRg?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdnFCM0tSU01xOUQ0cGRDcGxLdWF4Wm1OTHRuTzdPMWpCMFJCVG1FY0VSVnM2RVUwelc0T3FaREZsRVRRbXdwRHVWdDFiV2J1cGhqcG9taWdwdmZ4bDI2MExMMVlaOVhTZHJlRFdRTXpFbVJleUpHcHJDaF9ZN1BzWHI3SzU3bmtBeHJQYUJIaHpnWGRLSlRnSG5aeW8zdldXdEJJcVlsUVY3aEY0TWNSSFByZjRLdw?oc=5"
+        },
+        {
+          "name": "纽约时报",
+          "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html"
+        }
+      ],
+      "card": {
+        "category": "地缘·俄乌",
+        "headline": "普京表态：先拿下顿涅茨克",
+        "what": "普京12月10日举行年度记者会，称将完全控制顿涅茨克后再决定下一步行动，并称俄军已掌握战略主动、进攻速度加快。",
+        "question": "这场仗还要打多久？",
+        "means": [
+          "油价、粮价可能再起波动",
+          "相关航班航线或继续绕飞"
+        ],
+        "note": "战事与和谈进展反复，需持续观察官方消息。"
+      }
+    },
+    {
+      "title": "以色列议会批准新政府",
+      "summary": "以色列议会12月10日就组建新政府进行表决，预计批准由艾森科特出任总理、取代内塔尼亚胡的新一届政府。这一政治重组标志着内塔尼亚胡长期执政面临变局。新政府上台后，以色列在加沙战事、人质问题与地区安全上的政策走向可能出现调整。此前有报道称哈马斯正试图在加沙重建控制力，通过威胁与敲诈展示权威。以色列政局变动将影响中东地缘格局与美以关系，也为加沙局势带来新的不确定性。",
+      "reason": "以色列总理更替是中东地缘重大政治变局，牵动加沙战事与美以关系",
+      "impact_areas": [
+        "地缘",
+        "政治"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5"
         }
       ],
       "card": {
         "category": "地缘·中东",
-        "headline": "美伊冲突未收束，油价风险还在",
-        "what": "特朗普称美国正逐步赢得对伊朗的战争，拒绝民主党提出的撤军呼声；冲突已持续多日，涉及军事打击与霍尔木兹海峡航运安全。",
-        "question": "油价会不会又要往上走",
+        "headline": "以色列换总理，加沙政策或变",
+        "what": "以色列议会12月10日就组建新政府表决，预计批准艾森科特出任总理，取代内塔尼亚胡，结束其长期执政。",
+        "question": "加沙的战火会停吗？",
         "means": [
-          "加油和机票价格可能跟着波动",
-          "航运保险费上涨推高进口成本"
+          "中东局势若缓和，油价压力减轻",
+          "当地出行与航线风险仍需留意"
         ],
-        "note": "局势仍在变化，能源价格以实际市场报价为准。"
+        "note": "新政府政策走向尚未明确，表决结果以官方为准。"
       }
     },
     {
-      "title": "黄仁勋年薪降至1美元",
-      "summary": "英伟达将CEO黄仁勋年薪下调至1美元，并披露公司面临的多项法律纠纷。据路透报道，英伟达同时承受来自美国监管机构与司法诉讼的压力，涉及对华芯片出口及相关合规问题。黄仁勋放弃价值上亿美元的期权。此类安排通常用于将高管薪酬与公司长期股价表现绑定，也反映公司在监管与诉讼风险上升背景下的对外姿态。英伟达同时强调AI算力需求持续强劲，前沿大模型厂商自研定制芯片已成长期趋势。",
-      "reason": "全球AI芯片龙头的治理与合规风险变化，牵动AI算力产业链预期",
+      "title": "日本央行或12月加息至2%",
+      "summary": "路透调查显示，多数经济学家预期日本央行将在12月会议上加息，并在明年再加息两次，使政策利率升至2%左右。若落地，将是日本持续退出超宽松货币政策的又一关键步骤。日本长期低利率是全球套息交易的重要基础，其利率正常化可能引发跨境资本回流，冲击全球债市与汇率市场。同日一项企业调查将中东冲突与油价列为日本企业2027年首要风险，反映能源与地缘不确定性对企业预期的压制。",
+      "reason": "日本央行加息牵动全球套息交易与资本回流，是重要货币政策拐点信号",
       "impact_areas": [
-        "科技",
         "经济金融"
       ],
       "impact_level": "重大",
       "sources": [
         {
           "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5"
-        },
-        {
-          "name": "凤凰网",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE15Slg3c04wLXRLZ0RHaFdKMEI2aTBwbmN5T0RvbU5hXzdtTnlBNlczREhkQkIwX0ZTdV9tdFJSUXdpWjNJNk5HMw?oc=5"
-        },
-        {
-          "name": "财新网",
-          "url": "https://www.caixin.com/2026-12-10/102513807.html"
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLXpVQkdtVmk4ZWpfU2l4c0dsTE52bG9vb3l3U3JTQzVMdW5BS1BnRnJrYWtrbmkzeEUydW1nRlJ5YkFhWUdoUWFLSDlwTUNjNVlQTlZsLWRpblRJaDM0MGFsYjNjdFp3SHRoX2w4aWswM3Q1UU9YYkJwSGpzQzNtaVRRLWRpeXU5dk9fQVJZVF9WcW5IaDhJcnFvUQ?oc=5"
         }
       ],
       "card": {
-        "category": "科技·AI",
-        "headline": "黄仁勋年薪降到1美元",
-        "what": "英伟达将CEO黄仁勋年薪下调至1美元，其放弃价值上亿美元期权；公司同时面临监管与诉讼压力，涉及对华芯片出口合规。",
-        "question": "这会动摇英伟达的AI地位吗",
+        "category": "经济·日元",
+        "headline": "日本要加息到2%，钱在回流",
+        "what": "路透调查显示，多数经济学家预期日本央行12月会议加息，明年再加息两次，政策利率或升至2%左右。",
+        "question": "日元升值，我换汇会变贵吗？",
         "means": [
-          "AI算力相关公司股价更易波动",
-          "国内自研芯片的投入会继续加码"
+          "日元或升值，赴日游花费变化",
+          "全球资金回流，A股外资或减少"
         ],
-        "note": "薪酬安排多与长期股价绑定，不宜过度解读。"
+        "note": "加不加息看12月会议结果，市场目前只是预期。"
       }
     },
     {
-      "title": "崇太长江隧道贯通",
-      "summary": "崇太长江隧道今日贯通，为沪渝蓉高铁控制性工程，实现高铁过江不减速，设计时速350公里。该隧道为世界级超大直径盾构穿越长江工程，攻克高水压、长距离掘进等技术难题。建成后上海至成都旅行时间将明显压缩，长江经济带沿线城市联系更紧密。这也是中国高铁越江隧道技术的重要突破，为后续跨江跨海通道建设积累工程经验，并带动沿线站点周边开发与区域要素流动。",
-      "reason": "高铁越江不减速的世界级工程突破，兼具技术里程碑与区域联通价值",
+      "title": "美众院通过中国汽车禁令法案",
+      "summary": "美国众议院通过一项针对中国汽车的禁令法案，禁止相关中国车企产品进入美国市场，但该法案在参议院的最终命运仍不确定。这一举措是美方以国家安全为由限制中国智能网联汽车的最新动作，涉及数据安全与供应链。若法案最终成法，将冲击中国车企出海布局，并加剧中美在汽车与科技领域的摩擦。同日另有多名议员提案，要求美国网络平台对下载中国AI工具的人员进行登记，中国外交部批评美方不应泛化国家安全概念、任意出台措施打压他国，显示美方对华科技限制持续扩大。",
+      "reason": "美方针对中国汽车与AI工具的立法动作升级，直接影响中国车企出海与中美科技博弈",
       "impact_areas": [
-        "科技",
-        "基础设施",
-        "出行"
+        "产业",
+        "地缘",
+        "科技"
       ],
       "impact_level": "重大",
       "sources": [
         {
-          "name": "央视网",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1kWHpRZkZjdTJzRm03UUVLVndQa1NOSUJiOURvbE5mQXdnZnY5dllaVlNtMGx3VmtYYmo1d25MQW1McHdFSE1LSkpxay1ROXA3TUNadHRQeGs2b1YyNXUxTlEtY1o1RGxJbWUxYy0xdm9YbnJQaGpqTQ?oc=5"
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY1phZWQteXl1emliTS1sMVlxemJLVHlYclh3d0dXS2lrb1hFanBiN1JnODFyUTgxZnVZVjZUdU1hckJtc3d4Qk1BMmZmaEhkSVBZN2lvaU1wRFhaNl9wV3NOSlMtZUhja0xVOGtsWmMwci04OFQ5TnptMHcyb1MwQTRWM1ZiX2JLYlkzOUJFUHpFWTZ0UzVORW5qbGhOVnk1WTBibkNPQmI?oc=5"
+        },
+        {
+          "name": "澎湃新闻",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85cGJHU3EzTDFaRXp0elVWY3Z3a3VQRmZlV3RvSlByTXdNX1pNaW1BbklHNngwb3JpQUlzRHpHU1FxendnNVNQRGZNNjh2d1RWN3Z3NDhUTlNna3J2Y3N5UQ?oc=5"
         }
       ],
       "card": {
-        "category": "基建·高铁",
-        "headline": "高铁过江不减速，上海到成都更快",
-        "what": "崇太长江隧道今日贯通，是沪渝蓉高铁控制性工程，设计时速350公里，实现高铁过江不减速，攻克高水压、长距离掘进等难题。",
-        "question": "上海到成都真能快多少",
+        "category": "产业·汽车",
+        "headline": "美国众院要禁中国车，还没定",
+        "what": "美国众议院通过一项针对中国汽车的禁令法案，禁止相关中国车企产品进入美国市场，但该法案在参议院的最终结果仍不确定。",
+        "question": "中国车企出海会受影响吗？",
         "means": [
-          "沿线城市出差和探亲更省时间",
-          "站点周边房价和商业或逐步升温"
+          "相关车企股价与就业或受冲击",
+          "智能汽车数据安全审查或更严"
         ],
-        "note": "具体通车时间与票价尚未公布，以铁路部门为准。"
+        "note": "法案尚未成法，参议院表决结果待观察。"
       }
     },
     {
-      "title": "能源局谋划新能源一揽子政策",
-      "summary": "国家能源局正谋划出台新能源一揽子政策，工信部则表示将持续加强光伏产能调控。在光伏产业链价格低迷、产能过剩背景下，政策端从供给侧入手压减落后产能，同时通过消纳、电价、储能配套等政策稳定新增装机预期。此举有望缓解光伏制造环节的亏损压力，推动行业从低价竞争转向技术升级，对新能源发电、储能与电网投资形成明确指引，也将影响后续装机节奏与产业链价格中枢。",
-      "reason": "新能源供给侧政策信号明确，直接影响光伏、储能产业链利润与投资节奏",
+      "title": "金价突然大跌",
+      "summary": "在美联储鹰派加息落地后，国际金价出现突然大跌。此前市场一度预期紧缩见顶而推升金价，但点阵图显示2027年仍可能加息两到三次，令美元与美债收益率走强，压制无息资产黄金。分析机构指出，金价短期震荡加剧，但全球央行购金与去美元化趋势仍构成中长期支撑。黄金作为避险与储备资产的价格剧烈波动，对居民投资、金饰消费及各国储备管理均有直接影响，是观察全球流动性与风险偏好的重要信号。",
+      "reason": "美联储鹰派转向触发金价极端波动，是重要价格异动与流动性信号",
       "impact_areas": [
-        "产业",
-        "能源",
+        "经济金融",
+        "产业"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "新浪财经/雪球",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1MVlFyNFRYZ21KSnBCalhSS0l4X0lOVXRsR0JHUWZvS3liLU9hLVdYOV80dnBheFZya0xQV1dVRGNuYmtxRmpTelZaX0FnZXRxSWlTT0xrR2hyOUlTX0tDb3dQYzYzNlZxLXdfbktwdS1pWFlXTzB2Qg?oc=5"
+        },
+        {
+          "name": "新浪财经/国盛宏观",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRUHBROVZ1QnlNUndQQWZiWEVrT3kxclFxQjNlZ1VtWG1LblpQd3BiX3hQWmQwWXJsU0U5TWw4NUV4SXo5ckRRVmtEeU8waTdMczFWUGpSZEJsbXFMNFZFaTVGM0JsQXB2dnBqRXIyX09tR0NfeWc?oc=5"
+        }
+      ],
+      "card": {
+        "category": "经济·金价",
+        "headline": "美联储一鹰，金价就大跌",
+        "what": "美联储鹰派加息落地后，国际金价突然大跌，美元与美债收益率走强，压制无息资产黄金，短期震荡加剧。",
+        "question": "现在还能买黄金吗？",
+        "means": [
+          "金饰价格或回落，买金更划算",
+          "追高买入的人短期可能被套"
+        ],
+        "note": "短期波动剧烈，长期支撑仍看全球央行购金。"
+      }
+    },
+    {
+      "title": "A股半导体板块午盘大涨",
+      "summary": "12月10日A股高开高走，午盘沪指涨1.05%，创业板指涨3.28%，半导体、存储芯片概念涨幅居前，4200亿市值半导体龙头涨停。市场情绪受美联储加息靴子落地及博通业绩提振影响，亚太股市普涨。存储芯片涨价周期与AI算力需求被视为此轮上涨主线。分析认为，半导体板块在国产替代与AI需求双轮驱动下景气度回升，但需警惕外部限制与估值波动风险。板块异动反映资金对科技主线的集中博弈，是观察市场风险偏好的重要窗口。",
+      "reason": "半导体与存储芯片领涨反映资金集中博弈科技主线，为重要市场信号",
+      "impact_areas": [
+        "科技",
         "经济金融"
       ],
       "impact_level": "重大",
       "sources": [
         {
-          "name": "36氪",
-          "url": "https://www.36kr.com/newsflashes/4105901341132546"
+          "name": "新浪财经/雪球",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBZSGE1Z2tsRko0akh5bzZuN3lFN0w4YXRSQy03dHRmZnZVT3hWN0w3QlVYaGVwMS1PWW52SDhfdU1vTzBQRzZ4RnJOa1lNV1NuZmpEVHdZLVpud19yMzQ1bWFqbHhNcllCd29LQUd1aGNXSFlPTUxEZw?oc=5"
+        },
+        {
+          "name": "新浪财经/雪球",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1FY3plQnNOR1ZNTnd4RzZxSUhqY0x4aWczRnhqZlZXemhMWk5NTEhoemlSNWF2WGpwQ2x0WldDVUFDUTFIOTZLc0dEYkpUNTJLb1J6TGxGaWlYLTYyOENfZW56dXg5ODlJNER5d1pjemRSX0FGVlROaA?oc=5"
         }
       ],
       "card": {
-        "category": "产业·光伏",
-        "headline": "光伏要压产能，低价内卷或被刹住",
-        "what": "国家能源局正谋划新能源一揽子政策，工信部表示将持续加强光伏产能调控，从供给侧压减落后产能，并稳定新增装机预期。",
-        "question": "我家装光伏还划算吗",
+        "category": "科技·股市",
+        "headline": "半导体涨停潮，A股午盘冲高",
+        "what": "12月10日A股高开高走，午盘沪指涨1.05%，创业板指涨3.28%，半导体、存储芯片领涨，4200亿市值龙头涨停。",
+        "question": "科技股的行情能追吗？",
         "means": [
-          "光伏组件价格可能止跌回升",
-          "储能和电网投资岗位会增多"
+          "持有科技基金的人净值回血",
+          "追高需防估值和外部限制风险"
         ],
-        "note": "政策尚未正式出台，具体措施以官方文件为准。"
+        "note": "板块波动大，短期涨跌不代表长期趋势。"
       }
     },
     {
-      "title": "职工医保家庭共济574亿元",
-      "summary": "国家医保局数据显示，1至11月全国职工医保个人账户省内家庭共济金额达574.78亿元。职工医保个人账户家庭共济政策允许参保人将个人账户资金用于配偶、父母、子女的医疗费用，是盘活沉淀资金、减轻家庭医疗负担的重要举措。共济规模快速扩大，反映政策覆盖面与使用便利度提升，也为后续跨省共济、门诊统筹改革提供实践基础。对普通职工家庭而言，个人账户资金使用效率明显提高。",
-      "reason": "直接关系全国职工家庭医疗支出与个人账户资金使用效率",
+      "title": "三种流感毒株同时活跃",
+      "summary": "央视网12月10日报道，正值流感季，当前有三种流感毒株同时活跃，防控压力较往年上升。多毒株流行意味着人群感染风险增加，医院门诊与儿科就诊量可能攀升，老年人与儿童等易感人群需重点防护。专家提示公众及时接种疫苗、做好个人防护。流感高发叠加冬季呼吸道疾病流行，对公共卫生体系与居民健康构成阶段性压力，也带动抗病毒药物与疫苗需求上升，是关系普通家庭日常健康的现实问题。",
+      "reason": "多毒株流感同时流行直接关系公众健康与就医压力，属民生健康信号",
       "impact_areas": [
-        "民生",
+        "公共卫生"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "央视网",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrd0x1bDJ3ZUJRa3dpVGtjTDFyWThnT3h3VU5FZGNHMko4dUQxZ2VMUGlIdVc1VV9FYTZoQ3RSekdjZ3FEOVdKQUZ1eXZ1NktSaUFmSzZsbktja3pGNXUwS2NwRFNncEgwVG43S19mLTVxWUlaN04tUw?oc=5"
+        }
+      ],
+      "card": {
+        "category": "社会·健康",
+        "headline": "三种流感毒株同时流行",
+        "what": "央视网12月10日报道，当前正值流感季，三种流感毒株同时活跃，防控压力较往年上升，门诊与儿科就诊量可能增加。",
+        "question": "我该现在去打疫苗吗？",
+        "means": [
+          "医院门诊和儿科可能要排队",
+          "老人小孩中招风险更高"
+        ],
+        "note": "疫苗株匹配情况可咨询当地接种点。"
+      }
+    },
+    {
+      "title": "职工医保家庭共济574.78亿",
+      "summary": "国家医保部门12月10日披露，今年1至11月全国职工医保个人账户省内家庭共济金额达574.78亿元。这意味着职工可将个人账户余额用于配偶、父母、子女的购药与就医，减轻家庭医疗负担。家庭共济政策落地以来覆盖面持续扩大，提升了医保资金使用效率，也便利了跨代际、跨成员的健康支出。对普通家庭而言，这项政策直接降低了日常看病买药的自付压力，是医保改革惠及民生、盘活个人账户沉淀资金的重要体现。",
+      "reason": "医保家庭共济规模数据反映资金盘活成效，直接减轻普通家庭医疗负担",
+      "impact_areas": [
         "社会",
-        "医疗"
+        "公共卫生"
       ],
       "impact_level": "重大",
       "sources": [
@@ -272,46 +295,18 @@
         }
       ],
       "card": {
-        "category": "民生·医保",
-        "headline": "医保账户的钱，可以给家人用了",
-        "what": "国家医保局数据显示，1至11月全国职工医保个人账户省内家庭共济金额达574.78亿元，资金可用于配偶、父母、子女的医疗费用。",
-        "question": "我账户里的钱能给爸妈用吗",
+        "category": "社会·医保",
+        "headline": "医保余额可给家人用了",
+        "what": "国家医保部门12月10日披露，今年1至11月全国职工医保个人账户省内家庭共济金额达574.78亿元。",
+        "question": "我的医保卡能给爸妈用吗？",
         "means": [
-          "家人看病可直接刷你的账户余额",
-          "跨省共济和门诊统筹还在推进"
+          "家人买药可用你的账户余额",
+          "跨省共济可能还没完全打通"
         ],
-        "note": "各地共济范围和办理流程不同，以当地医保局为准。"
-      }
-    },
-    {
-      "title": "广州推养老服务信托",
-      "summary": "广州市发文鼓励发展养老服务信托，明确可对接长期护理保险，支持信托机构为老年人提供养老资金托管、支付与财产传承服务。这是地方层面探索金融与养老结合的又一举措，旨在缓解家庭养老资金管理压力、规范预付式养老服务风险。若模式成熟，有望向全国推广，对信托业转型和养老金融产品供给形成示范，也为长期护理保险的资金支付与服务体系衔接提供新的落地路径。",
-      "reason": "养老金融与长护险衔接的政策探索，关系家庭养老资金安排与信托业转型",
-      "impact_areas": [
-        "民生",
-        "金融",
-        "养老"
-      ],
-      "impact_level": "重大",
-      "sources": [
-        {
-          "name": "财新网",
-          "url": "https://www.caixin.com/2026-12-10/102513786.html"
-        }
-      ],
-      "card": {
-        "category": "民生·养老",
-        "headline": "广州试点养老信托，钱能托管了",
-        "what": "广州市发文鼓励发展养老服务信托，可对接长期护理保险，支持信托机构为老年人提供养老资金托管、支付与财产传承服务。",
-        "question": "爸妈的养老钱交给谁更稳妥",
-        "means": [
-          "养老预付费跑路风险有望降低",
-          "信托和长护险结合产品会变多"
-        ],
-        "note": "该模式仍在试点，是否推广及具体细则待观察。"
+        "note": "具体共济范围和办理方式以当地医保局为准。"
       }
     }
   ],
-  "total_fetched": 198,
-  "generated_at": "2026-12-10T12:26:35.583145+08:00"
+  "total_fetched": 267,
+  "generated_at": "2026-12-10T19:26:51.110172+08:00"
 }
