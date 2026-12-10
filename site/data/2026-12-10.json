@@ -2,122 +2,119 @@
   "date": "2026-12-10",
   "news": [
     {
-      "title": "美联储加息25基点并暗示继续加息",
-      "summary": "12月10日，美联储在2026年最后一次议息会议上宣布将联邦基金利率目标区间上调25个基点，并释放2027年可能进一步加息的信号。美联储官员沃什表示通胀仍然过高，并暗示点阵图的指引作用将弱化。这一决定是在特朗普公开施压要求降息的背景下作出的，被市场解读为偏鹰派。美元指数随即跳涨至21个月高位，美股三大指数收盘涨跌不一，英伟达涨超2%。美债收益率上行，新兴市场资本流动承压。对中国而言，中美利差再度走阔，货币政策操作空间受到约束，输入型金融条件收紧。多家机构提示，全球流动性拐点尚未到来，高利率持续时间可能超出此前预期。",
-      "reason": "美联储鹰派加息叠加2027年继续加息指引，直接改变全球流动性预期与汇率、资产定价。",
+      "title": "美联储加息25基点",
+      "summary": "美联储在12月议息会议上宣布加息25个基点，为年内第二次收紧，并释放2027年再加息两到三次的信号。新任主席沃什称通胀仍然过高，市场对点阵图指引的依赖正在下降。美元指数维持21个月高位，美股与新兴市场货币承压，加拿大央行同日跟进加息。对国内而言，中美利差进一步走阔，人民币汇率与跨境资本流动压力上升，也为国内货币政策宽松空间带来约束；全球融资成本抬升将压制高估值资产以及房地产和信用债市场。",
+      "reason": "全球最重要的货币政策转向事件，多源密集报道，直接影响汇率、资本流动与各类资产定价",
       "impact_areas": [
         "经济金融",
-        "地缘"
+        "全球市场"
       ],
       "impact_level": "现象级",
       "sources": [
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5"
-        },
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
+          "name": "财新网",
+          "url": "https://international.caixin.com/2026-12-10/102513790.html"
         },
         {
           "name": "央视网",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBILXdRcnBLbnhyWUs1UWdYcVl2bzZaSnJvUU9iLTk5RFBYajZ5Yjl3TDU5S3Q0dnJfSVZZMnF3NlpDR1Q1SVFyZkpfLWh3Zy14a2RRMFRIa0lVSWREY3RYUHpVU0NJdTNMOE42WkJKbkVrWno0aC1yag?oc=5"
         },
         {
-          "name": "36氪",
-          "url": "https://www.36kr.com/newsflashes/4105592853431813"
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
         },
-        {
-          "name": "财新网",
-          "url": "https://finance.caixin.com/2026-12-10/102513784.html"
-        }
-      ],
-      "card": {
-        "category": "经济·美联储",
-        "headline": "美联储又加息，明年还可能加",
-        "what": "美联储12月10日宣布加息25个基点，并在今年最后一次议息会议上释放2027年可能继续加息的信号。",
-        "question": "我的房贷和汇率会受影响吗？",
-        "means": [
-          "换美元、海淘的成本可能变高",
-          "高利率拖得更久，理财收益更难涨"
-        ],
-        "note": "加息节奏取决于通胀数据，后续以官方决议为准。"
-      }
-    },
-    {
-      "title": "巴阿互射空袭 边境冲突骤然升级",
-      "summary": "12月10日，巴基斯坦与阿富汗在边境地区相互发动空袭与炮击，双方均声称打击了对方境内目标，此前一处由巴里克黄金公司参与的矿业项目遭到武装袭击。边境口岸关闭，伤亡情况仍在统计中。该矿区是巴基斯坦最重要的外资矿业项目之一，袭击导致项目一度停摆。事件使本就紧张的巴阿关系进一步恶化，也令外资在南亚资源类投资的风险溢价上升，铜金等有色金属的供应预期受到扰动。区域安全形势恶化还可能影响中巴经济走廊沿线项目的施工进度与人员安全，并对阿富汗塔利班政权与邻国的关系形成新的考验。",
-      "reason": "两国互相空袭且牵涉大型外资矿项目，直接冲击南亚安全格局与铜金供应预期。",
-      "impact_areas": [
-        "地缘",
-        "产业",
-        "经济金融"
-      ],
-      "impact_level": "重大",
-      "sources": [
         {
           "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5"
         },
         {
-          "name": "NYTimes",
-          "url": "https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html"
+          "name": "澎湃新闻",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zU0NuYm93clZiUU56MktITnVNZjlrWUtHS3paeEdhcW5oMHpsdGNHcEdPbFZHTERfdmRIVUVwM1dGc1BXLW1KQTI3M08wMmljV1JybHpWa3JYTXNiNUVHRw?oc=5"
         }
       ],
       "card": {
-        "category": "地缘·南亚",
-        "headline": "巴阿边境互射空袭，口岸已关闭",
-        "what": "12月10日，巴基斯坦与阿富汗在边境互相发动空袭和炮击，边境口岸关闭，伤亡仍在统计。",
-        "question": "铜和金的价格会被推高吗？",
+        "category": "金融·利率",
+        "headline": "美联储再加息，全球钱更贵了",
+        "what": "美联储在12月议息会议上宣布加息25个基点，为年内第二次收紧，并释放2027年可能再加息两到三次的信号。",
+        "question": "我的房贷利率会跟着涨吗",
         "means": [
-          "有色基金和黄金持仓会更波动",
-          "在南亚做工程的人要多留意安全"
+          "换美元和出国旅游要更贵了",
+          "高估值资产和债市压力会加大"
         ],
-        "note": "具体伤亡与冲突规模仍待核实，勿轻信传言。"
+        "note": "后续关键看2027年加息路径，具体以官方点阵图为准。"
       }
     },
     {
-      "title": "以色列组阁成功 内塔尼亚胡出局",
-      "summary": "12月10日，以色列前国防军总参谋长艾森科特与极端正统派政党达成组阁协议，在议会投票前完成关键的政治拼图，成功组建不包括内塔尼亚胡的新执政联盟。这意味着长期执政的内塔尼亚胡可能被排除在下一届政府之外，以色列政坛出现近十年来最大规模的重组。新联盟在安全政策、极端正统派征兵豁免等议题上的妥协安排，将影响以军在加沙与黎巴嫩方向的行动节奏，也牵动美国对以政策与地区停火谈判的走向。以色列国内政治版图的重构，可能为加沙战后安排带来新的变数。",
-      "reason": "以色列执政联盟重组、内塔尼亚胡被排除，直接改变中东停火与安全政策走向。",
+      "title": "美众院通过限制中国汽车法案",
+      "summary": "美国众议院通过限制中国汽车法案，拟以国家安全和数据风险为由限制比亚迪、吉利等中国车企进入美国市场，限制期最长可达15年。法案仍需参议院通过并签署生效。近年来中国车企通过墨西哥、东南亚布局规避关税，若法案最终落地，北美市场通道将被基本封死。此举延续美方在电动车、动力电池与智能驾驶领域对华设限的趋势，可能引发中方反制，并加速全球汽车产业链按地缘阵营分割。",
+      "reason": "直接影响中国车企最大海外市场准入，是产业格局与中美经贸关系的重要变量",
       "impact_areas": [
-        "政治",
+        "经济金融",
+        "产业",
         "地缘"
       ],
       "impact_level": "重大",
       "sources": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "NYTimes",
-          "url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html"
+          "name": "财新网",
+          "url": "https://database.caixin.com/2026-12-10/102513819.html"
         }
       ],
       "card": {
-        "category": "政治·中东",
-        "headline": "以色列换联盟，内塔尼亚胡出局",
-        "what": "12月10日，以色列艾森科特与极端正统派政党达成组阁协议，将组建不包括内塔尼亚胡的新联盟。",
-        "question": "加沙停火还会不会有进展？",
+        "category": "产业·汽车",
+        "headline": "中国车企进美国，或被挡15年",
+        "what": "美国众议院通过法案，拟以国家安全和数据风险为由，限制比亚迪、吉利等中国车企进入美国市场，限制期最长15年，尚需参议院通过。",
+        "question": "车厂出海受阻，我会受影响吗",
         "means": [
-          "中东局势若缓和，油价压力会小些",
-          "但新联盟内部妥协，停火仍有变数"
+          "相关车企海外销量和股价会承压",
+          "汽车产业链或加速按地区分割"
         ],
-        "note": "新政府还需议会投票通过，结果尚未落定。"
+        "note": "法案仍需参议院通过并签署，最终结果待定。"
       }
     },
     {
-      "title": "美乌裂痕公开化 普京誓言夺两州",
-      "summary": "12月10日，美国国务卿鲁比奥公开批评乌克兰总统泽连斯基对特朗普政府的支持“不知感恩”，要求其表达感谢，美乌矛盾在停火方案谈判的关键阶段公开化。同日，俄罗斯总统普京表示将夺取自2022年以来一直未能完全控制的乌克兰两个地区，显示俄方在领土问题上无意让步。两件事叠加，令外界对短期内达成停火协议的预期降温，欧洲安全格局与能源、粮食供应链的不确定性继续升高。美国国内对援乌的分歧与乌克兰的谈判筹码同时被削弱，欧洲国家在防务开支与对乌援助上的压力进一步加大。",
-      "reason": "美乌公开争执与俄方强硬表态同时出现，直接影响停火谈判与欧洲安全格局。",
+      "title": "美收紧对华芯片设备管制",
+      "summary": "美国拟进一步收紧对华芯片制造设备出口管制，范围可能扩展至更多成熟制程设备与关键零部件。阿斯麦警告，管制升级将冲击全球半导体设备供应链，导致客户订单延后、行业投资节奏紊乱。中国晶圆厂扩产与设备国产替代进程将被迫加速。这是美方对华科技限制的延续，短期内抬高全球芯片制造成本，中长期加剧产业链按地缘阵营分裂，设备、材料与零部件环节的国产化率有望被动提升。",
+      "reason": "半导体是科技竞争核心，管制升级波及全球供应链与中国晶圆厂扩产节奏",
       "impact_areas": [
-        "地缘",
-        "政治",
-        "经济金融"
+        "科技",
+        "产业",
+        "地缘"
       ],
       "impact_level": "重大",
       "sources": [
+        {
+          "name": "财新网",
+          "url": "https://database.caixin.com/2026-12-10/102513827.html"
+        }
+      ],
+      "card": {
+        "category": "科技·芯片",
+        "headline": "芯片设备管制收紧，国产替代加速",
+        "what": "美国拟进一步收紧对华芯片制造设备出口管制，范围或扩至更多成熟制程设备与关键零部件，阿斯麦警告将冲击全球供应链。",
+        "question": "芯片涨价会传导到手机吗",
+        "means": [
+          "国产设备厂订单和招人会变多",
+          "短期芯片制造成本可能上升"
+        ],
+        "note": "管制范围仍在讨论，最终清单以官方公布为准。"
+      }
+    },
+    {
+      "title": "普京誓言夺取乌两地区",
+      "summary": "俄罗斯总统普京表示将夺取俄军自2022年以来一直未能完全控制的乌克兰两个地区，显示俄方无意在当前战线停火。同期美国国务卿鲁比奥公开批评乌克兰总统泽连斯基对美方支持不知感恩，敦促其表达感激。美乌公开摩擦与俄方强硬表态叠加，令外界对停火谈判前景更趋悲观。欧洲安全格局、对俄制裁走向以及能源与粮食市场继续承压，北约内部对援乌力度也可能出现新的分歧。",
+      "reason": "俄乌战事走向与美乌关系生变，牵动欧洲安全、能源与粮食市场",
+      "impact_areas": [
+        "地缘",
+        "政治",
+        "能源"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdnFCM0tSU01xOUQ0cGRDcGxLdWF4Wm1OTHRuTzdPMWpCMFJCVG1FY0VSVnM2RVUwelc0T3FaREZsRVRRbXdwRHVWdDFiV2J1cGhqcG9taWdwdmZ4bDI2MExMMVlaOVhTZHJlRFdRTXpFbVJleUpHcHJDaF9ZN1BzWHI3SzU3bmtBeHJQYUJIaHpnWGRLSlRnSG5aeW8zdldXdEJJcVlsUVY3aEY0TWNSSFByZjRLdw?oc=5"
+        },
         {
           "name": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLVlwbGdyaXBPMWdyT0JpdFV3a0pBN2hnVGk5QmFpYVg5UUdTRUxhY2NFR3BJMk1nVmxRbVlTd1NfYklMelhPSUJ2VGYwSW1iU0EtVmZ3ZFFWa0dXbGtXSWRyUTJtcGRHLVhXVUo2QndKNmp5S3gta2YtNjBKMlJObTI0eWpMT000ek9yNC1KUEo0NmxZQi04ek9mQ1VPSzRKdWY5RE1mU2hFT0luM1llT3UtVE14N3Y3MXB6SXdVQQ?oc=5"
@@ -125,56 +122,52 @@
         {
           "name": "BBC",
           "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdnFCM0tSU01xOUQ0cGRDcGxLdWF4Wm1OTHRuTzdPMWpCMFJCVG1FY0VSVnM2RVUwelc0T3FaREZsRVRRbXdwRHVWdDFiV2J1cGhqcG9taWdwdmZ4bDI2MExMMVlaOVhTZHJlRFdRTXpFbVJleUpHcHJDaF9ZN1BzWHI3SzU3bmtBeHJQYUJIaHpnWGRLSlRnSG5aeW8zdldXdEJJcVlsUVY3aEY0TWNSSFByZjRLdw?oc=5"
         }
       ],
       "card": {
         "category": "地缘·俄乌",
-        "headline": "美乌公开闹别扭，停火更难了",
-        "what": "12月10日，美国国务卿鲁比奥公开批评泽连斯基不知感恩，同日普京称将夺取乌克兰两个地区。",
-        "question": "欧洲的物价和能源账单会涨吗？",
+        "headline": "普京拒绝停火，俄乌谈判更难了",
+        "what": "普京表示将夺取俄军自2022年以来未完全控制的乌克兰两个地区，显示无意在当前战线停火；美方同期公开批评泽连斯基。",
+        "question": "油价和粮价还会再涨吗",
         "means": [
-          "天然气和电费价格可能再度走高",
-          "欧洲订单与外贸岗位需早做打算"
+          "欧洲航线与能源价格更易波动",
+          "小麦玉米等进口成本可能抬升"
         ],
-        "note": "停火谈判仍在推进，最终走向有待观察。"
+        "note": "停火谈判暂无时间表，后续看美乌沟通进展。"
       }
     },
     {
-      "title": "日本安保战略草案涉核表述松动",
-      "summary": "12月10日，日本媒体报道称，“允许运进核武器”的表述已被写入日本安保战略修订草案，涉及对无核三原则中“不引进”条款的实质松动。若最终获得通过，将意味着日本在美日同盟框架下对核共享的态度发生转折，直接冲击东亚核不扩散体系。草案预计还涉及防卫费进一步提升与远程打击能力建设。周边国家很可能作出强烈反应，地区军备竞赛风险与台海、朝鲜半岛安全评估面临重估，日本防务产业链也将迎来新一轮订单扩张。该草案的最终文本与内阁审议时间表，将成为观察日本安全政策转向的关键节点。",
-      "reason": "日本安保文件涉核表述松动，触及东亚核不扩散底线，地区安全格局面临重估。",
+      "title": "特朗普称逐步赢得对伊战争",
+      "summary": "美国总统特朗普称美国正逐步赢得对伊朗的战争，并拒绝民主党提出的撤军呼声。此前美伊冲突已持续多日，涉及军事打击、霍尔木兹海峡航运安全与油价波动。特朗普的表态意味着冲突短期内难以收束，中东地缘风险溢价维持高位，对全球原油供应、航运保险成本与区域盟友关系构成持续压力。若冲突进一步升级，能源价格与通胀预期可能再度联动上行。",
+      "reason": "中东冲突走向直接影响原油供应与全球通胀预期，是当前最大地缘风险源之一",
       "impact_areas": [
         "地缘",
-        "政治",
-        "产业"
+        "能源",
+        "政治"
       ],
       "impact_level": "重大",
       "sources": [
         {
-          "name": "凤凰网",
-          "url": "https://news.ifeng.com/c/8yj488WJMds"
+          "name": "央视网",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LbWE4Z1RMZTc1NEZDWEd2Q3lsS0pHWHNwZFFneXhOZlIxWmxqbTlGc1JQbEFJU0daVk1pYWFOTWEyVmJBaUJVdlhvTzdpTl9Vcm1kRC10UnpMQUZBak5oZm1qNkxETHEtNWhJZnU4M29jakFmbmUtWg?oc=5"
         }
       ],
       "card": {
-        "category": "地缘·东亚",
-        "headline": "日本涉核表述松动，周边国家警惕",
-        "what": "12月10日，日媒称允许运进核武器的表述被写入日本安保战略修订草案，涉及无核三原则松动。",
-        "question": "东亚局势变紧，会影响我的生活吗？",
+        "category": "地缘·中东",
+        "headline": "美伊冲突未收束，油价风险还在",
+        "what": "特朗普称美国正逐步赢得对伊朗的战争，拒绝民主党提出的撤军呼声；冲突已持续多日，涉及军事打击与霍尔木兹海峡航运安全。",
+        "question": "油价会不会又要往上走",
         "means": [
-          "日本防务相关订单和股票或走强",
-          "区域紧张会推高避险与出行成本"
+          "加油和机票价格可能跟着波动",
+          "航运保险费上涨推高进口成本"
         ],
-        "note": "草案尚未通过内阁审议，最终文本待定。"
+        "note": "局势仍在变化，能源价格以实际市场报价为准。"
       }
     },
     {
-      "title": "黄仁勋年薪降至1美元 国会问询英伟达",
-      "summary": "12月10日，英伟达披露CEO黄仁勋年薪降至1美元，其报酬主要依靠股权激励与长期业绩挂钩。同日，黄仁勋在美国国会出席听证会并接受议员问询，议题涉及AI芯片出口管制与市场支配地位。英伟达还提交了10-Q季度报告，公司股价当日收涨超2%。薪酬安排与国会问询同日出现，反映市场与监管对这家AI算力龙头的关注正从业绩增长转向公司治理与地缘合规。若出口管制进一步收紧，其中国区收入与全球AI算力供应链将受到直接影响，上下游厂商的排产与定价也将随之调整。",
-      "reason": "AI算力龙头CEO薪酬异动叠加国会问询，折射监管与地缘合规风险上升。",
+      "title": "黄仁勋年薪降至1美元",
+      "summary": "英伟达将CEO黄仁勋年薪下调至1美元，并披露公司面临的多项法律纠纷。据路透报道，英伟达同时承受来自美国监管机构与司法诉讼的压力，涉及对华芯片出口及相关合规问题。黄仁勋放弃价值上亿美元的期权。此类安排通常用于将高管薪酬与公司长期股价表现绑定，也反映公司在监管与诉讼风险上升背景下的对外姿态。英伟达同时强调AI算力需求持续强劲，前沿大模型厂商自研定制芯片已成长期趋势。",
+      "reason": "全球AI芯片龙头的治理与合规风险变化，牵动AI算力产业链预期",
       "impact_areas": [
         "科技",
         "经济金融"
@@ -182,120 +175,122 @@
       "impact_level": "重大",
       "sources": [
         {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5"
+        },
+        {
           "name": "凤凰网",
-          "url": "https://news.ifeng.com/c/8yjPZPpNvWb"
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE15Slg3c04wLXRLZ0RHaFdKMEI2aTBwbmN5T0RvbU5hXzdtTnlBNlczREhkQkIwX0ZTdV9tdFJSUXdpWjNJNk5HMw?oc=5"
         },
         {
-          "name": "虎嗅",
-          "url": "https://www.huxiu.com/article/4912304.html"
-        },
-        {
-          "name": "36氪",
-          "url": "https://www.36kr.com/newsflashes/4105598400595716"
+          "name": "财新网",
+          "url": "https://www.caixin.com/2026-12-10/102513807.html"
         }
       ],
       "card": {
-        "category": "科技·芯片",
-        "headline": "黄仁勋年薪1美元，赴国会听证",
-        "what": "12月10日，英伟达披露CEO黄仁勋年薪降至1美元，同日他出席美国国会听证会，议题涉及芯片出口管制。",
-        "question": "显卡和AI服务会更贵还是更便宜？",
+        "category": "科技·AI",
+        "headline": "黄仁勋年薪降到1美元",
+        "what": "英伟达将CEO黄仁勋年薪下调至1美元，其放弃价值上亿美元期权；公司同时面临监管与诉讼压力，涉及对华芯片出口合规。",
+        "question": "这会动摇英伟达的AI地位吗",
         "means": [
-          "高端显卡的价格可能继续坚挺",
-          "国产替代和云算力成本值得留意"
+          "AI算力相关公司股价更易波动",
+          "国内自研芯片的投入会继续加码"
         ],
-        "note": "出口管制细则未定，以官方公告为准。"
+        "note": "薪酬安排多与长期股价绑定，不宜过度解读。"
       }
     },
     {
-      "title": "谷歌企业AI智能体可调用竞品模型",
-      "summary": "12月10日，谷歌宣布其企业级AI智能体平台将支持调用OpenAI与Anthropic的模型，用户可在同一平台编排来自不同厂商的大模型。这意味着企业AI市场正从“模型入口之争”转向“调度层之争”，谷歌选择以开放换取平台黏性。对客户而言，多模型切换可以降低成本、减少对单一供应商的锁定；对OpenAI与Anthropic而言，则获得新的分发渠道，但议价能力可能被平台挤压。云厂商与模型厂商的边界进一步模糊，企业AI采购的定价方式与数据合规框架将随之调整，行业竞争焦点转向上下文与工作流控制权。",
-      "reason": "主流模型跨平台互调，标志企业AI竞争从模型转向调度层，行业格局生变。",
+      "title": "崇太长江隧道贯通",
+      "summary": "崇太长江隧道今日贯通，为沪渝蓉高铁控制性工程，实现高铁过江不减速，设计时速350公里。该隧道为世界级超大直径盾构穿越长江工程，攻克高水压、长距离掘进等技术难题。建成后上海至成都旅行时间将明显压缩，长江经济带沿线城市联系更紧密。这也是中国高铁越江隧道技术的重要突破，为后续跨江跨海通道建设积累工程经验，并带动沿线站点周边开发与区域要素流动。",
+      "reason": "高铁越江不减速的世界级工程突破，兼具技术里程碑与区域联通价值",
       "impact_areas": [
         "科技",
-        "产业"
+        "基础设施",
+        "出行"
       ],
       "impact_level": "重大",
       "sources": [
         {
-          "name": "36氪",
-          "url": "https://www.36kr.com/newsflashes/4105129080227587"
+          "name": "央视网",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1kWHpRZkZjdTJzRm03UUVLVndQa1NOSUJiOURvbE5mQXdnZnY5dllaVlNtMGx3VmtYYmo1d25MQW1McHdFSE1LSkpxay1ROXA3TUNadHRQeGs2b1YyNXUxTlEtY1o1RGxJbWUxYy0xdm9YbnJQaGpqTQ?oc=5"
         }
       ],
       "card": {
-        "category": "科技·大模型",
-        "headline": "谷歌平台能调用竞品大模型了",
-        "what": "12月10日，谷歌宣布企业级AI智能体平台将支持调用OpenAI与Anthropic的模型，可同平台编排。",
-        "question": "企业用AI的成本会降下来吗？",
+        "category": "基建·高铁",
+        "headline": "高铁过江不减速，上海到成都更快",
+        "what": "崇太长江隧道今日贯通，是沪渝蓉高铁控制性工程，设计时速350公里，实现高铁过江不减速，攻克高水压、长距离掘进等难题。",
+        "question": "上海到成都真能快多少",
         "means": [
-          "公司买AI服务的选择更多、更便宜",
-          "被单一供应商绑定的风险在变小"
+          "沿线城市出差和探亲更省时间",
+          "站点周边房价和商业或逐步升温"
         ],
-        "note": "各家定价与数据合规规则仍在调整中。"
+        "note": "具体通车时间与票价尚未公布，以铁路部门为准。"
       }
     },
     {
-      "title": "韩国将建第二座航天中心 主攻可复用火箭",
-      "summary": "12月10日，韩国宣布将建设第二座航天中心，重点发展可重复使用火箭技术，并配套推进发动机试验与发射基础设施建设。此前韩国仅有一座位于高兴的罗老航天中心，发射窗口与试验资源长期受限。新中心将支撑民营航天企业参与低轨星座与商业发射，目标是在全球可复用火箭赛道上缩小与中美的差距。此举也将带动韩国在卫星、新材料与精密制造环节的投资，并可能深化与美日的航天合作，重塑东北亚商业航天的竞争格局。可复用技术能否按期验证，将决定韩国在全球发射市场中的实际份额。",
-      "reason": "韩国加码可复用火箭与第二发射场，商业航天竞争格局与产业链投资受影响。",
+      "title": "能源局谋划新能源一揽子政策",
+      "summary": "国家能源局正谋划出台新能源一揽子政策，工信部则表示将持续加强光伏产能调控。在光伏产业链价格低迷、产能过剩背景下，政策端从供给侧入手压减落后产能，同时通过消纳、电价、储能配套等政策稳定新增装机预期。此举有望缓解光伏制造环节的亏损压力，推动行业从低价竞争转向技术升级，对新能源发电、储能与电网投资形成明确指引，也将影响后续装机节奏与产业链价格中枢。",
+      "reason": "新能源供给侧政策信号明确，直接影响光伏、储能产业链利润与投资节奏",
       "impact_areas": [
-        "科技",
-        "产业"
-      ],
-      "impact_level": "重大",
-      "sources": [
-        {
-          "name": "36氪",
-          "url": "https://www.36kr.com/newsflashes/4105124191454724"
-        }
-      ],
-      "card": {
-        "category": "科技·航天",
-        "headline": "韩国建新航天中心，主攻可复用",
-        "what": "12月10日，韩国宣布建设第二座航天中心，重点发展可重复使用火箭，并配套发动机试验设施。",
-        "question": "商业航天的岗位和投资会变多吗？",
-        "means": [
-          "卫星与发射相关岗位会慢慢增加",
-          "航天产业链的长期竞争在加剧"
-        ],
-        "note": "可复用技术能否按期验证，仍是关键。"
-      }
-    },
-    {
-      "title": "外卖平台取消超时扣款引关注",
-      "summary": "12月10日，人民锐评就外卖平台取消超时扣款发表评论，称此举“增添算法温度”。近期多家平台相继调整配送规则，取消对骑手因超时产生的直接扣款，改为对极端场景的弹性处理与申诉机制。这直接关系到全国数以千万计外卖骑手的收入稳定性与配送安全，也意味着平台以罚款驱动的效率模式面临调整。业内认为，规则改变将推高单均配送成本，平台需在履约时效、用户补贴与骑手收入之间重新平衡，劳动权益保障的相关规则也可能随之完善。骑手端的实际收入变化与平台的成本转嫁方式，将是后续观察重点。",
-      "reason": "涉及数千万骑手收入与平台算法规则，是直接影响就业与消费的民生政策变化。",
-      "impact_areas": [
-        "社会",
         "产业",
-        "劳动就业"
+        "能源",
+        "经济金融"
       ],
       "impact_level": "重大",
       "sources": [
         {
-          "name": "凤凰网",
-          "url": "https://news.ifeng.com/c/8yjUtBf2JIO"
+          "name": "36氪",
+          "url": "https://www.36kr.com/newsflashes/4105901341132546"
         }
       ],
       "card": {
-        "category": "社会·劳动",
-        "headline": "外卖取消超时扣款，骑手收入要变",
-        "what": "12月10日，人民锐评关注外卖平台取消超时扣款，近期多家平台改为弹性处理与申诉机制。",
-        "question": "以后点外卖会更慢、更贵吗？",
+        "category": "产业·光伏",
+        "headline": "光伏要压产能，低价内卷或被刹住",
+        "what": "国家能源局正谋划新能源一揽子政策，工信部表示将持续加强光伏产能调控，从供给侧压减落后产能，并稳定新增装机预期。",
+        "question": "我家装光伏还划算吗",
         "means": [
-          "骑手少被罚，但单均成本可能上升",
-          "配送费和等待时间或将小幅变化"
+          "光伏组件价格可能止跌回升",
+          "储能和电网投资岗位会增多"
         ],
-        "note": "各平台规则不同，骑手收入变化待观察。"
+        "note": "政策尚未正式出台，具体措施以官方文件为准。"
       }
     },
     {
-      "title": "广州鼓励养老信托对接长护险",
-      "summary": "12月10日，广州市发文鼓励发展养老服务信托，明确可与长期护理保险对接，支持信托公司为老年人提供养老资金托管、支付与照护服务安排。这一模式试图解决失能老人照护费用支付链条长、资金监管难的问题，把长护险给付与信托账户打通。对家庭而言，意味着养老资金可以定向用于护理服务、避免被挪用；对养老机构而言，打开了服务支付的新渠道。作为超大城市的试点，其经验可能向全国推广，为养老金融与社保体系衔接提供样本。信托与长护险的账户打通细节、以及受托机构的准入标准，将决定该模式能否规模化复制。",
-      "reason": "养老金融与长护险打通，关系失能老人照护支付，是可直接感知的民生制度创新。",
+      "title": "职工医保家庭共济574亿元",
+      "summary": "国家医保局数据显示，1至11月全国职工医保个人账户省内家庭共济金额达574.78亿元。职工医保个人账户家庭共济政策允许参保人将个人账户资金用于配偶、父母、子女的医疗费用，是盘活沉淀资金、减轻家庭医疗负担的重要举措。共济规模快速扩大，反映政策覆盖面与使用便利度提升，也为后续跨省共济、门诊统筹改革提供实践基础。对普通职工家庭而言，个人账户资金使用效率明显提高。",
+      "reason": "直接关系全国职工家庭医疗支出与个人账户资金使用效率",
       "impact_areas": [
+        "民生",
         "社会",
-        "经济金融",
-        "公共卫生"
+        "医疗"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "央视网",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzTXZXVjhyMW82bzJBb2puVWpHRjgtWmVucXNzbEl0Ym50T1NmLVlBOUxsNUE3Qjk0MmU1S2V2c2E3cmp0N1AtZEk5RkhoZUtkUy13RVQxUmxQVmxqNzVsQjByYUwxQVFzaF9JWkVxYmYzU0ZWRE1vdg?oc=5"
+        }
+      ],
+      "card": {
+        "category": "民生·医保",
+        "headline": "医保账户的钱，可以给家人用了",
+        "what": "国家医保局数据显示，1至11月全国职工医保个人账户省内家庭共济金额达574.78亿元，资金可用于配偶、父母、子女的医疗费用。",
+        "question": "我账户里的钱能给爸妈用吗",
+        "means": [
+          "家人看病可直接刷你的账户余额",
+          "跨省共济和门诊统筹还在推进"
+        ],
+        "note": "各地共济范围和办理流程不同，以当地医保局为准。"
+      }
+    },
+    {
+      "title": "广州推养老服务信托",
+      "summary": "广州市发文鼓励发展养老服务信托，明确可对接长期护理保险，支持信托机构为老年人提供养老资金托管、支付与财产传承服务。这是地方层面探索金融与养老结合的又一举措，旨在缓解家庭养老资金管理压力、规范预付式养老服务风险。若模式成熟，有望向全国推广，对信托业转型和养老金融产品供给形成示范，也为长期护理保险的资金支付与服务体系衔接提供新的落地路径。",
+      "reason": "养老金融与长护险衔接的政策探索，关系家庭养老资金安排与信托业转型",
+      "impact_areas": [
+        "民生",
+        "金融",
+        "养老"
       ],
       "impact_level": "重大",
       "sources": [
@@ -305,18 +300,18 @@
         }
       ],
       "card": {
-        "category": "社会·养老",
-        "headline": "广州试点养老信托，能对接长护险",
-        "what": "12月10日，广州市发文鼓励发展养老服务信托，明确可与长期护理保险对接，用于资金托管与支付。",
-        "question": "我爸妈的护理费能更好报销吗？",
+        "category": "民生·养老",
+        "headline": "广州试点养老信托，钱能托管了",
+        "what": "广州市发文鼓励发展养老服务信托，可对接长期护理保险，支持信托机构为老年人提供养老资金托管、支付与财产传承服务。",
+        "question": "爸妈的养老钱交给谁更稳妥",
         "means": [
-          "养老钱可定向付护理，不易被挪用",
-          "失能照护的支付渠道会逐步变多"
+          "养老预付费跑路风险有望降低",
+          "信托和长护险结合产品会变多"
         ],
-        "note": "账户打通细则与机构准入标准尚未明确。"
+        "note": "该模式仍在试点，是否推广及具体细则待观察。"
       }
     }
   ],
-  "total_fetched": 175,
-  "generated_at": "2026-12-10T07:26:44.033096+08:00"
+  "total_fetched": 198,
+  "generated_at": "2026-12-10T12:26:35.583145+08:00"
 }
