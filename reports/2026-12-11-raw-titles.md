@@ -1,109 +1,149 @@
-# 2026-12-11 原始新闻标题 (234 条)
+# 2026-12-11 原始新闻标题 (246 条)
 
-## 澎湃新闻 (13 条)
+## 澎湃新闻 (20 条)
 - 2027年，或成有记录以来最热年份！ - ThePaper.cn
-- 特朗普：美联储正在扼杀市场 - ThePaper.cn
-- 特朗普签行政令，建立打击暴力犯罪国家协议：对犯下严重暴力罪行未成年按成年人标准刑事诉讼，开除在校或学校活动中实施暴力犯罪的学生等 - ThePaper.cn
-- 提前储水！今晚起临时停水，涉青岛这一区域 - ThePaper.cn
-- 立陶宛部长最新表态：设立“台湾代表处”是非常严重的错误 - ThePaper.cn
+- 只见过6面，花费27万“闪婚”，男子婚后发现妻子经常不回家，说“一定要弄死谁”，才知其已确诊精神分裂症5年 - ThePaper.cn
+- 申通快递：拟使用不超50亿元闲置资金进行投资理财 - ThePaper.cn
+- 今年前10个月上海对共建“一带一路”国家和地区进出口货值1.9万亿元 - ThePaper.cn
+- 一图读懂丨应对常见疾病之便秘 - ThePaper.cn
+- 第三届“云龙子杯”国际青少年艺术展在浦东开幕 - ThePaper.cn
+- 一图读懂丨应对常见疾病之流鼻血 - ThePaper.cn
+- 龙江航空，深夜致歉 - ThePaper.cn
+- 女子称家里恶臭，受异味困扰两个月瘦了十几斤，一查发现楼上住户私改管道，被问还称女子无理取闹；多方回应 - ThePaper.cn
+- 东信和平走出“三连板”！公司：未产生收入 - ThePaper.cn
+- 堆放大量可燃材料，历经12小时才扑灭！宁波一厂房火灾致3人死亡33人受伤 - ThePaper.cn
+- 朱宪龙已任济宁市泗水县委书记 - ThePaper.cn
+- A股重大调整 - ThePaper.cn
+- 女子花11万元打造庭院却撞款墓地，网友戏称有“坟围感” - ThePaper.cn
+- 把甜甜的感谢送给大妈妈 - ThePaper.cn
+- 奖补资金397.49万元！事关仙桃老旧小区电梯改造 - ThePaper.cn
 - 女子花11万元打造庭院却撞款墓地，当事人：越看对比图越觉得瘆得慌，当初找的网红团队，设计费花了3999元；网友戏称很有“坟围感” - ThePaper.cn
-- 女子称家里恶臭，两个月瘦了十几斤，一查发现楼上住户私改管道，被问还称女子无理取闹，多方回应 - ThePaper.cn
-- 央行黄金储备25连增，黄金牛市根基是否被动摇？ - ThePaper.cn
-- 湘潭队“湘超”夺冠点燃湘潭餐饮热 - ThePaper.cn
-- 史上最强厄尔尼诺如何影响我们的钱包 - ThePaper.cn
-- “国补”，明年继续！ - ThePaper.cn
-- 马克龙卸任后计划曝光 - ThePaper.cn
-- 2026年WTT香港总决赛正赛第三比赛日，根据赛程安排，国乒将迎多场对决：王楚钦/孙颖莎对阵巴德拉诺/布鲁娜；王曼昱对阵早田希娜等 - ThePaper.cn
+- 男子扶起翻车老人，反被质问“为何撞我”；得知有行车记录仪后，老人改口称自己记错了；男子：本来是帮忙，反被指撞人，感到寒心 - ThePaper.cn
+- 聆听峥嵘岁月 汲取奋进力量 - ThePaper.cn
+- 公司禁止员工在办公区域喝奶茶，违者罚2000元，其他饮料可饮用；HR称为员工健康考虑，已实行多年 - ThePaper.cn
+
+## 南方周末 (4 条)
+- 48小时，124个普通人，一场机器人造物实验
+- 你说的语言，决定了你爱不爱存钱？|大侦探经济学
+- 清远试水，中考不再分流
+- 中医药正直奔一条新路
 
 ## 凤凰网 (20 条)
-- 视频丨中国“入世”25年 经济总量增长超11倍 - 凤凰网
-- 是日常，还是震撼？澳洲分析师眼中的中国之变 - 凤凰网
-- 习语丨“锐始者必图其终，成功者先计于始” - 凤凰网
-- 百灵投诉 | 上海阑途信息技术有限公司：赔偿损失 - 凤凰网财经
-- 九江：数字引擎驱动产业新跃升（图） - 凤凰网江西
-- 王毅同法国外长巴罗会谈：避免中欧正常合作泛安全化、政治化 - 凤凰网
-- 淄博：雾凇映鲁山 琼枝绽冬颜 - 凤凰网山东
-- 瑞梅铁路（江西段）启动静态验收 预计2027年开通运营 - 凤凰网江西
-- 南昌市人民政府网站全新上线“城市日历” 城市精彩“一屏可览、一键可查” - 凤凰网江西
-- 江西师大附中农大校区正式开工建设 为十二年一贯制公办特色学校 - 凤凰网江西
-- 鄱阳湖都昌站水位10米以下 湖区通江水体面积较去年同期偏大 - 凤凰网江西
-- 新华社消息｜特朗普签署行政令 推动未成年重犯按成年人起诉 - 凤凰视频
-- 一桩悲剧引发广泛共鸣，各界为梁杰财发声，沈逸直指美国社会治安根本问题 - 凤凰视频
-- 《健康一分钟》｜反复便秘怎么办？ - 凤凰视频
-- 月销不到3000台，马自达CX-5还能买？优惠1万多，这4个优势还能打 - 凤凰视频
-- 主厨时代丨高端餐坎凭什么这么贵？ 主厨们把账本摊开了 - 凤凰视频
-- 《健康一分钟》｜年年体检，胃肠镜也要年年做吗？ - 凤凰视频
-- 《健康一分钟》｜便血就是痔疮吗？ - 凤凰视频
-- 王毅在北京同法国外长巴罗会谈 - 凤凰视频
-- 内塔尼亚胡当面狠批新总理艾森科特：我发誓将每日抗争 推翻你们 - 凤凰视频
+- 日本网红小猴子Punch死亡
+- 美候任国会议员：亚裔社区正面临攻击，梁杰财遇害案就是例子
+- 新疆维吾尔自治区政府原党组成员、副主席朱昌杰严重违纪违法被开除党籍
+- 湖北原省长王晓东被“双开”
+- 一公司禁止员工在办公区喝奶茶，违者罚2000元，HR称为员工健康考虑
+- 超4成乘客打到臭车
+- 律师：梁杰财家属眼下可迅速启动两项法律索赔
+- 普京亮核家底警告欧洲不要轻举妄动？专家：释放了谈判善意
+- 专家：以新政府基础脆弱，内塔尼亚胡仍有复出可能
+- 致3死8伤，新总理上台后，以军对加沙地带发动首次袭击
+- 何立峰：健全用好资本市场稳市机制，促进资本市场平稳运行
+- 波司登旗舰店下架、撤掉谷爱凌宣传封面，客服回应
+- 拍屁股回归家庭，冯德莱恩甩手抽身，谁收拾欧洲乱局？
+- 和梁杰财同乡的权威华裔律师：梁家目前没有考虑民事赔偿
+- 家长投诉称女儿学号14号不吉利，教师晚上没回消息遭举报，有老师为自证清白写3万字材料…
+- 美媒：纽约中国厨师遇害案引发全球愤怒
+- 上海国际金融中心建设“十五五”规划发布！全文来了
+- 6国移民系统被曝安全漏洞，多名知名人士信息疑泄露，英政府紧急调查
+- 美媒曝鲁比奥或明年初离职竞选总统
+- 明年房地产领域如何调控？最新解读
 
-## 财新网 (2 条)
-- 财经早知道｜中央经济工作会议：实施扩大内需战略和就业优先战略 - 财新
-- 今日开盘：两市双双低开 沪指跌幅0.99% - 财新
+## 财新网 (19 条)
+- 下周前瞻：美国主办G20峰会；日本央行议息
+- 图集｜数百公斤爆炸物案移交司法委员会 黎真主党扬言“无限期”抗议
+- 瑞银：2027年港股IPO海外及非H股发行人料增多
+- 国际航协启动绿色航空燃料规模化试点 中银航空租赁加入
+- 【市场洞察】银行中期分红加码 红利资金配置生变
+- 财新调查｜信贷修复缓慢叠加企业债发行放缓 11月新增社融或同比少增
+- 兰德报告算清了负债端，却算不清地方债的定价锚
+- 香港警方捣破“隔空刷卡”诈骗团伙 涉款逾1800万港元
+- 《疾风劲草》：我命由天不由我｜影视
+- 马来西亚总理安瓦尔：拒绝美国限制在马企业对华出口芯片
+- 【今日盘面】外围又传利空 算力硬件集体大跌
+- 图集｜艾森科特就任以色列新总理 内塔尼亚胡斥之为“伊斯兰和左翼的阴谋”
+- 习近平将赴美国出席二十国集团领导人峰会
+- 中国男篮大滑坡，谁之过？｜体坛
+- 老人独居，是一种需要改变的生活吗
+- 他乡日久成故乡
+- 李成钢回应中国贸易顺差：“我们想买，他们不卖”
+- 埃森科特出任以色列新总理 前后执政19年的内塔尼亚胡下台
+- 能源内参｜光伏行业深度调整延续 各环节成本亏损仍未修复；国际航协预测2027年航空业利润率低至1.1% 亚太跌至盈利边缘
 
-## 央视网 (5 条)
+## 央视网 (6 条)
 - 邻里相争引血案 - 央视网
 - “良法善治”系列报道 - 央视网
+- 一曲黄梅香四海 - 央视网
+- 星火成炬｜ 万里长空你我同行 - 央视网
 - 寒潮还在持续影响我国多地 未来天气如何发展？ - 央视网
-- 真相来了：网传“无人机打药坑害百姓”是真的吗？ - 央视网
 - 鄂州长江大桥今天通车运营 - 央视网
 
-## BBC (15 条)
-- Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu
+## BBC (20 条)
+- Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on
 - Gadi Eisenkot is Israel's new PM – how could it change the country?
-- Buyer of Princess Diana's $5.8m 'revenge dress' revealed
-- Ukrainian strike on Russian city of Taganrog kills 14, authorities say
-- AI firms want Australia to change copyright laws - artists are crying foul
+- India-Bangladesh water treaty set to expire with no deal in sight
 - 'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef
+- Cyclone lashes Maldives after triggering floods in Sri Lanka
+- Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales
 - Canada has been quietly building its first ever foreign spy service, Carney says
+- Buyer of Princess Diana's $5.8m 'revenge dress' revealed
+- Anthony Albanese reassures Australians after high profile cyber attacks
+- AI firms want Australia to change copyright laws - artists are crying foul
+- Ukrainian strike on Russian city of Taganrog kills 14, authorities say
 - New York City Mayor Mamdani apologised for response to subway attack, community leaders say
 - ChatGPT spots man is having stroke in chat about tech support
-- Gunmen kill teacher and abduct students in Nigeria school raid
-- Looking back at the career of American Pie singer Don McLean
+- Researcher tells BBC why he wanted to expose security flaws in immigration systems
+- The woman erasing tattoos of her ex's name after saying he coerced her into them
+- Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?
 - Watch: BBC inside court as Thomas Markle pleads not guilty
-- Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses
-- How much crime is there on the New York City subway?
-- What can Germany's far-right AfD do with its new power in east?
+- President Trump is now an FBI Special Agent. What does that mean?
+- Looking back at the career of American Pie singer Don McLean
+- Cubans' mental health at breaking point as US blockade bites
 
-## Reuters (16 条)
-- Microsoft issues emergency fix for critical flaw under active attack - Reuters
+## Reuters (20 条)
+- A $6 Indian whisky outsells every Scotch. It's now caught in India-UK tariff dispute - Reuters
 - Israel's new leader offers Trump openings on Gaza, Iran diplomacy - Reuters
-- Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters
+- Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters
 - Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders - Reuters
-- Senate lawmakers shift focus to narrow spending bill as shutdown clock ticks - Reuters
-- US lawmakers blast Nvidia despite new move to fight chip smuggling - Reuters
-- EXCLUSIVE: US Air Force restricts software delivery platform after Chinese code discovery, sources say - Reuters
-- ShinyHunters' FBI hack hit more than 100,000 people, including judges, White House staff, lawmaker says - Reuters
-- US and Canada made no progress in trade talks since last month, says Carney - Reuters
+- Russian general's Ukraine war claims raise eyebrows at home and abroad - Reuters
+- UK probes passport data breach after flaws expose Harry and Meghan records - Reuters
+- Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters
+- Netanyahu may face October 7 reckoning as Eisenkot lines up state probe - Reuters
+- US House backs resolution seeking to end Iran war - Reuters
+- Microsoft issues emergency fix for critical flaw under active attack - Reuters
+- 2026's last act - Reuters
+- 'Grand Theft Auto VI' caps record-breaking run with top Game Awards win - Reuters
+- The challenges awaiting Gadi Eisenkot, Israel's new leader - Reuters
+- Trump says US will extend trade truce with China - Reuters
+- Putin says Russia will strengthen economic and military resilience of Kaliningrad exclave - Reuters
+- Australia PM to meet AI CEOs as cyberattack surge threatens economy - Reuters
 - Israel's Eisenkot ousts Netanyahu, takes power with fragile new government - Reuters
-- Heating bills top Americans' holiday spending worry list, Reuters/Ipsos poll finds - Reuters
-- AI is top challenge for law firms in 2027, new report says​ - Reuters
-- US inflation remains high, but lower gasoline prices offer some relief - Reuters
-- Juventus go top, Bournemouth's perfect run ended by Plzen - Reuters
-- France clears top farm cooperative merger with asset sales - Reuters
-- EXCLUSIVE: India backs down from SIM-binding rule for WhatsApp and others after industry pushback - Reuters
+- What is in the Fed's new bank capital rules? - Reuters
+- US and Canada made no progress in trade talks since last month, says Carney - Reuters
+- Sharp decline in China's oil consumption cements last year as demand peak, think tank says - Reuters
 
 ## NYTimes (20 条)
-- Eisenkot Topples Netanyahu in Landmark Israeli Vote
+- Who Are the Leaders of Germany’s 1st Far-Right State Government Since 1945?
+- The Trump Ally Who Helped Bring MAGA to Latin America
+- Eisenkot Chairs First Cabinet Meeting After Ousting Netanyahu
+- Israel’s Eisenkot Plans a Sharp Course Change. He’ll Need to Work Fast.
+- Xi’s Trump Card: Play Nice With the President and Tune Out Washington
+- Australia Under Siege as Cyberattacks Spread to Banking, Retail and Government
+- Italy’s Meloni Rebuilds Far-Right Ties as Western Europe Drifts Her Way
+- Punch, the Lonely Monkey Who Won Global Fame, Has Died
+- Ursula von der Leyen, Key European Union Leader, Won’t Seek a Third Term
 - Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War
+- Eisenkot Topples Netanyahu in Landmark Israeli Vote
 - Twin Drone Attacks in Colombia Signal Growing Targeting of Cities
 - Canada Will Create Its First Foreign Spy Agency, Carney Says
-- U.K. Bans Travel Visas for Eritreans Over Deportation Dispute
 - Danish Network Coerced the Man It Pranked in TV Show, Inquiry Finds
-- China Secretly Tried U.S. Seismologist Before Trump-Xi Meeting, Wife Says
-- Ginette Kolinka, Prominent French Holocaust Survivor, Dies at 101
-- Navi Pillay, a Nobel Peace Laureate, Condemns U.S. Sanctions on I.C.C.
-- Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO
-- How the U.S. Economic War Broke Iran’s Once-Praised Health System
+- Former Ukraine Army Chief Says the West Is Unready for Peril From Russia
+- Carrier Snails Actively Choose What to Collect, a New Study Suggests
+- Anarchy in the U.K. … and Everywhere Else
+- India and Britain Are in a Standoff Over Scotch. Here’s a Taste.
 - Congressional Democrats greet the new Israeli government with measured hope, and silence.
 - Eisenkot hopes to heal Israel. His opponents seem bent on sowing division.
-- Palestinians React to New Israeli Government and Netanyahu’s Ouster
-- Thomas Markle Sr. Pleads Not Guilty in Child Sex Abuse Material Case
-- Itamar Ben-Gvir pulled Israel to the far right. He’s out, but his influence lingers.
-- Ursula von der Leyen, Key European Union Leader, Won’t Seek a Third Term
-- Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister
-- Netanyahu Is No Longer Israel’s Leader. His Campaign to Return Has Already Started.
-- Here are some of the challenges Eisenkot’s minority government will face.
 
 ## CNN (6 条)
 - 0% intro APR until 2024 is 100% insane
@@ -114,160 +154,130 @@
 - Want Cash Out of Your Home? Here Are Your Best Options
 
 ## 微博热搜 (20 条)
-- 希尔顿千金嫌保姆点54美元龙虾
-- 中央定调生育政策
-- 明年经济工作这些内容与你我有关
-- 始祖鸟回应情侣购物被销售夸儿子真帅
-- 双人成行2
-- TGA获奖汇总
+- 王晓东被双开
+- B站因电诈问题被约谈
+- 数读中央经济工作会议
+- 浙江大姐在巴基斯坦18年每天后悔
+- 英伟达芯片改售为租
+- 镇政府4小时还清4年欠债太荒诞
 - 全线控三激光全新智己LS9开售
-- 爱吃苹果糖的人天塌了
-- 青稚主动和suk换位置
-- 厉娜承认指控许飞仅凭猜测
-- 喜人奇妙夜3
-- 李佳琦回应有双胞胎
-- 张昊玥 虞书欣
-- 山姆称闲鱼150元会员进不去不负责
-- TGA
-- 为何王一博綦美合传闻反复发酵
-- 影之刃零获TGA最佳动作游戏
-- 内塔尼亚胡直接离场
-- 陆毅女儿央视采访落落大方
-- 甲亢哥跳远跳3米还是不敌机器人
+- 九尾官宣加入DRGTCG
+- 云初令
+- DYG官宣钟意加入
+- 谷江山下沉市场口碑
+- 波司登下架谷爱凌宣传封面
+- 谷江山转发区
+- 互扇事件老师担心舆论影响学生前途
+- 千万美元捐款不属于梁杰财遗产
+- 中央定调股市和楼市
+- 装修师傅你睡了吗我睡不着
+- 王菲谢霆锋香港返京
+- 张杰跨年座位图
+- 梁杰财表弟称愿意抚养表哥儿子
 
-## 知乎热榜 (20 条)
-- 为什么 12306 不买 https 证书？
-- 有没有一种可能，现在的大语言模型已经发展得接近极限了？
-- 大连一公交雪天打滑，司机指挥全车人一起蹦让车往前出溜，为什么这样会有用？除了全车蹦迪还有其它好办法吗？
-- 瞎扯 · 如何正确地吐槽
-- 有哪些美食是在传播过程中因为当地人「误解」了最初做法，反而创造出了更受欢迎的本土版本？
-- 你有没有想过自己开发一个有趣的、实用的程序？
-- 俄罗斯沙皇的一天是怎样度过的？
-- 瞎扯 · 如何正确地吐槽
-- 为什么电影《奥本海默》中的科学家形象，不像现实中的理工科学生，反而像文科生？
-- 为啥电风扇里不用轴承？
-- 为什么说印度的国家公务员能力测试 (CSAT) 是全世界最难的考试？
-- 瞎扯 · 如何正确地吐槽
-- 中国二三线城市寺庙里的僧侣靠什么维持生活？
-- 我国有哪些「反向入侵」到其他国家的本土物种？
-- 瞎扯 · 如何正确地吐槽
-- 自然界中为什么没有带咸味的可食用植物？
-- 海南省有哪些冷知识？
-- 古代没有各种科技与狠活，食物真的都是纯天然的吗？
-- 山东威海发现加拿大飞来的干饭雪雁，威海不是号称雪窝子吗？为啥候鸟会选择在这过冬？
-- 为什么波特曼的中庭式酒店建筑被淘汰了？
+## 知乎热榜 (7 条)
+- 2026年度失望专辑 - 知乎专栏
+- openJiuwen首发多模型自适应编排MoA：降本超八成，效果逼近旗舰，沉淀经验还能持续提分 - 知乎专栏
+- 外媒：DeepSeek将2月提交IPO申请，估值1.6万亿 - 知乎专栏
+- 聊透 AI4S 与世界模型，12.23 杭州招募 200 位同频伙伴｜知乎盐沙龙 - 知乎专栏
+- 如何评价综艺《喜人奇妙夜 3》第一期（上）？ - 知乎
+- Forge v2 个人解读 - 知乎专栏
+- Agent能在自己搭建的仿真世界里，练出真机可用的策略吗？伯克利、英伟达等提出Real2Worlds2Real - 知乎专栏
 
 ## B站热门 (20 条)
-- 《崩坏：星穹铁道》TGA参展视频：「两片星空，一场邂逅」
-- 《鸣潮》TGA2026宣传视频 | 隧铠充能已完毕
-- 《明日方舟：终末地》TGA2026宣传PV
+- 《无礼治无理》1-4合集【AI月月抢位赛】
+- 异种危机，死亡潜伏 |《穿越火线：潜伏》 TGA 宣传视频
+- 尸潮将至｜《喋血复仇2》首曝PV
 - 【纪录片】人生一串 第四季 06 相契相忘
 - 【独家】《镇魂街 第五季》第1集 王国行动【12月国创】
 - “如果不帮 他妈妈会很难过吧”
+- 《崩坏：星穹铁道》TGA参展视频：「两片星空，一场邂逅」
 - 《白银之城》TGA 2026宣传PV | 踏火而行
-- 是海，在奏响余音——S2赛季「鸣海拾音」现已开启
-- 零门槛看懂《复联5》！两万字讲透《复联4》后33部影视剧！进影院前必看！
-- 我剪了个指甲，我家猫以为我的爪子被咬掉了
-- 《无礼治无理》1-4合集【AI月月抢位赛】
-- “台独的胆子他们没有，借台独的名义敛财，他们的胆子大大滴”【何以当归2Reaction】
-- 《异环》1.6版本PV丨绯愿的终幕曲
 - 还原我车祸昏迷后做的梦
-- 【萌黄一槽】旗木卡卡西·宇智波带土[神威连结]全技能爆料！神威空间接力选手上线！
+- 【25分钟速通四六级】听读写译⚡️抢分焚决⚡️
+- 【考前一晚速通四六级】蒙题技巧、抢分秘诀
+- 围捕赵氏姐弟
+- 零门槛看懂《复联5》！两万字讲透《复联4》后33部影视剧！进影院前必看！
 - 【oc/手书】【譬如我】生日作
-- 只因上班接电话，就掉了脑袋？13条上班致命规则，不遵守就得死！年度黑马泰恐《午夜规则》下
-- 挪威帝王蟹泛滥！全家跨国捕捞装满整艘船太震撼！八公斤超豪华中式帝王蟹宴让芬兰家人惊呼疯狂！眼花缭乱炫到迷糊！
-- 我实力这么强了吗现在
+- 《绝区零》绳网热门丨发牌888
+- 《 结 婚 》
 - 我的世界！受到伤害背包就会封禁空间？？！
+- 在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】
+- 「开机测试」PV定档！12月18日开拍！ ʕ•ᴥ•ʔ
+- 什么？宗门师兄师姐为守护小师妹，全国各地飞来开启最强形态
 
 ## 抖音热搜 (20 条)
-- 影之刃零获TGA最佳动作游戏
-- 残阵活塞大胜76人
-- 2026何以中国理想都城
-- 天津迎来了真正的宣发期
-- 发改委宣布油价本次不作调整
-- 新疆三文鱼这回鲜到眼前了
-- 内塔尼亚胡下台意味着什么
-- 用非遗好物接住新年好运
-- 冬天一起去汤泉咕嘟咕嘟
-- 考文垂入驻抖音太接地气了
-- 复仇者联盟5上海见面会
-- 2026TGA年度游戏颁奖典礼
-- 特朗普签行政令严管少年暴徒
+- 习近平将赴美出席G20峰会
 - 第十六届中国航展
-- 以色列新一届政府成立
-- 龙龙历险记遇到女版龙龙了
-- 抱着我什么话也别说
-- 被此刻的生活这一帧戳痛
-- 云初令背后玩脑筋进行曲
-- 美术生先过这关调色挑战
+- 中央经济工作会议的四个答案
+- 内塔尼亚胡下台意味着什么
+- DYG官宣钟意加入
+- 勇士142:117大胜掘金
+- 影之刃零获TGA最佳动作游戏
+- AG对阵VIT
+- 在阿勒泰这样玩雪才有意思
+- 天津迎来了真正的宣发期
+- 王楚钦孙颖莎晋级混双决赛
+- 特朗普签行政令严管少年暴徒
+- 抖王杯S3投票开启
+- 双人成行2首支预告公布
+- 王婆说媒现场来了位戏腔才女
+- 王曼昱不敌早田希娜
+- 火箭127:113快船
+- 喜人奇妙夜3今日开播
+- 唐尼回应歧视亚裔争议
+- 乔治后撤三分绝杀湖人
 
-## 豆瓣讨论 (1 条)
-- 谷爱凌根本没在斯坦福毕业（实锤） - Douban
-
-## 丁香园 (1 条)
+## 丁香园 (7 条)
+- 成都最高温将跌至个位数！这种病死亡率飙升，这些 “要命操作” 你天天做 - 丁香园
+- 打造特色学科，树立行业标杆｜上海天佑医院入选《华东社会办医高质量发展实践》 - 丁香园
 - 【明医健康说】孩子流感，出现这些信号立即就医！ - 丁香园
+- 协同共建·创新领航丨复星健康 CAR-T 中心揭牌，共筑国际细胞免疫诊疗新生态 - 丁香园
+- 抗炎后三维薄扫 CT 区分炎症与增生结节 判断风险 - 丁香园
+- 郑州爱尔眼科医院 - 丁香园
+- 从区域实践走向国际对话，以循证医学护航高清视界|辽宁爱尔方学军教授携团队出席第六届爱尔眼科EVO ICL 国际论坛 - 丁香园
 
 ## 雪球热帖 (20 条)
+- 造假被罚千万，林州重机索赔持续征集 - 新浪财经
+- *ST美丽披露整改报告，仍处监管立案调查 - 新浪财经
 - 心泰医疗完成收购上海民为生物54.2384%股权 - 新浪财经
-- 汇丰晋信旗下6只亚洲多元资产基金披露12月9日单位净值 - 新浪财经
-- 现货白银纽约尾盘跌近8%，亚洲早盘低于43美元 - 新浪财经
-- 汇丰亚洲高入息债券基金2026-12-09基金净值公告 - 新浪财经
-- 12月10日恒生ETF华夏（513660）份额减少200.00万份，最新份额16.54亿份，最新规模22.02亿元 - 新浪财经
-- 央企创新ETF博时（515900）开盘涨0.31%，重仓股海康威视跌0.82%，国电南瑞涨0.32% - 新浪财经
-- 12月10日医药ETF广发（159938）份额减少250.00万份，最新份额67.00亿份，最新规模42.48亿元 - 新浪财经
-- 12月10日消费电子ETF华夏（159732）份额增加500.00万份，最新份额19.31亿份，最新规模18.89亿元 - 新浪财经
-- 12月10日中证A500ETF泰康（560510）份额减少1200.00万份，最新份额26.27亿份，最新规模26.44亿元 - 新浪财经
-- 12月10日房地产ETF南方（512200）份额增加1.90亿份，最新份额32.99亿份，最新规模35.95亿元 - 新浪财经
-- 12月10日创业板50ETF嘉实（159373）份额减少200.00万份，最新份额3.12亿份，最新规模3.47亿元 - 新浪财经
-- 漂亮50ETF华泰柏瑞（561500）开盘跌0.15%，重仓股宁德时代跌1.64%，招商银行涨0.42% - 新浪财经
-- 智能汽车ETF富国（515250）跌2.14%，半日成交额1349.36万元 - 新浪财经
-- 红利低波100ETF嘉实（159083）涨0.76%，半日成交额311.94万元 - 新浪财经
-- A500ETF鹏华（512020）跌1.44%，半日成交额3669.39万元 - 新浪财经
-- 湖北ETF博时（159743）跌2.22%，半日成交额94.46万元 - 新浪财经
-- 12月10日科创芯片设计ETF易方达（589030）份额增加2400.00万份，最新份额10.18亿份，最新规模8.75亿元 - 新浪财经
-- 12月10日创新药ETF东财（159622）份额减少1800.00万份，最新份额8.21亿份，最新规模9.44亿元 - 新浪财经
-- 通信ETF嘉实（159695）跌3.30%，半日成交额1590.98万元 - 新浪财经
-- 红利质量ETF富国（560250）跌0.84%，半日成交额353.66万元 - 新浪财经
+- Global X黄金备兑认购期权主动型ETF：宣派每单位1.1港元普通股息 - 新浪财经
+- 最近访问债券 - 新浪网
+- 紫金矿业：回购50万股A股 新增370万股行权股份 - 新浪财经
+- 利好来了！明年两类养老金要适当上调！ - 新浪财经
+- 华夏上证科创板芯片ETF成立：1828户认购2.24亿，户均12.26万份 - 新浪财经
+- 上海递商信息科技有限公司（沪ICP备19044708号）被列入上海通信管理局空壳网站名单 - 新浪财经
+- 20cm顶起来摔！ - 新浪财经
+- 科大讯飞股价连续3天下跌累计跌幅3.94%，平安基金旗下1只基金持3.18万股，浮亏损失4.58万元 - 新浪财经
+- 赣能股份股价连续5天上涨累计涨幅6.96%，华宝基金旗下1只基金持219.56万股，浮盈赚取125.15万元 - 新浪财经
+- 德福科技股价涨3.16%，中银证券旗下1只基金重仓，持有2.54万股浮盈赚取4.57万元 - 新浪财经
+- 港股通互联网ETF兴业（520790）涨0.00%，成交额433.87万元 - 新浪财经
+- 达嘉维康股价涨3.04%，诺安基金旗下1只基金位居十大流通股东，持有178.38万股浮盈赚取42.81万元 - 新浪财经
+- 芯联集成股价跌3%，宏利基金旗下1只基金重仓，持有23.98万股浮亏损失5.04万元 - 新浪财经
+- 生物股份股价涨3.04%，汇添富基金旗下1只基金重仓，持有94.64万股浮盈赚取35.02万元 - 新浪财经
+- 中远海控股价连续4天下跌累计跌幅4.02%，兴证资管旗下1只基金持3.59万股，浮亏损失2.62万元 - 新浪财经
+- 德福科技股价涨3.16%，永赢基金旗下2只基金重仓，合计持有54.73万股浮盈赚取98.51万元 - 新浪财经
+- 浙能电力股价涨3.01%，鹏华基金旗下1只基金重仓，持有11.58万股浮盈赚取1.85万元 - 新浪财经
 
-## 36氪 (1 条)
+## 36氪 (5 条)
 - 36Kr 直播 - 36kr.com
+- 36氪出海中东｜中卡经贸合作对话多哈举办 聚焦汽车科技物流金融行业新机遇 - 36Kr
+- 表面正常帮你写代码 后台顺手偷走API key 藏在图片里的暗门来了_精彩视频为您呈现 - 36氪
+- 第七届生物制造产业大会深圳启幕 国家生物制造产业创新中心正式全面运营 - 36Kr
+- 苹果推出托管式分期购iPhone机制 逾期未还款手机将自动锁定功能受限 - 36Kr
 
-## 虎嗅 (20 条)
-- 阿莫迪当选“时代”唯一年度人物
-- 我叫墨索里尼，但我只想好好踢球
-- 红海内卷之下，商业航天还要不要星辰大海？
-- DroidDeck：手机玩3A 的时代，终于到来
-- 鱼油一瓶贵了100元，厄尔尼诺把小鱼怎么了？
-- 科研实验室里的机器人学徒
-- 撕下“暴发户”标签，皮草爆改显贵利器？
-- 华熙生物：C端向左，B端向右
-- 最高立减近500元，银行年末抢个人养老金缴存，养老基金业绩分化加剧
-- 潘通（Pantone）：一家卖色卡的公司，如何成为全球色彩标准制定者？
-- 英伟达：财报没雷，治理才是大问题？
-- 机器人玩命变得静悄悄
-- 沦为“坑老”帮凶，顺丰太让人失望了
-- 创业两周年记
-- 与中国药企合作被限制？美国制药巨头先急了
-- 美国VC们，准备抄底AI了
-- 中国Personal Agent困境探索：我们需要全能助手吗
-- 为什么不投AI应用
-- Dario Amodei，一个不该代表这个时代的年度人物
-- 对抗遗忘：当大屠杀被拍成电影
+## 虎嗅 (9 条)
+- 李笛披露小冰CEO罢免争议：称因推动贪腐调查被免，小冰回应证据不足 - 虎嗅网
+- 机器人足部静音需求升温：研究验证脚步声影响共处意愿，整机厂将静音足垫纳入量产配置 - 虎嗅网
+- 美国初创电池企业借俄乌无人机订单切入国防供应链 - 虎嗅网
+- 英伟达和黄仁勋的风雨沉浮30年 - 虎嗅网
+- 宇树的王： 王兴兴的逆袭之路 - 虎嗅网
+- 政治局会议对明年经济和资本市场有哪些期待？ - 虎嗅网
+- GTA6正在经历游戏史上最疯狂的一次“民间移植” - 虎嗅网
+- 摩根士丹利如何看待2027年的中国经济和资本市场？ - 虎嗅网
+- P=NP，世上最难的数学题，还能在AI手下坚持多久？ - 虎嗅网
 
-## 少数派 (2 条)
+## 少数派 (3 条)
+- Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案
 - AI 时代，孩子还需要培养阅读能力吗？
 - 派早报：小米推出多款新品等
-
-## GitHub Trending (12 条)
-- langbot-app/LangBot
-- magnitudedev/magnitude
-- mksglu/context-mode
-- forcedotcom/sf-skills
-- NousResearch/hermes-agent
-- hindsightai/hindsight
-- XiaomingX/ai-money-maker-handbook
-- zed-industries/gpui
-- koala73/worldmonitor
-- MiniMax-AI/minimax-code
-- elastic/elasticsearch
-- PurpleDoubleD/locally-uncensored
