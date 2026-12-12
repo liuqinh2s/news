@@ -2,22 +2,59 @@
   "date": "2026-12-12",
   "news": [
     {
-      "title": "俄乌宣布节假日停火",
-      "summary": "美国总统特朗普与俄罗斯总统普京宣布在乌克兰战场实施节假日停火，覆盖圣诞节与新年期间，乌克兰与俄罗斯双方均释放支持信号。停火若落实，将是自冲突全面升级以来首次覆盖主要节日的停火安排，直接影响前线平民疏散、人道走廊开放与冬季能源设施安全。但停火基础仍显脆弱：同期乌方谴责俄军对一辆客车的袭击造成至少29人死亡，基辅还发生首次汽车炸弹袭击，乌军高层成为目标。深层看，此次停火被视为华盛顿推动的阶段性降级尝试，若能在新年窗口维持，可能为后续谈判创造条件，但双方在领土与安全保证上的根本分歧未解，停火可持续性存疑。",
-      "reason": "多源密集报道、特朗普与普京都直接介入的俄乌停火，是当日最具破圈性的全球地缘事件，且停火脆弱性牵动后续谈判走向。",
+      "title": "塞尔维亚军工厂爆炸致数百伤亡",
+      "summary": "12月12日，塞尔维亚首都贝尔格莱德郊区一处国防炸药厂发生剧烈爆炸，当地官员称威力“异常强大”。路透社报道，爆炸造成人员死亡、约700人受伤，周边道路一度封锁，伤亡人数可能进一步上升。事发后塞尔维亚宣布暂停所有总统选举竞选活动。这是该地近20年来第二次发生重大爆炸。深层意义：爆炸冲击塞尔维亚军工产业与地区安全，并叠加正在进行的总统选举，可能改变政治议程，对欧洲防务供应链和巴尔干地缘稳定构成扰动。",
+      "reason": "国防工厂爆炸致数百人伤亡并暂停总统选举，多源跨语言密集报道，冲击欧洲防务与巴尔干地缘。",
       "impact_areas": [
         "地缘",
-        "政治"
+        "政治",
+        "产业"
       ],
       "impact_level": "现象级",
       "sources": [
         {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ3lDZ3EybG4zT2g0NEFVWmlqdkQ0YjVfY0swOGxyQ3Y5ZTVaZndwbXdHQy1aQ1VURlNZOFVPdnVJblJsQTBpczlIY2dPVGpwUktwc05UcFB1NXJLRkItWnozbVNpc2FudGRWaUZKYWlza2I4X0ptdV9EZHZfUEswbVpxa2Zkblg1RWUtYWlTTktYdnlRWGotd2VzZks?oc=5"
         },
+        {
+          "name": "NYTimes",
+          "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion"
+        },
+        {
+          "name": "凤凰网",
+          "url": "https://news.ifeng.com/c/8ynfsjBFL10"
+        }
+      ],
+      "card": {
+        "category": "地缘·安全",
+        "headline": "塞尔维亚炸药厂爆炸，数百人受伤",
+        "what": "12月12日，塞尔维亚贝尔格莱德郊区一处国防炸药厂发生剧烈爆炸，造成人员死亡、约700人受伤，周边道路一度封锁。",
+        "question": "欧洲的军火供应会紧张吗？",
+        "means": [
+          "去巴尔干出差旅游，行程可能受影响",
+          "欧洲防务供应链短期或出现紧张"
+        ],
+        "note": "伤亡数字仍在更新，以官方通报为准，暂勿前往事发周边。"
+      }
+    },
+    {
+      "title": "俄乌同意新年圣诞停火",
+      "summary": "12月12日，美国总统特朗普与俄罗斯总统普京共同推动乌克兰战争在圣诞节与新年期间停火，乌克兰与俄罗斯方面相继释放支持信号。此前基辅发生首起汽车炸弹袭击，造成乌军高层死亡，令首都紧张。停火为临时性节日安排，领土与安全保障等核心分歧仍未解决。深层意义：若停火落实，将是俄乌冲突爆发以来首次大规模节日停火，对全球能源、粮食价格及欧洲安全格局具短期缓和意义，但可持续性存疑。",
+      "reason": "俄乌在美方推动下同意节日停火，为冲突以来首次大规模停火，牵动全球能源、粮食与欧洲安全。",
+      "impact_areas": [
+        "地缘",
+        "政治",
+        "经济金融"
+      ],
+      "impact_level": "重大",
+      "sources": [
         {
           "name": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTlhTQXZtbFdmcWV3R3EzbzV6ZjBxWFNxbVpzd29aUTRBSU9wcGJ5ZmFjSzkwSEgxOGR0QWFlX2xXR01sektvVjEtVmJaVWl4SWtYcEpPXzNtdTRURS16Nng4akNHWEM1UXJ5YjV3bWJtRkZzRXR0dmhhRjZKcDNMdWdDMWotVGlkN2ZWQ25ES3lrWnNGemhqZVM0UURDOVNTQjZtSw?oc=5"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "NYTimes",
@@ -25,185 +62,83 @@
         }
       ],
       "card": {
-        "category": "地缘·冲突",
-        "headline": "俄乌节假日停火，谈判窗口初现",
-        "what": "特朗普与普京宣布在乌克兰战场实施节假日停火，覆盖圣诞节与新年。若落实，将是冲突升级以来首次覆盖主要节日的停火安排。",
+        "category": "地缘·能源",
+        "headline": "俄乌同意节日停火，油价或松动",
+        "what": "12月12日，在美方推动下，俄乌同意在圣诞节与新年期间停火，双方相继释放支持信号，但领土等核心分歧仍未解决。",
         "question": "油价和机票会跟着降吗？",
         "means": [
-          "欧洲线机票与天然气价格或先降温",
-          "停火若破裂，能源与粮价还会再波动"
+          "加油和机票价格短期可能松一点",
+          "节日停火不等于终局，波动还会来"
         ],
-        "note": "停火基础脆弱，能否维持到新年以后仍待观察。"
+        "note": "停火为临时安排，能否延续需看后续谈判。"
       }
     },
     {
-      "title": "美参院通过拨款法案避停摆",
-      "summary": "美国参议院通过一项短期拨款法案，以避免联邦政府在节日季陷入停摆，法案已送交总统特朗普签署。此前两党在预算规模与部分支出项目上持续僵持，市场对政府关门的担忧升温。该法案为联邦机构提供阶段性运转资金，暂时消除了政府停摆对公共服务、联邦雇员薪资发放及经济数据发布的直接冲击。深层意义在于，这仅是权宜之计，核心预算分歧被推迟至下一轮谈判，若两党未能在新期限前达成全年拨款协议，明年年初仍存在再度关门风险。对金融市场而言，短期违约与停摆尾部风险下降，但财政不确定性与赤字扩张的中期压力未消。",
-      "reason": "两党僵持下的政府停摆风险直接牵动联邦运转与市场情绪，参院通过拨款法案是当日美国政治经济的关键进展。",
+      "title": "美参院通过拨款避免政府停摆",
+      "summary": "12月12日，美国参议院通过临时拨款法案，以避免联邦政府在新财年资金耗尽后关门。法案仍需众议院通过并由总统签署生效，否则部分联邦机构将面临停摆风险。深层意义：政府停摆风险扰动美国财政与经济数据发布节奏，影响市场对美联储政策路径的预期；临近年底的财政博弈反映两党在预算与债务问题上的持续对立，对全球风险资产情绪形成扰动。",
+      "reason": "美参院通过临时拨款法案避免联邦政府停摆，直接影响美国财政、经济数据发布与全球市场情绪。",
       "impact_areas": [
-        "政治",
-        "经济金融"
+        "经济金融",
+        "政治"
       ],
       "impact_level": "重大",
       "sources": [
         {
           "name": "BBC",
           "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5"
         }
       ],
       "card": {
-        "category": "政治·财政",
-        "headline": "美参院通过拨款，政府暂避停摆",
-        "what": "美国参议院通过一项短期拨款法案，避免联邦政府在节日季停摆，法案已送交总统特朗普签署。",
-        "question": "政府关门会影响到我吗？",
+        "category": "经济·财政",
+        "headline": "美参院通过拨款，政府暂不关门",
+        "what": "12月12日，美国参议院通过临时拨款法案，避免联邦政府资金耗尽后关门，法案还需众议院通过并签署生效。",
+        "question": "美国政府关门会打乱我的基金吗？",
         "means": [
-          "联邦雇员薪资与经济数据发布不受扰",
-          "美国市场波动会传导到A股情绪"
+          "美元和美股波动会传到A股账户",
+          "美国部分经济数据可能延迟发布"
         ],
-        "note": "这只是临时拨款，核心预算分歧已推到下一轮谈判。"
+        "note": "法案仍待众议院表决，最终以官方公告为准。"
       }
     },
     {
-      "title": "医保系列新政集中落地",
-      "summary": "多项医保新政集中发布：《医疗保障法》将于2027年1月1日起施行，标志医保制度法治化提速；2027年居民医保个人缴费标准同步公布，2025至2026年全国基本医保参保人数连续两年增长；2027年新增107种药品纳入医保报销范围；职工医保个人账户有望用于购买商业保险产品；未来5年将逐步实现集采药品“定额报销”。这一揽子政策同时触及缴费、报销范围、个账使用与药品支付方式。直接影响参保人的缴费负担与用药可及性，尤其新增药品与个账买商保扩大了保障边界。深层看，集采药定额报销规则调整将重塑药品支付与医院用药行为，对医药产业链定价与创新药回报预期产生中长期影响。",
-      "reason": "覆盖缴费标准、药品报销、个账使用的一揽子医保新政同日落地，直接关系参保人缴费与用药负担，属高权重民生政策。",
+      "title": "内塔尼亚胡时代落幕",
+      "summary": "12月12日，以色列新政府组建完成，总理内塔尼亚胡誓言对抗新政府，称这可能是其“最后一战”。据财新报道，内塔尼亚胡时代走向终结，以色列政治格局面临重组，新政府承诺恢复遏制定居者暴力的关键工具。同时，内塔尼亚胡盟友、以色列驻美大使将辞职。深层意义：以色列领导层更替将影响加沙战事走向、美以关系及中东地缘平衡，对地区停火谈判和能源市场具重要影响。",
+      "reason": "以色列新政府组建、内塔尼亚胡时代终结，将重塑美以关系与中东停火谈判格局，地缘影响深远。",
       "impact_areas": [
-        "民生",
-        "健康",
-        "经济金融"
+        "地缘",
+        "政治"
       ],
       "impact_level": "重大",
       "sources": [
         {
-          "name": "36氪",
-          "url": "https://www.36kr.com/newsflashes/4108643516810756"
+          "name": "NYTimes",
+          "url": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html"
         },
         {
-          "name": "36氪",
-          "url": "https://www.36kr.com/newsflashes/4108600948884996"
-        },
-        {
-          "name": "36氪",
-          "url": "https://www.36kr.com/newsflashes/4108599059236613"
-        },
-        {
-          "name": "36氪",
-          "url": "https://www.36kr.com/newsflashes/4108600110892805"
-        },
-        {
-          "name": "36氪",
-          "url": "https://www.36kr.com/newsflashes/4108602089867010"
+          "name": "财新网",
+          "url": "https://database.caixin.com/2026-12-12/102514602.html"
         },
         {
           "name": "凤凰网",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBYWGZOOGptRE83eDZpTlN2ZTB0M1piUF9lMU43czNNOHI5a3hCdDFsWXIzajBJbnF1WkhqZ25Pc20ySXQyWnhDRA?oc=5"
+          "url": "https://news.ifeng.com/c/8ynbTSc2LGp"
         }
       ],
       "card": {
-        "category": "民生·医保",
-        "headline": "医保新政落地，缴费报销都有变化",
-        "what": "《医疗保障法》2027年1月1日起施行，2027年居民医保个人缴费标准公布，新增107种药品纳入报销。",
-        "question": "我明年医保要多交多少钱？",
+        "category": "地缘·中东",
+        "headline": "以色列政府更替，停火谈判或生变",
+        "what": "12月12日，以色列新政府组建完成，内塔尼亚胡称这可能是最后一战，其盟友、驻美大使将辞职。",
+        "question": "中东停火还有希望吗？",
         "means": [
-          "新增百余种药品可报销，自付变少",
-          "个人账户能买商业保险，用处更多"
+          "油价和航运的风险溢价可能反复",
+          "赴中东出差旅游要留意安全提醒"
         ],
-        "note": "集采药定额报销细则尚未明确，以官方发布为准。"
+        "note": "新政府政策细则未明，加沙走向仍需观察。"
       }
     },
     {
-      "title": "华为营收有望首破万亿",
-      "summary": "华为今年营收有望首次突破万亿元大关，其昇腾AI芯片累计发货量已超过百万。这意味着在外部限制持续的情况下，华为营收规模重返并超过历史高位区间，昇腾系列已成为国产AI算力的重要供给来源。直接影响在于国产算力生态的供给能力提升，为国内大模型训练与推理提供替代方案。深层看，营收破万亿与昇腾放量将强化华为在AI基础设施、通信与企业市场的产业话语权，并带动国产供应链需求，但同时也使其继续处于外部技术管制与地缘博弈的焦点位置，后续供应链安全仍是关键变量。",
-      "reason": "华为营收首破万亿、昇腾发货超百万，是国产科技与AI算力供给的标志性数据，产业影响深远。",
-      "impact_areas": [
-        "科技",
-        "产业"
-      ],
-      "impact_level": "重大",
-      "sources": [
-        {
-          "name": "36氪",
-          "url": "https://www.36kr.com/newsflashes/4108605897131521"
-        }
-      ],
-      "card": {
-        "category": "科技·产业",
-        "headline": "华为营收将破万亿，昇腾芯片放量",
-        "what": "华为今年营收有望首次突破万亿元，昇腾AI芯片累计发货量已超过百万。",
-        "question": "国产AI算力会更便宜好用吗？",
-        "means": [
-          "国产大模型训练成本有望下降",
-          "相关芯片与服务器岗位需求增加"
-        ],
-        "note": "外部技术管制仍在，供应链安全是关键变量。"
-      }
-    },
-    {
-      "title": "Anthropic上调AI灾难风险",
-      "summary": "AI公司Anthropic上调对灾难性AI风险的评估等级，其CEO公开批评部分科技领袖对风险的低估态度。此举发生在AI能力快速迭代、全球金融与安全机构加紧应对的背景下。同期，Anthropic即将纳入罗素系列指数，预计带来约25亿美元被动买盘，承销行下周将发布研报，市场看涨情绪面临检验。直接影响在于头部AI公司主动抬高安全风险口径，可能推动监管与行业自律标准趋严。深层看，AI安全评估升级与资本化进程同步推进，反映行业在“加速商用”与“风险管控”之间的张力，对AI治理规则与金融稳定议题均有指引意义。",
-      "reason": "头部AI公司上调灾难性风险评级并牵动指数纳入与被动资金，兼具AI安全治理与资本市场双重信号。",
-      "impact_areas": [
-        "科技",
-        "经济金融"
-      ],
-      "impact_level": "重大",
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5"
-        },
-        {
-          "name": "36氪",
-          "url": "https://www.36kr.com/newsflashes/4108610059175685"
-        }
-      ],
-      "card": {
-        "category": "科技·AI",
-        "headline": "头部AI公司上调灾难风险等级",
-        "what": "AI公司Anthropic上调对灾难性AI风险的评估等级，其CEO公开批评部分科技领袖低估风险。",
-        "question": "AI越强，我的工作还稳吗？",
-        "means": [
-          "AI监管趋严，合规岗位先吃香",
-          "相关指数基金或有被动资金流入"
-        ],
-        "note": "风险评级来自公司自评，监管细则仍待落地。"
-      }
-    },
-    {
-      "title": "OpenAI拟2027年初IPO",
-      "summary": "据报道，OpenAI计划最早于2027年初启动IPO，这将是全球AI产业最具标志性的上市动作之一。若按计划推进，头部大模型公司的估值将被公开市场重新定价，为整个AI行业的融资与估值体系提供锚点。直接影响在于，上市将迫使OpenAI在盈利路径、算力开支与治理结构上更加透明，也可能加剧与Anthropic等竞争对手在资本市场上的争夺。深层看，AI头部企业密集推进资本化，意味着行业从“烧钱扩张”向“接受公开市场审视”过渡，对科技股估值结构、一级市场退出通道及AI投资周期均有重要指引，但计划仍存变数。",
-      "reason": "OpenAI拟2027年初IPO是AI龙头资本化的标志性事件，将对行业估值体系与融资路径产生深远影响。",
-      "impact_areas": [
-        "科技",
-        "经济金融"
-      ],
-      "impact_level": "重大",
-      "sources": [
-        {
-          "name": "36氪",
-          "url": "https://www.36kr.com/newsflashes/4108586340206344"
-        }
-      ],
-      "card": {
-        "category": "科技·资本",
-        "headline": "全球AI龙头拟2027年初上市",
-        "what": "据报道，OpenAI计划最早于2027年初启动IPO，若推进，头部大模型公司估值将被公开市场重新定价。",
-        "question": "AI股票还值得买吗？",
-        "means": [
-          "AI公司要公开账本，烧钱更难藏",
-          "科技股估值可能被重新锚定"
-        ],
-        "note": "上市计划仍有变数，时间表以官方披露为准。"
-      }
-    },
-    {
-      "title": "美限制量子技术出口",
-      "summary": "美国将以加密安全担忧为由，对量子相关技术实施出口许可要求。此举意味着量子计算、量子通信及相关设备的部分对外输出将受管制，涉及科研合作、设备与关键零部件出口。直接影响在于全球量子技术供应链与跨国科研协作将受扰动，相关企业与研究机构需重新评估合规路径。深层看，量子技术被视为下一代信息安全与算力竞争的核心，美国将其纳入出口管制反映技术民族主义向新兴前沿领域延伸。这可能加速各国量子技术的自主替代投入，并推动技术标准与供应链的分化，对科技地缘格局产生中长期影响。",
-      "reason": "美国对量子相关技术设出口许可，将技术管制延伸至下一代信息安全核心领域，地缘与科技影响显著。",
+      "title": "美对量子技术实施出口管制",
+      "summary": "12月12日，美国宣布将对量子相关技术实施出口许可要求，理由是对加密安全的担忧。新规限制量子计算、量子通信及配套设备等关键技术出口。深层意义：量子技术是下一代算力与信息安全的核心，出口管制将加剧中美科技竞争，重塑全球量子产业链与供应链，并可能引发相关国家反制，对科技投资与安全格局产生深远影响。",
+      "reason": "美对量子技术加强出口管制，加剧中美科技竞争，重塑全球量子产业链，科技与地缘双重影响。",
       "impact_areas": [
         "科技",
         "地缘"
@@ -216,99 +151,172 @@
         }
       ],
       "card": {
-        "category": "科技·地缘",
-        "headline": "美国对量子技术设出口许可",
-        "what": "美国将以加密安全担忧为由，对量子计算、量子通信及相关设备实施出口许可要求。",
-        "question": "量子管制跟我有什么关系？",
+        "category": "科技·管制",
+        "headline": "美国管制量子出口，瞄准加密安全",
+        "what": "12月12日，美国宣布对量子计算、量子通信及配套设备等关键技术实施出口许可要求，理由是对加密安全的担忧。",
+        "question": "手里的科技股会受影响吗？",
         "means": [
-          "跨国科研合作与设备采购变难",
-          "国内量子企业订单与投入或增加"
+          "量子概念股短期波动会明显放大",
+          "国内相关企业或加速自主研发替代"
         ],
-        "note": "管制清单与执行细节尚未公布，需看后续文件。"
+        "note": "具体管制清单未完全公布，以美方公告为准。"
       }
     },
     {
-      "title": "九省区暴雪蓝色预警",
-      "summary": "中央气象台发布暴雪蓝色预警，9个省区部分地区将出现大雪，河南、湖北、安徽局地有暴雪。此轮降雪正值年末出行与物流高峰，可能对公路、铁路运输及航班造成延误，并影响部分地区的电力供应与设施农业。直接影响体现在通勤出行、快递物流时效与户外作业安全，居民需关注道路结冰风险。深层看，极端降雪频发对交通调度、能源保供与应急管理体系提出更高要求，短期将扰动区域经济运行与农产品运输，需警惕积雪对大棚与电网的叠加影响。",
-      "reason": "暴雪蓝色预警覆盖9省区且波及年末出行高峰，对通勤、物流与能源保供有直接民生影响。",
+      "title": "OpenAI推出GPT-6.3",
+      "summary": "12月12日，OpenAI时隔24天发布新一代大模型GPT-6.3，CEO奥特曼为上一代模型致歉。实测显示新模型速度更快、处理能力更强，但仍有未完成的任务。与此同时，OpenAI推迟首款消费级硬件设备的亮相时间，由2026年延至2027年。深层意义：模型迭代加速反映AI竞赛白热化，算力与推理需求持续攀升；但“AI投入见顶”的悲观叙事与美股AI抛售预期同步升温，行业正从参数竞赛转向商业化与安全治理的再平衡。",
+      "reason": "GPT-6.3发布加速大模型竞赛，叠加AI投入见顶的悲观叙事，对科技产业与资本市场影响深远。",
+      "impact_areas": [
+        "科技",
+        "经济金融"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "36氪",
+          "url": "https://www.36kr.com/newsflashes/4108754519312129"
+        },
+        {
+          "name": "虎嗅",
+          "url": "https://www.huxiu.com/article/4913004.html"
+        }
+      ],
+      "card": {
+        "category": "科技·AI",
+        "headline": "GPT-6.3发布，消费级硬件延期",
+        "what": "12月12日，OpenAI发布新一代大模型GPT-6.3，称速度更快、处理能力更强，同时首款消费级硬件由2026年推迟到2027年。",
+        "question": "我的工作会被它替掉吗？",
+        "means": [
+          "写文案做表格的效率会再提一档",
+          "AI相关岗位和投资波动会加大"
+        ],
+        "note": "新模型实测仍在进行，真实能力需时间验证。"
+      }
+    },
+    {
+      "title": "生猪价跌破9元/公斤",
+      "summary": "12月12日，业内数据显示11月生猪价格跌破9元/公斤，猪肉消费疲软“卖不动”，机构预计明年高点或超13元/公斤。猪价处于多年低位，养殖端普遍承压，行业亏损面扩大。深层意义：作为CPI重要权重，猪价低迷拖累通胀，影响养殖产业链利润与农户收入；同时低价或加速产能去化，为后续价格反弹埋下伏笔，对农业投资与宏观物价走势具重要指引，属典型消息面信号。",
+      "reason": "生猪价跌破9元创多年低位，作为CPI权重项与养殖产业链关键信号，是重要消息面指标。",
+      "impact_areas": [
+        "经济金融",
+        "产业",
+        "民生"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "虎嗅",
+          "url": "https://www.huxiu.com/article/4912974.html"
+        }
+      ],
+      "card": {
+        "category": "经济·物价",
+        "headline": "猪价跌破9元，养殖户开始亏钱",
+        "what": "12月12日数据显示，11月生猪价格跌破9元每公斤，猪肉消费疲软，机构预计明年高点或超13元每公斤。",
+        "question": "肉价还会再便宜下去吗？",
+        "means": [
+          "买菜买肉更省，但明年可能回涨",
+          "养猪的农户和打工者收入受压"
+        ],
+        "note": "机构预测存在分歧，实际价格看产能去化节奏。"
+      }
+    },
+    {
+      "title": "国家电网招考“撞题”被查",
+      "summary": "12月12日，针对国家电网招聘考试疑似泄题、多家机构考题“撞题”事件，国家电网通报已报案并将重新组织电工类招考，武汉警方也就此发布通报。事件在社交平台引发广泛关注，考生质疑考试公平性。深层意义：作为大型央企的公开招聘，泄题风波触及就业公平与社会信任，反映考试安全与命题管理的漏洞；后续重考安排将影响数万考生，也凸显国企招聘透明化改革的迫切性。",
+      "reason": "国家电网招考泄题引发全网热议，触及就业公平与社会信任，凸显央企招聘透明化改革的迫切性。",
+      "impact_areas": [
+        "社会",
+        "民生",
+        "就业"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "央视网",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51dnZ5QUNhTlV0djJFbnljSmFRMjZfaUNtNXJnSkhMYm1rRmgycGJWZDZfdmRLWldJaUJJdjhNazhIM2dnYXhKZUE2TFJHUHY4NnJXaHZVa1ZGdEpCa1JwS0ZiSERhM0RiV2dJTzJDSnJDZ2JTcWdMTA?oc=5"
+        },
+        {
+          "name": "凤凰网",
+          "url": "https://news.ifeng.com/c/8ynd6mNtFDf"
+        }
+      ],
+      "card": {
+        "category": "社会·就业",
+        "headline": "国家电网招考泄题，将重新组织",
+        "what": "12月12日，国家电网通报称，针对招聘考试疑似泄题、多家机构考题撞题，已报案并将重新组织电工类招考，武汉警方也已通报。",
+        "question": "重考的话我的复习白费了吗？",
+        "means": [
+          "受影响考生要重排备考和时间成本",
+          "国企招聘流程后续可能更透明"
+        ],
+        "note": "具体重考安排以国家电网公告为准，谨防诈骗。"
+      }
+    },
+    {
+      "title": "病死猪流入定点屠宰场",
+      "summary": "12月12日，哈尔滨市联合调查组通报，猪贩低价收购病死猪，打上“假耳标”送往定点屠宰企业，部分猪肉甚至腹部鼓有巨大肉瘤。事件曝光后引发食品安全担忧，官方已成立联合调查组介入调查。深层意义：病死猪流入正规屠宰链条暴露产地检疫、耳标管理与屠宰监管的多重漏洞，直接威胁公众餐桌安全，也考验地方食品安全问责机制，对肉类消费信心和监管体系改革形成压力。",
+      "reason": "病死猪流入正规屠宰场，暴露检疫监管漏洞，直接威胁餐桌安全，考验食品安全问责机制。",
       "impact_areas": [
         "民生",
+        "公共卫生"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "澎湃新闻",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VTC1TZ2g5bHkwY2I2WFpLbHZUTWRDNTctdjJIb2s3YkJXY3o3QWpUUVNxbEZ6dzJ2VUg2OEZxVUZXVWhvbzlMVEpaMVVYSV8zdzlKbHVyVlpMU25YYjdEVg?oc=5"
+        }
+      ],
+      "card": {
+        "category": "民生·食品安全",
+        "headline": "病死猪流入屠宰场，检疫形同虚设",
+        "what": "12月12日，哈尔滨通报，猪贩低价收购病死猪，打上假耳标送往定点屠宰企业，官方已成立联合调查组介入。",
+        "question": "我买的猪肉还安全吗？",
+        "means": [
+          "买肉多留意检疫证明和来源渠道",
+          "肉类消费信心受挫，短期销量或降"
+        ],
+        "note": "调查仍在进行，涉事批次流向待官方公布。"
+      }
+    },
+    {
+      "title": "中央气象台发暴雪蓝色预警",
+      "summary": "12月12日10时，中央气象台发布暴雪蓝色预警，河南、安徽、湖北等8省区部分地区有大雪，局地有暴雪。交通运输部同步启动低温雨雪冰冻三级防御响应。安徽等地已出现中到大雪、局地暴雪，乌兰察布等地气温将骤降至-29℃。深层意义：大范围雨雪冰冻天气将影响公路、铁路与航空出行及电力供应，对年末物流、通勤和农业设施构成压力，是冬季民生保障与应急管理的重点考验。",
+      "reason": "中央气象台暴雪预警覆盖8省区并启动三级响应，影响出行、电力与年末物流等民生保障。",
+      "impact_areas": [
+        "民生",
+        "社会",
         "生态"
       ],
       "impact_level": "重大",
       "sources": [
         {
+          "name": "澎湃新闻",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95b0xBNkR0RXhOWnZGVjdUNG96bGhWYUNjV2MyVUVsZ2E4LWVjVzN0Z1BVenlmSVpoNzdKVjNUR0hMWE4xdlVYbVZaOUxzUE1DX21NUi1UQ2J2YmU5MDZBTg?oc=5"
+        },
+        {
+          "name": "凤凰网",
+          "url": "https://news.ifeng.com/c/8yngC7EDEOy"
+        },
+        {
           "name": "央视网",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QYUotRXJ4eHE5WnNFXy1oWTJPcFJqbF9IbkNFNXVpR1B6SXZfMV84YXhMWXZFelJraVNvTG1NSFlTNEJtT3loakNNd29VdlJRS1R6anM3VlNTdFlWLXhZWXg5X3htTlp0VjlRZ012cXYxZHFCZkhTXw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LNUtXRlZqM24xVDVsRXRiV0dPXzBMOXNBT1ZLQU1FaEZIMkFiMEtQT0ZSN3IwRWU5ZEZxTWROWVp0b0lsZHRTcTBXRmNPaVdud3BqYS1hc1cyazlyVEtlZmlrUFVJcFlTb0RhX3ZXU0J1V2ZDcGJOcw?oc=5"
         }
       ],
       "card": {
         "category": "民生·天气",
-        "headline": "九省区暴雪预警，年末出行要当心",
-        "what": "中央气象台发布暴雪蓝色预警，9个省区部分地区有大雪，河南、湖北、安徽局地暴雪。",
-        "question": "我的快递会延误几天？",
+        "headline": "八省区暴雪预警，出行要早做打算",
+        "what": "12月12日10时，中央气象台发布暴雪蓝色预警，河南、安徽、湖北等8省区部分地区有大雪，局地暴雪，交通运输部启动三级响应。",
+        "question": "回家的高铁会不会停运？",
         "means": [
-          "高速与航班延误，通勤多留时间",
-          "蔬菜运输受阻，菜价可能短期上浮"
+          "出行提前查车次，路上多留时间",
+          "年末快递生鲜可能延迟一两天"
         ],
-        "note": "道路结冰风险高，出行前先查实时路况。"
-      }
-    },
-    {
-      "title": "发改委部署扩大内需",
-      "summary": "国家发展改革委部署明年重点工作，将深入实施扩大内需战略。在外部需求不确定性犹存、国内消费与投资仍待提振的背景下，扩大内需被置于明年宏观政策的核心位置。直接影响在于，相关政策将围绕促消费、稳投资、扩有效需求展开，可能涉及消费补贴、重大项目投资与营商环境优化等具体举措，对居民消费预期与企业投资意愿形成引导。深层看，扩大内需战略的落地节奏与力度，将影响明年经济增长动能结构，决定消费对GDP的贡献能否进一步提升，也关系到内需相关产业链的需求景气度，是观察明年宏观政策基调的关键窗口。",
-      "reason": "发改委部署明年扩大内需战略，是研判明年宏观政策基调与经济动能的核心信号。",
-      "impact_areas": [
-        "经济金融",
-        "政策"
-      ],
-      "impact_level": "重大",
-      "sources": [
-        {
-          "name": "央视网",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kdzVEXzBFdm9wTEM5MUk3SG1DM3RONUZ6U21rRXFCWk96VUtOamsyQktnX2RTLWN5TjRrMWFvaTBPSFIxZ05YZUtpSGd0TVlvR2lGQ3NnUG1fb3FBNEZIZzhBYUdENnJsXzF3OHJ2Zmw0NmowSEY4dQ?oc=5"
-        }
-      ],
-      "card": {
-        "category": "经济·政策",
-        "headline": "发改委部署扩内需，明年主促消费",
-        "what": "国家发展改革委部署明年重点工作，将深入实施扩大内需战略，围绕促消费、稳投资展开。",
-        "question": "会有消费补贴发到我手上吗？",
-        "means": [
-          "家电汽车等补贴可能继续加码",
-          "相关行业招聘与生意或跟着回暖"
-        ],
-        "note": "具体举措和额度尚未公布，以官方文件为准。"
-      }
-    },
-    {
-      "title": "我国粮食产量连续三年超1.4万亿斤",
-      "summary": "我国粮食产量连续三年超过1.4万亿斤，粮食综合生产能力保持高位稳定。这一数据在年末公布，释放出粮食安全底线稳固的信号。直接影响在于，稳定的粮食供给为食品价格与CPI走势提供支撑，降低粮价大幅波动的风险，为宏观调控留出空间。深层看，连续丰产既体现农业基础设施与种业、农机等技术投入的成效，也意味着在耕地资源约束下维持高产需要持续的政策与科技支撑。对养殖、食品加工与粮食贸易产业链而言，供给充裕有利于成本稳定，但需关注结构性品种供需与农民种粮收益的平衡问题。",
-      "reason": "粮食产量连续三年超1.4万亿斤是关系粮食安全与CPI走势的关键经济数据，兼具宏观与产业意义。",
-      "impact_areas": [
-        "经济金融",
-        "农业"
-      ],
-      "impact_level": "重大",
-      "sources": [
-        {
-          "name": "央视网",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5HN3JWSXF2MHF6UjliaUFZQ0ZVeTQwWU1TM3dfQzgxT1pERXpId0tiOEhySGlZM243d1JCOXU4MVo5MmY4MFBkTUxqS0dQRXFqSzJFLUtrS1ZtLTZIYWlUeFpmblRsQzdsZmRoOXRGaWd5VnZDRjh6ag?oc=5"
-        }
-      ],
-      "card": {
-        "category": "经济·农业",
-        "headline": "粮食产量连续三年超1.4万亿斤",
-        "what": "我国粮食产量连续三年超过1.4万亿斤，粮食综合生产能力保持高位稳定。",
-        "question": "米面油价格会降吗？",
-        "means": [
-          "粮价大幅波动的风险降低",
-          "养殖与食品加工成本更稳"
-        ],
-        "note": "丰产不等于增收，还需看种粮收益与品种结构。"
+        "note": "预警范围可能调整，出行前查最新天气和路况。"
       }
     }
   ],
-  "total_fetched": 238,
-  "generated_at": "2026-12-12T12:26:35.881804+08:00"
+  "total_fetched": 272,
+  "generated_at": "2026-12-12T19:26:42.569598+08:00"
 }
