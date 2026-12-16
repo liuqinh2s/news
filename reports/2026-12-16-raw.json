@@ -1,98 +1,371 @@
 {
   "date": "2026-12-16",
-  "total": 166,
-  "fetched_at": "2026-12-16T07:25:40.170851+08:00",
+  "total": 256,
+  "fetched_at": "2026-12-16T12:25:40.213524+08:00",
   "news": [
     {
-      "source": "凤凰网",
-      "title": "泽连斯基：如果俄方停止战争，我愿意卸任，并不再参选",
-      "summary": "<figure><img height=\"549\" src=\"https://x0.ifengimg.com/ucms/2026_51/967AA45DE38EAFDCA0618F4879098AA8BCC1AB83_size61_w975_h549.jpg\" width=\"975\" /></figure><p>据路透社报道，当地时间12月15日，乌克兰总统泽连斯基表示，如果俄罗斯同意停止战争，他准备卸任，并不再参加后续选举。</p><p class=\"detailPic\"><img alt=\"泽连斯基：如果俄方停止战争，我愿意卸任，并不再参选\" src=\"https://x0.ifengimg.com/ucms/2026_51/CFED697FAAC6DC46CFE6E6679B5734FF6BB0A73E_size294_w695_h458.png\" /></p><p>泽连斯基驳斥了俄方关于乌克兰政府不具备合法性的说法，称这是莫斯科延长冲突的借口。普京周一在G20峰会上重申了这一说法。</p><p>泽连斯基表示，美国总统特朗普上周曾提议他前往莫斯科与普京会谈，但泽连斯基拒绝了这一方",
-      "link": "https://original.ifeng.com/c/8ytH5MSIgWK",
-      "published": "Tue, 15 Dec 2026 21:16:28 GMT"
+      "source": "澎湃新闻",
+      "title": "香港故宫文化博物馆与法国吉美博物馆联合举办佛教艺术展 - ThePaper.cn",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YWHRjNmhKbGQzZjc1MXpsNUNXRHktdEpuRTc2Qm43bVh2UkNEMkpCdXI1RmVzS3F5TDRKTVhSeWYySkVQNjV4SjhBM2htQkFIdjVGcmpqOERTOGtLOHBodg?oc=5\" target=\"_blank\">香港故宫文化博物馆与法国吉美博物馆联合举办佛教艺术展</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ThePaper.cn</font>",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YWHRjNmhKbGQzZjc1MXpsNUNXRHktdEpuRTc2Qm43bVh2UkNEMkpCdXI1RmVzS3F5TDRKTVhSeWYySkVQNjV4SjhBM2htQkFIdjVGcmpqOERTOGtLOHBodg?oc=5",
+      "published": "Tue, 15 Dec 2026 23:34:00 GMT"
+    },
+    {
+      "source": "澎湃新闻",
+      "title": "马上评｜明知“上海清蒸翡翠”是假的，为何还让它上热搜 - ThePaper.cn",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZVy1VY0h0R0FtR2dLcEJzYVBZUEc2anFJMkdIWWY2bG9nNEFlLTVHSl9xUjJ0ZnJTb0JfSkJMRlRwdDJuTWM4T2tDLUNfS3l4anhXcDk5TEUtMklqaW9BbA?oc=5\" target=\"_blank\">马上评｜明知“上海清蒸翡翠”是假的，为何还让它上热搜</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ThePaper.cn</font>",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZVy1VY0h0R0FtR2dLcEJzYVBZUEc2anFJMkdIWWY2bG9nNEFlLTVHSl9xUjJ0ZnJTb0JfSkJMRlRwdDJuTWM4T2tDLUNfS3l4anhXcDk5TEUtMklqaW9BbA?oc=5",
+      "published": "Tue, 15 Dec 2026 23:07:00 GMT"
+    },
+    {
+      "source": "澎湃新闻",
+      "title": "作家王蒙接受《求是》专访：始终警惕文化领域的形式主义、商品化 - ThePaper.cn",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tUEdtUzZ0YkkxQzZnUVRJRUJMdEJfNS13RjVsU29sLXFkcHdiNmZpNmZkUHp2VThsSDhkMFZpX0VRbEh6T0tpbzg4SWt5U3BtQWtuNjkwN2xIRWI5NTMxaA?oc=5\" target=\"_blank\">作家王蒙接受《求是》专访：始终警惕文化领域的形式主义、商品化</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ThePaper.cn</font>",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tUEdtUzZ0YkkxQzZnUVRJRUJMdEJfNS13RjVsU29sLXFkcHdiNmZpNmZkUHp2VThsSDhkMFZpX0VRbEh6T0tpbzg4SWt5U3BtQWtuNjkwN2xIRWI5NTMxaA?oc=5",
+      "published": "Wed, 16 Dec 2026 02:54:54 GMT"
+    },
+    {
+      "source": "澎湃新闻",
+      "title": "达明安·赫斯特展现场探访｜他的自画像从一件牛仔衬衫开始 - ThePaper.cn",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE96QVZKd05QQ1R4cEFGUUNoa0FjTHVpb3ZQcE1ZcjZQSnhXOWF1MDd2MGhUYzFNNDg5Tlgxb3loWmY0M0VMRXlvSE9KSVVRS2cyRkJscHM5MnRobXZiVmljQQ?oc=5\" target=\"_blank\">达明安·赫斯特展现场探访｜他的自画像从一件牛仔衬衫开始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ThePaper.cn</font>",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96QVZKd05QQ1R4cEFGUUNoa0FjTHVpb3ZQcE1ZcjZQSnhXOWF1MDd2MGhUYzFNNDg5Tlgxb3loWmY0M0VMRXlvSE9KSVVRS2cyRkJscHM5MnRobXZiVmljQQ?oc=5",
+      "published": "Tue, 15 Dec 2026 23:48:00 GMT"
+    },
+    {
+      "source": "澎湃新闻",
+      "title": "AI时代，没有灵魂的“爱”，能否温暖人心？ - ThePaper.cn",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wT1BjalhHUnRsZU5TNkNLLWVrN3hROTB3UlRBdW1oU0I3RGpCSW1ra1pvemZEYjFuMVJlbktQWlJ2eEIzV0RCVll5Mmw3T0k4dTBVZE9fTjVUb3FHT05UWA?oc=5\" target=\"_blank\">AI时代，没有灵魂的“爱”，能否温暖人心？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ThePaper.cn</font>",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wT1BjalhHUnRsZU5TNkNLLWVrN3hROTB3UlRBdW1oU0I3RGpCSW1ra1pvemZEYjFuMVJlbktQWlJ2eEIzV0RCVll5Mmw3T0k4dTBVZE9fTjVUb3FHT05UWA?oc=5",
+      "published": "Tue, 15 Dec 2026 23:19:00 GMT"
+    },
+    {
+      "source": "澎湃新闻",
+      "title": "预设所有创伤都会导致PTSD，就会忽视人们应对创伤千差万别的方式 - ThePaper.cn",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTcmxqQVJLRDFwWmFhSUxaQno4X1RnUk4zQlZMNlY1QTlaTm5yVzRNSzFCY3BTblJ5U2xVeE92UlVaM01za3A4aGlDR19zVm0tRmVBcjR5Y0xKWHZsVzdpYg?oc=5\" target=\"_blank\">预设所有创伤都会导致PTSD，就会忽视人们应对创伤千差万别的方式</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ThePaper.cn</font>",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTcmxqQVJLRDFwWmFhSUxaQno4X1RnUk4zQlZMNlY1QTlaTm5yVzRNSzFCY3BTblJ5U2xVeE92UlVaM01za3A4aGlDR19zVm0tRmVBcjR5Y0xKWHZsVzdpYg?oc=5",
+      "published": "Tue, 15 Dec 2026 23:18:00 GMT"
+    },
+    {
+      "source": "澎湃新闻",
+      "title": "“红果免广告月费30元”冲上热搜，付费免广告服务7天8元、1个月30元、3个月78元、12个月260元 - ThePaper.cn",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CMDFramdLMWgxcTZnR3Q5cmZMRXlFeEkwdW1xYnBKNHYzYUgzVGhCOXRVM3hmb21VeFZPaUlhclZVV1ZjNGRway01VEF3T2ppbS1OSlpLTDJ1X3FTN2lOeQ?oc=5\" target=\"_blank\">“红果免广告月费30元”冲上热搜，付费免广告服务7天8元、1个月30元、3个月78元、12个月260元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ThePaper.cn</font>",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CMDFramdLMWgxcTZnR3Q5cmZMRXlFeEkwdW1xYnBKNHYzYUgzVGhCOXRVM3hmb21VeFZPaUlhclZVV1ZjNGRway01VEF3T2ppbS1OSlpLTDJ1X3FTN2lOeQ?oc=5",
+      "published": "Wed, 16 Dec 2026 00:19:56 GMT"
+    },
+    {
+      "source": "澎湃新闻",
+      "title": "女子称在京世沙龙充值近200万元：质疑会员卡异常扣费，一审判退32万 - ThePaper.cn",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TTlZkQ0xWZWF2Z0FpMU5XdTU2c1NmblZSMlBrV1oyU2FEbUE1VW9OTDExZUNxWXNBbmVKdzBEbnp5QWtBN25kd2gyNTF3M1dUSlRIbWFaeU9lc2ZuaEx3RQ?oc=5\" target=\"_blank\">女子称在京世沙龙充值近200万元：质疑会员卡异常扣费，一审判退32万</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ThePaper.cn</font>",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TTlZkQ0xWZWF2Z0FpMU5XdTU2c1NmblZSMlBrV1oyU2FEbUE1VW9OTDExZUNxWXNBbmVKdzBEbnp5QWtBN25kd2gyNTF3M1dUSlRIbWFaeU9lc2ZuaEx3RQ?oc=5",
+      "published": "Tue, 15 Dec 2026 23:40:00 GMT"
+    },
+    {
+      "source": "澎湃新闻",
+      "title": "区委常委会召开会议 - ThePaper.cn",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mOVZEUlNlM2xmMkFxR2NMZWNiSUppclVKa05WSlVkZUVWSVNXTGx1QlNCck9XLV9JNkJ6dzNOc1Z2ellUMFRuQUY1Rk1BX3p2VWN2bTFvSWZIUWdSd0dDdA?oc=5\" target=\"_blank\">区委常委会召开会议</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ThePaper.cn</font>",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mOVZEUlNlM2xmMkFxR2NMZWNiSUppclVKa05WSlVkZUVWSVNXTGx1QlNCck9XLV9JNkJ6dzNOc1Z2ellUMFRuQUY1Rk1BX3p2VWN2bTFvSWZIUWdSd0dDdA?oc=5",
+      "published": "Tue, 15 Dec 2026 23:50:00 GMT"
+    },
+    {
+      "source": "南方周末",
+      "title": "机房老板、服务商与倒爷：掘金算力江湖",
+      "summary": "<blockquote class=\"nfzm-bq\">CDN机房主要的客户是AI漫剧公司和中小云商，他们都需要通过城市算力网的“末梢单元”就近快速获取算力。<br />\n<br />\n当前各家基模公司仍在争先恐后推出更强的模型，是高端算力的重要需求方。<br />\n<br />\n一边是AI厂商苦于算力不足，另一边是部分智算中心的算力租不出去，倒爷从中嗅到了商机。</blockquote>\n                \n                <div class=\"nfzm-content__team\">\n                                        <p class=\"nfzm-content__author\">南方周末特约撰稿 罗颖</p>\n                    \n                                        <p class=\"nfzm-content__network_editor\">发自：深圳</p>",
+      "link": "https://www.infzm.com/contents/347358",
+      "published": "Wed, 16 Dec 2026 04:00:00 GMT"
+    },
+    {
+      "source": "南方周末",
+      "title": "消费税改革之后，买车先变",
+      "summary": "<blockquote class=\"nfzm-bq\">超万亿元的消费税，以烟酒油车为主，其中此次改革的主体小汽车约占4.5%。<br />\n<br />\n暂未推进收入下划地方。</blockquote>\n                \n                <div class=\"nfzm-content__team\">\n                                        <p class=\"nfzm-content__author\">南方周末记者 吴超</p>\n                    \n                    \n                                        <p class=\"nfzm-content__charge_editor\">责任编辑：张玥</p>\n                                    </div>\n\n                <!-- vote components in top start-->",
+      "link": "https://www.infzm.com/contents/347352",
+      "published": "Wed, 16 Dec 2026 03:00:00 GMT"
+    },
+    {
+      "source": "南方周末",
+      "title": "从科技商学院到科技法学院，科创大潮中的中国大学“超限”时刻",
+      "summary": "<blockquote class=\"nfzm-bq\">科技商学院、科技法学院与那道缺失的人才接口<br />\n<br />\n（本文首发于南方人物周刊）</blockquote>\n                \n                <div class=\"nfzm-content__team\">\n                                        <p class=\"nfzm-content__author\">南方人物周刊特约撰稿 冯斌</p>\n                    \n                    \n                                        <p class=\"nfzm-content__charge_editor\">责任编辑：陈雅峰</p>\n                                    </div>\n\n                <!-- vote components in top start-->",
+      "link": "https://www.infzm.com/contents/347271",
+      "published": "Wed, 16 Dec 2026 01:00:00 GMT"
     },
     {
       "source": "凤凰网",
-      "title": "美媒：不该等到有人在地铁站台被踩死，他们的呼声才被听见",
-      "summary": "<figure><img height=\"406\" src=\"https://x0.ifengimg.com/ucms/2026_51/96A8C66B0D1B8BE8E1D30AB8A074BAF8F9795C03_size371_w612_h406.png\" width=\"612\" /></figure><p>《华尔街日报》12月15日发表题为“为梁杰财伸张正义”的评论文章。文章指出，华裔移民屡遭暴力侵害，施暴者依托宽松司法政策得以逍遥法外，底层民众呼吁增派警力、严惩犯罪，但这类诉求长期遭到忽视。作者罗布·亨德森系曼哈顿研究所高级研究员，著有《困境：寄养、家庭与社会阶层回忆录》。部分编译如下：</p><p class=\"detailPic\"><img alt=\"美媒：不该等到有人在地铁站台被踩死，他们的呼声才被听见\" src=\"https://x0.ifengimg.com/ucms/2026_51/96A8C66B0D1B8BE8E1D30AB8A074BAF8F9795C03_size371_w612_h406.png\" /></p><p>感恩节前夜，42岁厨师梁杰财搭乘纽约地",
-      "link": "https://original.ifeng.com/c/8ytFcsWQGye",
-      "published": "Tue, 15 Dec 2026 21:04:02 GMT"
+      "title": "台湾艺人被陆委会威胁处置，国台办回应",
+      "summary": "<figure><img height=\"472\" src=\"https://x0.ifengimg.com/ucms/2026_51/C910E66BDF346B756A8D82885BDC6C7AED2176A2_size60_w839_h472.jpg\" width=\"839\" /></figure><p>12月16日上午，国台办举行例行新闻发布会。日月谭天记者：对于有台湾艺人参加中国文联十二大、中国作协十一大，陆委会称，中国文联与作协均属公告禁止任职或担任成员的大陆具政治性机关、团体，有关行为已违反“两岸人民关系条例”，可能要做必要处置。请问对此有何评论？</p><p>国台办发言人陈斌华：中国文联十二大、中国作协十一大是全国文艺界的盛会，各艺术门类名家新秀、新大众文艺力量和基层文化人才等汇聚一堂，台湾文艺界代表也应邀参加。民进党当局对应邀参会的台湾同胞进行威胁、扬言处罚，阻挠两岸正常文化交流、制造紧张气氛，违背两岸同胞希望交流合作、和平发展的共同愿望，不得人心。</p><p>多年来，台湾文化艺术界人士积极参与大陆文化领域各项评奖、比赛、展演等活动，不仅从中开阔视野、增强本领、增",
+      "link": "https://news.ifeng.com/c/8ytlej4vR9g",
+      "published": "Wed, 16 Dec 2026 02:52:06 GMT"
     },
     {
       "source": "凤凰网",
-      "title": "索赔100亿美元，特朗普将就BBC诽谤诉讼案宣誓作证",
-      "summary": "<figure><img height=\"334\" src=\"https://x0.ifengimg.com/ucms/2026_51/CBB6A339D647F36EA6F5D41EE554DDFA377E3410_size43_w593_h334.jpg\" width=\"593\" /></figure><p>据英国广播公司（BBC）12月15日报道，美国总统特朗普的律师称，特朗普已同意于1月19日宣誓作证，回答其起诉BBC诽谤、索赔100亿美元一案中的相关问询。</p><p class=\"detailPic\"><img alt=\"索赔100亿美元，特朗普将就BBC诽谤诉讼案宣誓作证\" src=\"https://x0.ifengimg.com/ucms/2026_51/B69F5025E2D0ECCBE152A917FE24B17647D85A9C_size25_w597_h335.jpg\" /></p><p>周二，双方在法庭上达成该安排。此前法官要求特朗普必须在1月22日前完成取证作证。</p><p>特朗普起诉BBC，起因是BBC《全景》栏目一期节目，该节目拼接了他在2021年美国",
-      "link": "https://original.ifeng.com/c/8ytAWIs6LlG",
-      "published": "Tue, 15 Dec 2026 19:50:51 GMT"
+      "title": "白宫内，“夺嫡”暗战已开打…",
+      "summary": "<figure><img height=\"549\" src=\"https://x0.ifengimg.com/ucms/2026_51/99E5F83905C1F74FCEBA57337FA8639F95A23207_size124_w975_h549.jpg\" width=\"975\" /></figure><p>美国白宫内，一场围绕着2028年大选共和党候选人兼特朗普“继承人”之位的明争暗斗，已悄然开始。</p><p>上周末，美国副总统万斯在讲话中要求企业雇用美国工人，抨击全球化，大谈“经济民粹”。同日，美国国务卿鲁比奥的办公室发布一段视频，看上去非常像竞选广告。</p><p>迄今，两人都还没有正式宣布要争取共和党总统提名。</p><p>但中期选举后，两个2028年大选共和党热门人选——万斯、鲁比奥，都抓住机会高调曝光，他们截然不同的风格和观点逐渐显露无遗。此外，各项民调显示，万斯“首选”之位岌岌可危，鲁比奥大有赶超之势。</p><p><strong>万斯和鲁比奥都在高曝光</strong></p><p>当地时间12月12日，万斯在一场工商界圆桌会议上，要求在场企业高管雇用美国工人，",
+      "link": "https://news.ifeng.com/c/8ytnveFZ2Dl",
+      "published": "Wed, 16 Dec 2026 02:44:21 GMT"
     },
     {
       "source": "凤凰网",
-      "title": "特朗普再向台积电施压，专家：建了厂也不等于能替代",
-      "summary": "<figure><img height=\"543\" src=\"https://x0.ifengimg.com/ucms/2026_51/361D7CFA62986DD268D4373CE7D660C46D39B426_size88_w964_h543.jpg\" width=\"964\" /></figure><p>据凤凰卫视报道，美国总统特朗普12月14日在二十国集团领导人峰会致辞中，提及台积电在亚利桑那州的投资建厂事宜，再次施压台积电。在北京参加清华两岸论坛的台湾光电科技工业协进会执行长罗怀家15日评论指，美方在短期内难以复制台积电的运转效率，当前台积电在全球半导体产业的地位无可替代。</p><video controls=\"\" poster=\"https://d.ifengimg.com/w480_h270_ablur_q90/x0.ifengimg.com/ucms/2026_51/683E1AAC61A069D5C2822BE42593804C465B06F8_size91_w975_h549.jpg\"><source src=\"https://video19.ifeng.com",
-      "link": "https://original.ifeng.com/c/8yt8j8XvUaL",
-      "published": "Tue, 15 Dec 2026 19:20:33 GMT"
+      "title": "于东来：胖东来保洁员薪资已达到八九千元",
+      "summary": "<figure><img height=\"540\" src=\"https://x0.ifengimg.com/ucms/2026_51/92DD4C112141F00C4B33C69C630FCB50023D75A5_size836_w959_h540.png\" width=\"959\" /></figure><p>12月15日，有博主发布于东来在乌海游玩的视频，于东来与当地网友分享胖东来薪资现状。</p><p>视频中，于东来称企业能力大的给员工多分点，能力小的少分点，但最起码要让员工生活说得过去，在胖东来，员工的最低工资可能有6000元。</p><p>同时于东来表示，目前胖东来保洁的薪资已经达到了八九千元。</p><p class=\"detailPic\"><img alt=\"图片\" src=\"https://x0.ifengimg.com/res/2026/F80A5F68CCEF8F43D44D9366415F62879AABBCEE_size681_w1080_h610.png\" /></p><p class=\"textAlignCenter picIntro\">于东来/大河报</",
+      "link": "https://news.ifeng.com/c/8ytkjbS57Js",
+      "published": "Wed, 16 Dec 2026 02:37:15 GMT"
     },
     {
       "source": "凤凰网",
-      "title": "G20第二阶段会议，特朗普演讲聚焦能源和人工智能",
-      "summary": "<figure><img height=\"549\" src=\"https://x0.ifengimg.com/ucms/2026_51/54C6E79838F480616A66DCB5150E407F62AF8D45_size56_w975_h549.jpg\" width=\"975\" /></figure><p>据凤凰卫视报道，当地时间12月15日上午，二十国集团(G20)领导人第二十一次峰会、第二阶段会议举行。美国总统特朗普在会上围绕全球能源政策与人工智能发表主旨演讲。</p><p class=\"detailPic\"><img alt=\"G20第二阶段会议，特朗普演讲聚焦能源和人工智能\" src=\"https://x0.ifengimg.com/ucms/2026_51/54C6E79838F480616A66DCB5150E407F62AF8D45_size56_w975_h549.jpg\" /></p><p>针对能源政策，特朗普表示，美方政府现已扭转能源政策，与委内瑞拉合作开发原油，并称美委合计石油储量占全球逾五成。特朗普还提出希望进一步加强与中方能源合作，弥补美方炼油产能不足的",
-      "link": "https://original.ifeng.com/c/8ytATAOt3Vz",
-      "published": "Tue, 15 Dec 2026 19:03:25 GMT"
+      "title": "这种蓝血生物曾经救人无数，现在却濒临灭绝",
+      "summary": "<figure><img height=\"549\" src=\"https://x0.ifengimg.com/ucms/2026_51/395F5EA5E82199D9EB64654BBCEDC992F6D16D40_size87_w975_h549.jpg\" width=\"975\" /></figure><p>2019年，世界自然保护联盟将中国鲎（hòu）定为“濒危”级别。</p><p>大多数人对“鲎”这类动物不甚了解，甚至连认识这个字的人都不多，然而它与我们每个人的生活乃至性命都紧密相关。我们每个人都应该对它说声“谢谢”。</p><p style=\"text-align: center;\"><strong>鲎如何改变人类命运</strong></p><p>鲎属于剑尾目，这个家族非常古老，<strong>可以追溯到四亿多年前的奥陶纪，被称为活化石。</strong>现存有美洲鲎、中国鲎、南方鲎、圆尾鲎四种。</p><p>鲎的头部由一块又大又圆的甲壳覆盖，腹部则是一块略呈三角形，边缘有刺的小甲壳，身下有六对腿，还有一条长尾巴，造型十分科幻，仿佛太空战舰。最怪的一点是，<strong>鲎",
+      "link": "https://news.ifeng.com/c/8ytjjuqa5t6",
+      "published": "Wed, 16 Dec 2026 02:30:00 GMT"
     },
     {
       "source": "凤凰网",
-      "title": "特朗普：土耳其已处置俄制S-400，将迅速获得F-35战机",
-      "summary": "<figure><img height=\"549\" src=\"https://x0.ifengimg.com/ucms/2026_51/43C8462CF1D4A32E04923D95B8941606D8271244_size52_w975_h549.jpg\" width=\"975\" /></figure><p>据路透社12月15日报道，美国总统特朗普周二表示，土耳其想要购买的F-35和F-16战机“一切准备就绪”，这意味着土耳其采购俄制S-400防空导弹系统引发的长期争端终于迎来解决方案。</p><p>在G20峰会期间举行的签字仪式上，特朗普对埃尔多安说：“你们完全符合条件。”他还补充说，战机将“很快交付”。</p><p>特朗普周一表示，土耳其已同意放弃其俄罗斯S-400导弹防御系统，当年正是因为土耳其采购这套装备，美国对其实施制裁，并将土耳其移出F-35 项目。不过按照美国法律，F-35军售正式落地前，土耳其必须先完成该系统的移交。</p><p>美方认为，该系统会对美制战机构成安全威胁，一直是这对北约盟友防务合作的主要障碍。2019年出台的相关法律规定：只要土耳其仍持有这套装备，就",
-      "link": "https://original.ifeng.com/c/8ytA3rIJDov",
-      "published": "Tue, 15 Dec 2026 18:33:39 GMT"
+      "title": "IMF批准向阿根廷发放9亿美元贷款，已累计发放167亿美元",
+      "summary": "<figure><img height=\"549\" src=\"https://x0.ifengimg.com/ucms/2026_51/9CA589CD34A146F894D9F05DCFA301D2C04F88E5_size210_w975_h549.jpg\" width=\"975\" /></figure><p>当地时间12月15日，国际货币基金组织（IMF）宣布，已完成对阿根廷200亿美元贷款计划的第三次审议，这使得该国能够立即获得约9亿美元的融资。</p><p>IMF称，其执行董事会已同意豁免阿根廷未能实现2026年6月底“基本财政平衡”目标的违约情况。IMF同时指出，阿根廷在“净国际储备”指标上已大幅超额完成目标。</p><p>IMF表示，随着此次资金拨付，阿根廷在2025年4月获批的、为期48个月的“扩展基金贷款安排”（Extended Fund Facility）项目下，累计获得的资金总额已达到约167亿美元。</p><p>IMF指出，尽管阿根廷在基本财政平衡方面出现了暂时性缺口，但该国仍保持了财政纪律，并在结构性改革方面取得了进展，包括修订中央银行章程以及采取措施吸引投资",
+      "link": "https://news.ifeng.com/c/8ytkmoXQ4VQ",
+      "published": "Wed, 16 Dec 2026 02:27:02 GMT"
     },
     {
       "source": "凤凰网",
-      "title": "G20峰会上，特朗普当着默茨的面批评默克尔",
-      "summary": "<figure><img height=\"549\" src=\"https://x0.ifengimg.com/ucms/2026_51/F0131574DB57B1025D889AB9491D04F169353929_size619_w975_h549.png\" width=\"975\" /></figure><p>当地时间12月15日，美国总统特朗普在G20峰会上对德国总理默茨说，他此前曾就默克尔大力推行的绿色能源政策与其争辩，当时就警告对方，这套政策会毁掉德国。</p><video controls=\"\" poster=\"https://d.ifengimg.com/w480_h270_ablur_q90/x0.ifengimg.com/ucms/2026_51/48895909761223340CC4972732167C8C49ECE5D7_size601_w975_h549.png\"><source src=\"https://video19.ifeng.com/video09/2026/12/16/p7538647366887281577-102-015436.mp4\" /></",
-      "link": "https://original.ifeng.com/c/8yt5Uk94cqY",
-      "published": "Tue, 15 Dec 2026 17:39:14 GMT"
+      "title": "国台办回应台陆委会涉两岸关系言论：有关说法偷换概念、混淆是非、自欺欺人",
+      "summary": "<figure><img height=\"549\" src=\"https://x0.ifengimg.com/ucms/2026_51/9B970924A33F210AC30FC730EDB321F817D8A619_size112_w975_h549.jpg\" width=\"975\" /></figure><p>12月16日，国务院台办举行例行新闻发布会，有记者问，台陆委会主委邱垂正近日受访称，民进党当局的两岸政策以“维持现状”为主，现阶段根本没有“台独”的问题。请问对此有何评论？</p><p><img src=\"https://x0.ifengimg.com/res/2026/6845AB3ACE35C7FEB9EFEF414D54991BDA0A2789_size2330_w4096_h3072.jpg\" /></p><p>发言人陈斌华表示，<strong>有关说法完全是偷换概念，混淆是非，自欺欺人，是民进党当局妄图欺骗台湾民众，误导国际社会的伎俩。</strong>他们嘴上说没有“台独”问题，实际上却顽固抱守“台独”党纲，一再散布“台独”分裂谬论，试图通过各种方式借壳上市，搞变",
+      "link": "https://news.ifeng.com/c/8ytkW474GqX",
+      "published": "Wed, 16 Dec 2026 02:22:26 GMT"
     },
     {
       "source": "凤凰网",
-      "title": "俄乌启动冲突以来最大规模战俘交换，泽连斯基发文",
-      "summary": "<figure><img height=\"533\" src=\"https://x0.ifengimg.com/ucms/2026_51/6841D9EEDF123E2931F89F2EDAA8EB59DF3F9CE6_size111_w948_h533.jpg\" width=\"948\" /></figure><p>“贺出此言”工作室出品</p><p>12月15日，俄罗斯与乌克兰在白俄罗斯与乌克兰边境的“新古塔”检查站启动大规模战俘交换。俄罗斯国防部通报称，首批500名俄罗斯军人从基辅政权控制区返回，作为交换，俄方移交了500名乌克兰战俘。阿联酋和美国在此次行动中提供了斡旋。</p><p class=\"textAlignCenter\"><img alt=\"图片\" src=\"https://x0.ifengimg.com/ucms/2026_51/45E19840168E4F15F515DA151C471FD87BD73620_size567_w1080_h608.png\" /></p><p>乌克兰总统泽连斯基在社交平台发文：“大规模战俘交换的第一阶段。来自乌克兰国防军各部门的五百名军人返",
-      "link": "https://news.ifeng.com/c/8ysu97iKixX",
-      "published": "Tue, 15 Dec 2026 17:00:33 GMT"
+      "title": "国台办：“台独”分裂势力胆敢铤而走险，必将予以迎头痛击",
+      "summary": "<figure><img height=\"436\" src=\"https://x0.ifengimg.com/ucms/2026_51/DCCB01699D9EDD7AC1CAD9D38FD9818DB0DF485A_size35_w775_h436.jpg\" width=\"775\" /></figure><p>12月16日，国务院台办举行例行新闻发布会，有记者就赖清德相关言论提问。</p><p>对此，发言人陈斌华表示，“台独”与台海和平水火不容。赖清德当局顽固坚持“台独”分裂立场，其一意孤行，只会将台湾带向兵凶战危的险境，给台湾人民带来深重灾难。确保国家主权和领土完整是国家的核心利益，是一条不可逾越的红线。<strong>如果“台独”分裂势力胆敢铤而走险，触碰红线，我们必将采取断然措施予以迎头痛击。</strong></p><p>（总台央视记者 黄惠馨 张雪松）</p>",
+      "link": "https://news.ifeng.com/c/8ytkW474GsL",
+      "published": "Wed, 16 Dec 2026 02:18:33 GMT"
     },
     {
       "source": "凤凰网",
-      "title": "内容炸裂！G20峰会前夕，英国首相收到涉特朗普评估报告",
-      "summary": "<figure><img height=\"340\" src=\"https://x0.ifengimg.com/ucms/2026_51/6935FE1BE273E7D61D579AB1AEBC909BD834C854_size330_w604_h340.png\" width=\"604\" /></figure><p>据英国《泰晤士报》《独立报》等媒体12月15日报道，英国驻美大使克里斯蒂安·特纳在一份呈交给英国首相伯纳姆的备忘录中警告称，美国总统特朗普与俄总统普京的“友谊”，正在阻碍俄乌战争走向结束。</p><p>特纳评估称，无论是俄乌冲突，还是美伊战争，特朗普目前都陷入僵局。在特朗普“越来越需要拿出成果”的背景下，英国可以借机争取一定的影响力。</p><p>备忘录同时提醒：尽管共和党在中期选举遭遇惨败，但特朗普面对压力更可能选择强硬加码，而非退让。与其说他是“跛脚鸭”总统，不如说是一只“愤怒的小鸟”。</p><p class=\"detailPic\"><img alt=\"内容炸裂！G20峰会前夕，英国首相收到涉特朗普评估报告\" src=\"https://x0.ifengimg.com/u",
-      "link": "https://original.ifeng.com/c/8yt2xZ3xjIT",
-      "published": "Tue, 15 Dec 2026 16:58:41 GMT"
+      "title": "濒死病猪事件冲击哈尔滨红肠产业，商家急晒肉源有消费者退货",
+      "summary": "<figure><img height=\"549\" src=\"https://x0.ifengimg.com/ucms/2026_51/41951887B22471BF9DC579524F2E12C57441F2DF_size103_w975_h549.jpg\" width=\"975\" /></figure><p class=\"detailPic\"><img alt=\"图源：图虫\" src=\"https://x0.ifengimg.com/res/2026/3B114146BA944762A0E3F441581192375A7CC332_size88_w1080_h719.jpg\" /></p><p class=\"picIntro\">图源：图虫</p><p>濒死病猪事件冲击哈尔滨肉食业，哈尔滨地标特产红肠也被卷入信任危机。</p><p>“我网购了两根红肠想尝尝，结果看到曝出的新闻，去取快递的时候直接扔掉了。”南方消费者李明对时代财经说。</p><p>近日，哈尔滨屠宰企业福润食品被曝出宰销濒死病猪，相关肉品流向多个地区的市场和食品加工企业，也让下游食品产业受到波及。</p><p>根据澎湃",
+      "link": "https://news.ifeng.com/c/8ytjjuqa5oq",
+      "published": "Wed, 16 Dec 2026 02:17:11 GMT"
     },
     {
       "source": "凤凰网",
-      "title": "高市早苗在G20的表现，遭日本网民大量批评",
-      "summary": "<figure><img height=\"414\" src=\"https://x0.ifengimg.com/ucms/2026_51/55360619D6C1EABA74C8CBC6F7ED59DABD5DC03D_size528_w736_h414.png\" width=\"736\" /></figure><p>“感觉被排除在外”“孤独感满满”，围绕日本首相高市早苗在G20峰会上的表现，日本国内对其外交能力的担忧持续升温。</p><p>据日本“女性自身”网站12月15日报道，G20峰会开幕合影中，打出“在世界中央绽放日本外交”旗号的高市早苗站在最后一排针对这一站位，日本网络上出现“到了美国，依旧排在最后一排，遭到冷遇”的声音。</p><p class=\"detailPic\"><img alt=\"高市早苗在G20的表现，遭日本网民大量批评\" src=\"https://x0.ifengimg.com/ucms/2026_51/49BD7F220678E8E66B6CAB7BCEC32ED1F6102EFC_size917_w736_h803.png\" /></p><p>报道称，各国领导人",
-      "link": "https://original.ifeng.com/c/8yt1qPUPyDZ",
-      "published": "Tue, 15 Dec 2026 16:17:48 GMT"
+      "title": "希拉里就梁杰财遇害发声",
+      "summary": "<figure><img height=\"309\" src=\"https://x0.ifengimg.com/ucms/2026_51/D4592D06177830731E0463E9E0A29EC0F878CFA6_size21_w549_h309.jpg\" width=\"549\" /></figure><p>中国公民梁杰财日前在纽约地铁遭3名黑人青少年挑衅和围殴，并最终不治身亡，美国民主党高层普遍沉默，这引发外界质疑。美国前国务卿希拉里12月15日就梁杰财案发声。</p><p>美国前国务卿希拉里12月15日在社交媒体上发文说：“我向每一位因梁杰财离世而悲痛的人表达深切慰问。每个人都理应生活在免受暴力恐惧的环境中。每个人都理应平安回家。”</p><p>希拉里还说：“让我们把重新致力于消除纽约及其他地方针对亚裔的仇恨与歧视，作为梁杰财精神遗产的一部分继承下来。”</p><p class=\"detailPic\"><img alt=\"希拉里就梁杰财遇害发声\" src=\"https://x0.ifengimg.com/ucms/2026_51/07203AC55E49893D4E8E7983",
+      "link": "https://original.ifeng.com/c/8ytilcEP6KZ",
+      "published": "Wed, 16 Dec 2026 02:16:35 GMT"
+    },
+    {
+      "source": "凤凰网",
+      "title": "湖北雨雪冰冻天气持续，武汉部分列车停运",
+      "summary": "<figure><img height=\"549\" src=\"https://x0.ifengimg.com/ucms/2026_51/9DAAAC2D51C6178EA4494ACC99B908E5D0EEBFE8_size114_w975_h549.jpg\" width=\"975\" /></figure><p>目前，湖北省部分地区的雨雪冰冻天气仍在持续，记者从武汉铁路部门了解到，受雨雪冰冻天气影响，武汉部分列车停运。目前列车停运情况如何，有什么举措保障出行？</p><video controls=\"\" poster=\"https://d.ifengimg.com/w480_h270_ablur_q90/x0.ifengimg.com/ucms/2026_51/4C097B9C1918F513C9043549E0BA06C9C446E925_size261_w1920_h1080.jpg\"><source src=\"https://video19.ifeng.com/video09/2026/12/16/p7538793098952851456-102-103218.mp4\" /><",
+      "link": "https://news.ifeng.com/c/8ytjjuqa5u4",
+      "published": "Wed, 16 Dec 2026 02:12:11 GMT"
+    },
+    {
+      "source": "凤凰网",
+      "title": "江西抚州发生交通事故致6人死亡",
+      "summary": "<figure><img height=\"427\" src=\"https://x0.ifengimg.com/ucms/2026_51/9CB3507B037755E2772D30594252066FE1E5F8DF_size51_w760_h427.jpg\" width=\"760\" /></figure><p>记者从江西省公安厅交通管理局获悉，15日晚江西省抚州市南城县G206国道发生一起交通事故，致6人死亡。（记者：刘佳敏、李美娟）</p>",
+      "link": "https://news.ifeng.com/c/8ythZLhAEIz",
+      "published": "Wed, 16 Dec 2026 02:02:51 GMT"
+    },
+    {
+      "source": "凤凰网",
+      "title": "沙特与美敲定军购协议：243亿美元买48架F35",
+      "summary": "<figure><img height=\"549\" src=\"https://x0.ifengimg.com/ucms/2026_51/9D7014830E692E88F16651898BF576AB35315064_size587_w975_h549.png\" width=\"975\" /></figure><p>据中新网12月15日报道，沙特已同美国就采购至多48架F-35战斗机达成一致，军售金额或达243亿美元。若交易完成，沙特将成为继以色列之后中东地区第二个引进国。</p><p>知情人士透露，沙特官员近日已签署军售报价与接受函，为同洛克希德-马丁公司等美国军工企业展开正式采购合同谈判铺平道路。美方官员证实，该项目正按计划推进，但交付时间尚未明确。</p><p><img src=\"https://x0.ifengimg.com/res/2026/006D2C16D698DDFC37E0578ACB920C612BD33842_size456_w980_h653.png\" /></p><p>此次军售涉及战机及发动机约73亿美元，其余的约170亿美元涵盖配套设备、人员培训及后勤保障等。",
+      "link": "https://news.ifeng.com/c/8ythqon4D1H",
+      "published": "Wed, 16 Dec 2026 01:54:06 GMT"
+    },
+    {
+      "source": "凤凰网",
+      "title": "上海市委书记张国清继续调研“五个中心”建设",
+      "summary": "<figure><img height=\"506\" src=\"https://x0.ifengimg.com/ucms/2026_51/3B474E24AF45497AE9F8BB10173A047F3C2C14C0_size118_w900_h506.jpg\" width=\"900\" /></figure><p>上海发布消息，上海市委书记张国清12月15日继续调研“五个中心”建设。</p><p>他强调，要牢记习近平总书记殷殷嘱托，把加快建设“五个中心”作为主攻方向，充分发挥全面从严治党的根本保障作用，扎实抓好各项战略举措和重大任务的落地落实，进一步强化全球资源配置功能、科技创新策源功能、高端产业引领功能、开放枢纽门户功能，推动“五个中心”建设不断提升能级、取得更大进展。</p><p><img alt=\"图片\" src=\"https://x0.ifengimg.com/res/2026/17BF1511CA8FC09DA98AB3AAA15E590CA64DA7F9_size94_w900_h613.jpg\" /></p><p>上午，张国清围绕推进国际金融中心建设，先后前往重要金融基础",
+      "link": "https://news.ifeng.com/c/8ytgEZlVIdL",
+      "published": "Wed, 16 Dec 2026 01:45:29 GMT"
+    },
+    {
+      "source": "凤凰网",
+      "title": "读书不如当主播？读书才能当好主播",
+      "summary": "<figure><img height=\"542\" src=\"https://x0.ifengimg.com/ucms/2026_51/C3F647FDCBA0C80371D886399838448C6A0EE055_size59_w963_h542.jpg\" width=\"963\" /></figure><p>最近网上有个论调，“读书不如当主播”，大致意思是：读书那么辛苦，熬到毕业，工资还不如人家做主播，埋头苦读还有什么用？对此，《半月谈》杂志日前发文驳斥。</p><p>梳理发现，每隔一段时间，网上总会传出此类论调，其本质是宣扬“读书无用论”。</p><p>抛出“读书不如当主播”观点，理由无非是，现在是互联网时代，很多人当主播、做网红、直播带货，屏幕里聊天、唱歌、表演、带货、分享日常就能收获大量点赞和打赏，可谓“名利双收”。在不少人看来，当主播门槛低、变现快，不必埋头苦读，也能获得丰厚报酬。</p><p>这些论调乍一听有几分道理，但压根站不住脚。当主播并不容易，其门槛并不低。不可否认，一些主播获得成功，确实有入行早、踩准时代红利的运气成分，但是多数成功者，靠的是长期网络深耕和专业积累",
+      "link": "https://news.ifeng.com/c/8ytgESFhY5M",
+      "published": "Wed, 16 Dec 2026 01:39:05 GMT"
+    },
+    {
+      "source": "凤凰网",
+      "title": "杀害在韩中国女留学生，郑昌圣被追加“非法拍摄”罪名；作案后先后七次弃尸",
+      "summary": "<figure><img height=\"549\" src=\"https://x0.ifengimg.com/ucms/2026_51/5F13E49AA4376C8AD3F3B3A02269584F8FCA8E41_size814_w975_h549.png\" width=\"975\" /></figure><p>当地时间12月14日，韩国大邱地方法院刑事第13庭继续审理在庆尚北道庆山市杀害一名中国留学生的大学讲师郑昌圣（31岁）一案。法庭正式裁定，将检方近期追加起诉的“非法拍摄”罪名与原有的杀人、毁损及遗弃尸体案合并审理。</p><p class=\"textAlignCenter\"><img src=\"https://x0.ifengimg.com/res/2026/85B0DC776BD13545CB6CAF6D9058FB5A183BC5A0_size305_w750_h583.png\" /></p><p>据韩国多家主流媒体报道，郑昌圣此前已被检方以杀人、毁损尸体及遗弃尸体等罪名提起公诉。近期，检方在深入调查中又发现其涉嫌违反韩国《性暴力犯罪处罚等相关特例法》（利用摄像头等进行拍",
+      "link": "https://news.ifeng.com/c/8ytkRXimwmy",
+      "published": "Wed, 16 Dec 2026 01:36:55 GMT"
+    },
+    {
+      "source": "凤凰网",
+      "title": "水均益辟谣非中国籍：说我不是中国人是对我最大的侮辱",
+      "summary": "<figure><img height=\"365\" src=\"https://x0.ifengimg.com/ucms/2026_51/3A11A0833321811D09B1CAD9A16212AFDD3472F1_size24_w649_h365.jpg\" width=\"649\" /></figure><p>近日，著名主持人、记者水均益接受新京报《卿听》栏目采访，针对多年来网络流传的诸多与其相关的流言，郑重辟谣。</p><p>访谈中，水均益表示：“我脑门上贴的谣言多了，不光这个（国籍）还有说我家庭的事儿的，还有说我被央视给除名了。我一个从央视光荣退休的优秀职工，突然变成了被央视除名的，就这种冤枉多了你正不了。”</p><p><img src=\"https://x0.ifengimg.com/res/2026/9AC4452FD5AA679D67AE66EE12D2BAF56C84ECB0_size23_w582_h392.jpg\" /></p><p>水均益认为，所有的谣言中最侮辱他的就是说他不是中国人。“网上这个大规模的散布，说我已经移民不是中国人，这个我觉得对我的来讲侮辱性太大，",
+      "link": "https://news.ifeng.com/c/8ythuSInqtl",
+      "published": "Wed, 16 Dec 2026 01:32:06 GMT"
+    },
+    {
+      "source": "凤凰网",
+      "title": "厚土墙冬暖却扛不住地震：谢家岔村民惊魂逃生，老人只念安全就好",
+      "summary": "<figure><img height=\"360\" src=\"https://x0.ifengimg.com/ucms/2026_51/A02748E449A53320EF34D479DB8D28F0C9544DAD_size87_w640_h360.jpg\" width=\"640\" /></figure><p>位于黄土山坳的甘肃会宁县老君坡镇谢家岔村，是此次会宁5.8级地震中受灾较重的村落之一。尽管距离地震发生已经过去一段时间，但回忆起清晨突如其来的剧烈摇晃，许多村民仍心有余悸。<strong>凤凰卫视记者在现场看到，身后是会宁县最典型的黄土塬沟壑地貌。</strong>这种疏松的黄土层本身会将地震的震动作用进一步放大，产生更加剧烈的震动和波动；沟岔之间分散着各个村庄，村中很常见的土坯房和砖块房，也在这次地震中受到了非常严重的损毁。记者提示，持续的融雪加上可能发生的余震，可能会让滑坡以及坍塌进一步发生。</p><video controls=\"\" poster=\"https://d.ifengimg.com/w480_h270_ablur_q90/x0.ifengimg.com/uc",
+      "link": "https://original.ifeng.com/c/8ytfLA8hfBC",
+      "published": "Wed, 16 Dec 2026 01:24:15 GMT"
+    },
+    {
+      "source": "凤凰网",
+      "title": "班费支出4716元为老师买礼物？家委会谁来监督",
+      "summary": "<figure><img height=\"499\" src=\"https://x0.ifengimg.com/ucms/2026_51/D2AB9493904B7A2A5127DADBC28B8CFF3BE96A2C_size107_w887_h499.jpg\" width=\"887\" /></figure><p>近日，四川某中学一个班级的家委会在家长群发布购买元旦礼物的通知，计划从班费中支出4716元，为男老师购置名牌剃须刀、女老师购置蓝牙耳机、班主任购置护肤品，平均每名学生分摊约102元。校方回应称，购买礼品是家委会自行发起，班主任并不知情，学校已经要求家委会停止该行为。当地教育局表示已知晓此事，正在跟进处理。</p><p>家委会因越界操作进入舆论视野，已不是第一次。此次该中学家委会动用班费为老师购置品牌礼物，表面看是新事件，指向的还是老问题——部分家委会已脱离职责定位，越过权限边界。</p><p>关于家委会的职责，《教育部关于建立中小学幼儿园家长委员会的指导意见》写得很明确：在学校的指导下履行职责，参与学校管理、参与教育工作、沟通学校与家庭。也就是说，家委会是“参与者”身份，并不",
+      "link": "https://news.ifeng.com/c/8ytf3IIZmZ5",
+      "published": "Wed, 16 Dec 2026 01:24:00 GMT"
+    },
+    {
+      "source": "凤凰网",
+      "title": "梁杰财遇害，特朗普要求下调少年刑责年龄，纽约自由派陷入两难",
+      "summary": "<figure><img height=\"360\" src=\"https://x0.ifengimg.com/ucms/2026_51/91550794F69BB6AAA70A249C5018CB0CD07F24B8_size59_w640_h360.jpg\" width=\"640\" /></figure><p>据凤凰卫视报道，美国媒体称，总统特朗普呼吁对上个月发生在布鲁克林地铁、导致一名华裔厨师死亡的殴打案件采取更强硬的应对措施，正让纽约市自由派政治领袖陷入两难。</p><video controls=\"\" poster=\"https://d.ifengimg.com/w480_h270_ablur_q90/x0.ifengimg.com/ucms/2026_51/91550794F69BB6AAA70A249C5018CB0CD07F24B8_size59_w640_h360.jpg\"><source src=\"https://video19.ifeng.com/video09/2026/12/16/p7538767897749885882-102-091410.mp4\" /></",
+      "link": "https://original.ifeng.com/c/8yte1oLCzO4",
+      "published": "Wed, 16 Dec 2026 01:19:58 GMT"
+    },
+    {
+      "source": "凤凰网",
+      "title": "“三被告全逃票”，梁杰财遇害促使纽约地铁加装新型闸机",
+      "summary": "<figure><img height=\"540\" src=\"https://x0.ifengimg.com/ucms/2026_51/02CB7BE12F854CBC45AE662434E7798FD8BBF911_size129_w960_h540.jpg\" width=\"960\" /></figure><p>当地时间12月15日，美国纽约州州长凯西·霍楚尔（Kathy Hochul）在曼哈顿举行的新闻发布会上表示，在中国公民梁杰财遇害案发生后，她决定增加安装新型闸机的地铁站数量，以缓解公众的安全忧虑。</p><p>纽约州当天官方宣布，将扩大地铁新型闸机安装计划，在纽约市另外50个地铁站安装新型闸机。此前，相关部门计划在150个地铁站安装此类闸机，以取代传统的金属旋转闸机。</p><p>根据新计划，到2029年底，纽约市将有200个地铁站安装这种新型闸机。</p><p>长期以来，纽约当地有关部门一直将“逃票”视为一个顽疾，认为它在地铁系统中营造出一种“无法无天”的氛围。他们指出，相比现有的旋转闸机（乘客可以从下方钻过或直接翻越），更现代化的闸机门将更难被绕过。</p><p>已公开的",
+      "link": "https://news.ifeng.com/c/8ythZ4gw2LJ",
+      "published": "Wed, 16 Dec 2026 01:18:24 GMT"
     },
     {
       "source": "财新网",
-      "title": "日本检方对张雨轩启动精神鉴定 案件更多细节披露",
-      "summary": "<blockquote><p>对张雨轩的鉴定留置将持续约三个月，至2027年3月15日结束</p></blockquote><br />\n       <p>　　<b>【财新网】</b>东京马喰町站推人坠轨致死案发生两周后，日本检方开始对涉嫌杀人的中国籍留学生张雨轩进行精神鉴定。</p>\n<p>　　当地时间12月14日，日本东京地方检察厅披露，已于当日对张雨轩启动鉴定留置，以查明其作案时是否具备刑事责任能力。目前认定结果尚未公布。</p>\n<p>　　据共同社报道，对张雨轩的鉴定留置将持续约三个月，至2027年3月15日结束。东京地方检察厅将根据精神鉴定结果等决定是否对其提起公诉。另据东京警视厅透露，张雨轩在被捕之初承认了相关犯罪嫌疑，随后转为保持沉默。</p>",
-      "link": "https://international.caixin.com/2026-12-16/102515856.html",
-      "published": "Tue, 15 Dec 2026 23:14:11 GMT"
+      "title": "习近平出席特朗普晚宴：继续把稳中美关系这艘大船的航向",
+      "summary": "<blockquote><p>和习近平的这场互动，也是美国今年主办G20峰会期间，特朗普与外方领导人安排的唯一一场一对一晚宴</p></blockquote><br />\n       <p>　　<b>【财新网】</b>当地时间12月15日晚，国家主席习近平在迈阿密多拉尔庄园应邀出席美国总统特朗普举行的晚宴，两国元首就中美关系及共同关心的问题深入交换意见，达成重要共识。</p>\n<p>　　习近平感谢特朗普总统热情友好接待，祝贺二十国集团峰会取得成功。习近平指出，今年是中美关系历史性、标志性的一年。我同特朗普总统4次会晤，共同引领双方积极探索中美两个大国正确相处之道，确立了基于尊重、公平、对等的建设性战略稳定关系新定位，造福两国、惠及世界。双方要坚持建设性战略稳定关系定位不动摇，尊重彼此核心利益和重大关切，继续把稳中美关系这艘大船的航向。</p>",
+      "link": "https://international.caixin.com/2026-12-16/102515950.html",
+      "published": "Wed, 16 Dec 2026 04:22:42 GMT"
     },
     {
       "source": "财新网",
-      "title": "全国最低工资上调加速 11省两年连涨",
-      "summary": "<blockquote><p>2025年全国绝大多数省份已上调最低工资标准，今年又有14个省份进行调整，月最低工资标准最高档平均增幅接近7%</p></blockquote><br />\n       <p>　　<b>【财新网】</b>12月以来，内蒙古、黑龙江、安徽、重庆、四川、西藏等六个省份开始执行最新的最低工资标准。自此，在2025年全国绝大多数省份都已上调最低工资标准的基础上，今年又有14个省份进行调整。其中除江苏、浙江、陕西外，均为两年连涨。</p>\n<p>　　从今年上调的大部分省份情况看，可见调整频率加快。例如，安徽省人民政府办公厅宣布，12月1日起调整全省最低工资标准。这是继2025年9月1日以来的第二次上调，前一次还是2023年3月1日。</p>",
-      "link": "https://www.caixin.com/2026-12-16/102515828.html",
-      "published": "Tue, 15 Dec 2026 23:00:00 GMT"
+      "title": "未经审视的经济学不值得读｜带着问题去读书",
+      "summary": "<blockquote><p>阅读之旅并不必然需要长久坚持，而可以只在一念之间，经由翻开书页或者滑动屏幕，开启或然、应然与实然之间的连接，触及心智与感受温度</p></blockquote><br />\n       <p>　　<b>【前记：</b>这是一部以学理为骨、以经验为证的经济学札记。作者以经济学为线索、以跨学科方法为路径，对个体行为、社会结构、全球变迁展开观察和研究，主张经济学必须回到制度约束、行为逻辑与历史演化的真实场景，避免技术化抽象与情绪化判断。】</p>\n<p>　　作为一名接受过十年经济学科班训练的研究者，我曾认为，真实的生活世界绝不像经济学理论所假设的那样稳定、理性、高效，甚至不应该将经济学视为一门纯粹的科学。但我也曾设想，接受过最基本经济学教育的人之间存在一些共同接纳、信守的基本原则，例如关注选择，重视合作，支持交换。</p>",
+      "link": "https://mini.caixin.com/2026-12-16/102515948.html",
+      "published": "Wed, 16 Dec 2026 04:17:41 GMT"
     },
     {
       "source": "财新网",
-      "title": "财经早知道｜11 月经济数据出炉：一线城市新房二手房同比转正",
-      "summary": "<blockquote><p>推荐：新一代全国产超节点发布 提升我国算力供给能力；京沪高铁最快4小时8分钟，和谐号退出</p></blockquote><br />\n        早上好，今天是12月16日星期三。过去24小时，哪些财经新闻对普通人影响更大，未来又有什么焦点事件被市场密切关注，早知道栏目从新闻汇总到快速解读，为你一网打尽。 <strong>24小时热点</strong> <p><strong>《求是》杂志发表习近平总书记重要文章《扎扎实实建设现代化产业体系》</strong>。文章指出，<strong>现代化产业体系的骨干是先进制造业。要保持制造业合理比重、大力发展先进制造业。</strong>扎实推进新型工业化，加快建设制造强国。实施产业基础再造工程和重大技术装备攻关工程，支持专精特新企业发展，构建新一代信息技术、人工智能、生物技术、新能源、高端装备等一批新的增长引擎。</p>\n<p>11 月经济数据出炉，<strong>国民经济运行总体平稳‌</strong>、向新向优态势明显。<a href=\"https://economy.caixin.com/2026-12",
-      "link": "https://finance.caixin.com/2026-12-16/102515850.html",
-      "published": "Tue, 15 Dec 2026 22:38:57 GMT"
+      "title": "能源内参｜协鑫集团及实控人朱共山因涉嫌信披违法被立案调查；迈阿密G20峰会通过共同宣言 未提淘汰石化能源目标",
+      "summary": "<blockquote><p>四川航空系统又一高管被查 近一年已有9人落马；京沪高铁再提速10分钟 最快4小时8分钟</p></blockquote><br />\n       <p>　　<b>【财新网】</b></p>\n<p>　　<b>协鑫集团及实控人朱共山因涉嫌信披违法被立案调查</b></p>\n<p>　　协鑫集成（002506.SZ）12月15日消息，协鑫集成、控股股东协鑫集团及实际控制人朱共山先生于当日收到中国证监会《立案告知书》，因涉嫌信息披露违法违规，证监会决定对三方立案调查。该公司在公告中称，公司目前尚未收到中国证监会的最终调查结论，立案调查事项的最终调查结果将以中国证监会出具的结论为准。目前，公司及控股股东各项生产经营活动均正常开展，上述事项不会对公司及控股股东的正常生产经营活动产生影响。</p>",
+      "link": "https://www.caixin.com/2026-12-16/102515942.html",
+      "published": "Wed, 16 Dec 2026 03:57:37 GMT"
+    },
+    {
+      "source": "财新网",
+      "title": "纽约联储行长威廉姆斯：2027年美国应该继续收紧货币政策",
+      "summary": "<blockquote><p>人工智能热潮带来的价格压力已经成为通胀的持续驱动因素，人工智能供应链的供需平衡可能需要相当长的时间才能恢复</p></blockquote><br />\n       <p>　　<b>【财新网】</b>在12月加息之后，美联储联邦公开市场委员会（FOMC）成员继续密集释放鹰派信号。12月15日，纽约联储行长威廉姆斯在一场演讲中表示，2027年美联储应该继续收紧货币政策。</p>\n<p>　　威廉姆斯在纽约举办的中央银行家学院研讨会上表示，美国处于双轨经济状态，一方面人工智能推动了强劲的消费支持，另一方面，住宅投资和非人工智能相关产业的投资则相对疲软。</p>\n<p>　　他表示，美国核心通胀迟迟没有下降，人工智能热潮带来的价格压力已经成为通胀的持续驱动因素，人工智能供应链的供需平衡可能需要相当长的时间才能恢复。威廉姆斯认为，当经济走强，劳动力市场稳健，通胀持续走高时，美联储应该在2027年进一步收紧政策。</p>",
+      "link": "https://international.caixin.com/2026-12-16/102515939.html",
+      "published": "Wed, 16 Dec 2026 03:53:35 GMT"
+    },
+    {
+      "source": "财新网",
+      "title": "深耕云南28年 54岁吉林省委统战部长邱江落马",
+      "summary": "<blockquote><p>2020年9月升任云南副省长，2025年7月转任吉林省委常委、统战部长至今</p></blockquote><br />\n       <p>　　<b>【财新网】</b>12月16日，中央纪委国家监委网站通报：吉林省委常委、统战部部长邱江涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。</p>\n<p>　　至此，2026年中央纪委国家监委已公布65名中管干部落马的消息，此前64人分别是：<a href=\"https://china.caixin.com/2026-01-05/102400365.html\" rel=\"noopener\" target=\"_blank\">田学斌</a>、<a href=\"https://china.caixin.com/2026-01-08/102401815.html\" rel=\"noopener\" target=\"_blank\">李旭</a>、<a href=\"https://www.caixin.com/2026-01-19/102405592.html\" rel=\"noopener\" target=\"_b",
+      "link": "https://china.caixin.com/2026-12-16/102515935.html",
+      "published": "Wed, 16 Dec 2026 03:44:17 GMT"
+    },
+    {
+      "source": "财新网",
+      "title": "从“数据可信”到“智能可信”：以可信AI空间释放医保数据要素价值",
+      "summary": "<blockquote><p>医保数据体量庞大、连续性强、价值密度高。如何在确保数据安全的前提下，用好AI工具，成为医保数智赋能必须回应的命题。医保行业可信AI空间的构想，正是在这一背景下提出的系统性解决方案</p></blockquote><br />\n    <dl class=\"media_pic\">\n     <dt><img class=\"cx-img-loader\" src=\"https://img.caixin.com/2025-03-08/174139670781583_840_560.jpg\" /></dt>\n     <dd>当前，新质生产力加速发展，数据、算力、算法正在重塑医疗、医保、医药协同发展和治理的模式。图：视觉中国</dd>\n    </dl>\n   <br />\n       <p>　　2026年11月，国家医保局2026创新药高质量发展大会提出，国家医保局将加快培育可信数据空间，构建医保行业可信AI空间，推动基础科学数据集、高质量语料库汇聚，促进人工智能等创新科研范式应用，为民众健康福祉作出医保贡献。</p>\n<p>　　当前，新质生产力加速发展，数据、",
+      "link": "https://opinion.caixin.com/2026-12-16/102515925.html",
+      "published": "Wed, 16 Dec 2026 02:56:43 GMT"
+    },
+    {
+      "source": "财新网",
+      "title": "【市场动态】美国核心生产者价格稳健上涨能源冲击持续传导",
+      "summary": "<blockquote><p>PPI中的若干分项尤其受到美联储关注，因为这些分项被纳入其看重的通胀指标个人消费支出(PCE)价格指数的计算</p></blockquote><br />\n    <dl class=\"media_pic\">\n     <dt><img class=\"cx-img-loader\" src=\"https://img.caixin.com/2026-12-16/179738989840581_840_560.jpg\" /></dt>\n     <dd>当地时间2026年11月2日，美国缅因州埃尔斯沃思，司机们在加油站为车辆加油。图：视觉中国</dd>\n    </dl>\n   <br />",
+      "link": "https://database.caixin.com/2026-12-16/102515924.html",
+      "published": "Wed, 16 Dec 2026 02:55:05 GMT"
+    },
+    {
+      "source": "财新网",
+      "title": "张学良的悲剧：从个人伦理到政治理性｜纪念",
+      "summary": "<blockquote><p>个人道德不能代替政治理性，个人情谊不能代替政治保障。在政治舞台上，真正能够制约权力的，不是掌权者的个人善意，而是足以制衡权力的政治力量和制度机制</p></blockquote><br />\n       <p>　　1991年6月4日，我陪父亲吕正操在纽约会见了与他阔别半个多世纪的张学良。当时，我正在哈佛大学做博士后研究。刚满90岁的少帅，看上去不过是一个普普通通的老人。经历了54年的幽禁，他既没有怨天尤人，也没有自怜自哀，唯独对自己未能亲身参加抗日战争抱有深深的遗憾。</p>\n<p>　　父亲安慰自己昔日的校长和老师：不必遗憾。你发动了西安事变，促成了国共两党的合作抗日。多少原东北军将士替你投入了抗战的烽火之中，还有什么可遗憾的呢？</p>",
+      "link": "https://mini.caixin.com/2026-12-16/102515920.html",
+      "published": "Wed, 16 Dec 2026 02:48:54 GMT"
+    },
+    {
+      "source": "财新网",
+      "title": "【市场动态】巴西、加拿大和墨西哥拟组建联盟 抗衡特朗普在美洲扩大影响力",
+      "summary": "<blockquote><p>一位知情人士称，卢拉上个月与卡尼会晤后提议举行三方会议</p></blockquote><br />",
+      "link": "https://database.caixin.com/2026-12-16/102515918.html",
+      "published": "Wed, 16 Dec 2026 02:45:12 GMT"
+    },
+    {
+      "source": "财新网",
+      "title": "【华尔街原声】安联首席经济顾问：美国已无财政空间救助科技业",
+      "summary": "<blockquote><p>市场低估AI行业循环融资及隐性杠杆风险，一旦发生危机，美联储亦缺乏直接干预工具</p></blockquote><br />\n  \n  \n  \n  \n <br /><video controls=\"\" poster=\"\" preload=\"metadata\" src=\"https://database.caixin.com/2026-12-16/v0dc35g10000dcgvgkla0ncelf7aturg\"></video><br />",
+      "link": "https://database.caixin.com/2026-12-16/102515916.html",
+      "published": "Wed, 16 Dec 2026 02:39:49 GMT"
+    },
+    {
+      "source": "财新网",
+      "title": "【华尔街原声】纽约联储主席：2027年或有必要进一步加息",
+      "summary": "<blockquote><p>AI投资热潮带来的价格压力已具有持续性，预计美国通胀率直至2029年才会回落至2%</p></blockquote><br />\n  \n  \n  \n  \n <br /><video controls=\"\" poster=\"https://img.caixin.com/2026-12-16/179738871295565.jpg\" preload=\"metadata\" src=\"https://database.caixin.com/2026-12-16/v03c35g10000dcguqjda0nc52gjo35jg\"></video><br />",
+      "link": "https://database.caixin.com/2026-12-16/102515914.html",
+      "published": "Wed, 16 Dec 2026 02:36:10 GMT"
+    },
+    {
+      "source": "财新网",
+      "title": "【市场动态】人民币2011年来最长连涨面临考验 结汇与利差逆风或拖慢明年升势",
+      "summary": "<blockquote><p>人民币本轮涨势有望创下2011年以来最长季度连涨纪录，持续时间已超过2016年底以来的前三轮周期</p></blockquote><br />",
+      "link": "https://database.caixin.com/2026-12-16/102515911.html",
+      "published": "Wed, 16 Dec 2026 02:18:53 GMT"
+    },
+    {
+      "source": "财新网",
+      "title": "年末经济运行有何不同：11月经济数据解读",
+      "summary": "<blockquote><p>工业生产环比有所加快，新增订单和原材料采购却未同步改善；消费进入传统旺季，社零同比增速却低于前三季度；投资环比降幅有所收窄，建筑安装工程投资同比降幅仍在扩大</p></blockquote><br />\n    <dl class=\"media_pic\">\n     <dt><img class=\"cx-img-loader\" src=\"https://img.caixin.com/2026-12-16/179738745701565_840_560.jpg\" /></dt>\n     <dd>进入11月，企业生产节奏通常随着年末订单交付和销售备货而加快。图：视觉中国</dd>\n    </dl>\n   <br />\n       <p>　　年末经济活动的变化，为观察当前经济运行及其后续走势提供了一个重要窗口。临近年底，企业通常加快生产交付，商家集中促销备货，建设项目加紧施工。今年11月，这些季节性特征仍然存在，但部分领域的旺季表现与往年有所不同。工业生产环比有所加快，新增订单和原材料采购却未同步改善；消费进入传统旺季，社零同比增速却低于前三季度；投资环比",
+      "link": "https://opinion.caixin.com/2026-12-16/102515908.html",
+      "published": "Wed, 16 Dec 2026 02:14:32 GMT"
+    },
+    {
+      "source": "财新网",
+      "title": "征服日耳曼的雄心｜日耳曼人早年那些事⑧",
+      "summary": "<blockquote><p>奥古斯都决定要征服日耳曼人，把西起莱茵河，东到易北河，南起多瑙河，北至北海，这片方圆35万平方公里的土地收入囊中。这个重任交给谁呢？奥古斯都想了半天，决定派他的两个继子提比略和德鲁苏斯带兵出征</p></blockquote><br />\n       <p>　　<b>《日耳曼人早年那些事》“财新mini+”连载中，查看<a href=\"https://key.caixin.com/topic/BQ02.000008077\" target=\"_blank\">已更新内容</a></b></p>\n<p>　　奥古斯都时期罗马帝国的领土扩张（公元前31年—公元14年）。图：Vikarna，Wikimedia Commons，CC BY-SA 4.0（注：图中部分中文译名与正文中的译名不完全一致）</p>\n<p>　　奥古斯都统治罗马帝国41年，对帝国体制作了大量改革，以顺应这个环地中海的庞大帝国的治理需要。我在这里只讲两件和我们的故事紧密相关的事情。</p>\n<p>　　这第一件事是重新规划行省。奥古斯都划出一部分行省归元老院管理，称为元老院行省。这些行省大多位于地中",
+      "link": "https://mini.caixin.com/2026-12-16/102515897.html",
+      "published": "Wed, 16 Dec 2026 02:11:59 GMT"
+    },
+    {
+      "source": "财新网",
+      "title": "促进金融市场繁荣将是政策重点",
+      "summary": "<blockquote><p>近期的四点变化反映出金融市场的持续繁荣还需要政策的侧重</p></blockquote><br />\n       <p>　　在宏观层面，2026年以来，金融市场作为融资渠道，在融资总量方面发挥的作用已经超过了信贷市场，同时以DR为基准的信贷定价机制的落地，令金融市场在融资定价方面的作用持续增强；在微观层面，居民的财富与金融市场也息息相关，金融资产价值的变化不仅会影响居民的福利体感，更会直接影响其消费预期。不过，近期的四点变化反映出金融市场的持续繁荣还需要政策的侧重。</p>\n<p>　　第一，跟随10月底政策利率的换锚，11月初同业自律也进行了换锚，由于此次机构换锚步调一致，市场资金面未受到持续扰动，11月货币市场隔夜利率中枢1.29%（DR001），与上月基本持平。央行在基础货币投放方面也延续宽松取向，11月末基础货币同比增速6.5%，仅较上月降了0.5%。因此，从央行货币投放与市场资金利率的量价变化情况来看，宽松的政策环境没有出现明显变化。</p>\n\n<div class=\"lanmu_textend\">\n<p> 　　推荐进入<a href=\"http",
+      "link": "https://opinion.caixin.com/2026-12-16/102515894.html",
+      "published": "Wed, 16 Dec 2026 02:08:33 GMT"
+    },
+    {
+      "source": "财新网",
+      "title": "迈阿密G20峰会通过共同宣言 未提淘汰石化能源目标",
+      "summary": "<blockquote><p>巴西左翼总统卢拉在G20会议发言中抨击了本届G20峰会史上首次放弃气候变化目标</p></blockquote><br />\n       <p>　　<b>【财新网】</b>美东时间12月15日，为期两天的二十国集团（G20）领导人第二十一次峰会在美国迈阿密闭幕。</p>\n<p>　　在G20的多边峰会闭幕后，中国国家主席习近平和美国总统特朗普在同一会场举行了中美元首的一对一会晤和晚宴。</p>\n<p>　　当天上午的两场G20全体会议分别以“能源富足”和“创新”为主题。习近平在会议讲话中指出，当前国际能源格局深度调整，机遇和挑战交织叠加。二十国集团应当坚持多措并举，合力实现全球能源共享富足的美好愿景。一是大力提高能源可及性，优先关注解决发展中国家需求，建设高效、普惠、可负担、有韧性的国际能源供给体系；二是切实维护能源安全，加强政策沟通和协调，维护全球能源市场稳定，保障能源通道畅通，提升能源产业链供应链韧性；三是稳步推进能源转型，支持各国基于本国国情和发展阶段自主选择能源转型路径，发达国家应该切实履行承诺，为发展中国家提供支持；四是积极开展矿产合作，帮助发展中",
+      "link": "https://international.caixin.com/2026-12-16/102515884.html",
+      "published": "Wed, 16 Dec 2026 01:50:43 GMT"
+    },
+    {
+      "source": "财新网",
+      "title": "从流量到存量：“城市价值表”如何衡量城市",
+      "summary": "<blockquote><p>城市是多类资产并存，同时承担债务的综合经济体，需要一把可货币化、可加减、可横向比较、可逐年追踪的尺子</p></blockquote><br />\n       <h2 class=\"cx-app-content-subheads\">GDP 之外的缺口</h2>\n<p>　　衡量城市，长期沿用 GDP 这把尺子。它记录一年创造的增加值，长期构成地方发展绩效的核心标尺；在工业化与城镇化快速扩张阶段足够有效——工厂、道路、人口，增量本身即是进步。</p>\n<p>　　进入存量提质阶段，其局限渐显。城市同时面对房地产调整、地方债务化解与产业迭代，GDP 只记当年新增，既不反映历年积累的存量资产，也不反映其背负的债务。重复拆建计入当期 GDP，真实财富未必增加；产业升级、公共服务改善与生态修复带来的区位价值上升，往往不进入当期 GDP，却实质增厚家底。传统榜单以主观赋权打分，结果无量纲，长于排序而短于比较：分值不可换算为货币，分项无法加总，城市间差距的倍数读不出来，负债与存量资产基本不在考察范围。</p>",
+      "link": "https://opinion.caixin.com/2026-12-16/102515883.html",
+      "published": "Wed, 16 Dec 2026 01:49:33 GMT"
+    },
+    {
+      "source": "财新网",
+      "title": "考古学家如何通过牙齿寻“人”？｜科学",
+      "summary": "<blockquote><p>不同古人类群体的蛋白质在氨基酸组成上存在细微差异，这些差异就像辨认古人类身份的“分子标记”，为判断它们之间的演化关系提供新的线索</p></blockquote><br />\n       <p>　　如果我告诉你，通过几颗小小的牙齿化石，就能揭开距今数十万年前古人类的神秘面纱，你会不会感到惊讶？</p>\n<p>　　这正是我们最近完成的一项研究：通过对9颗古人类牙齿化石的多学科交叉研究，在广西崇左地区发现了距今约32.4万年至18.4万年的直立人存在的证据。这也是目前我国已知年代最晚的直立人化石记录。相关成果近日在线发表于国际学术期刊《自然》。</p>\n<p>　　说起直立人，乍一听可能觉得陌生。其实，家喻户晓的北京猿人，就是东亚直立人的一支。有人会问，广西崇左发现的这个“已知年代最晚”的直立人，和北京猿人有什么关系？和我们现代人有什么关系？</p>\n<p>　　这正是古人类考古令人着迷之处：从化石的碎片中，一点点拼凑出“我们从哪里来”的真相。</p>\n<h2 class=\"cx-app-content-subheads\">关于“人”的概念</h2>\n<p>",
+      "link": "https://mini.caixin.com/2026-12-16/102515880.html",
+      "published": "Wed, 16 Dec 2026 01:46:41 GMT"
+    },
+    {
+      "source": "财新网",
+      "title": "今日开盘：两市双双低开 沪指跌幅0.53%",
+      "summary": "<blockquote><p>沪指开盘报3608.43点，跌幅0.53%；深成指报10694.15点，跌幅0.72%</p></blockquote><br />\n       <p>财新网12月16日电:沪指开盘报3608.43点，跌幅0.53%。</p>\n<p>深成指报10694.15点，跌幅0.72%；创业板指报2309.03点，跌幅0.86%；中小板指报6792.64点，跌幅0.78%。</p>\n<p>盘面上，银行领涨，农林牧渔、公用事业、交通运输、煤炭、环保等板块涨幅居前，电子领跌，商贸零售、综合、计算机、社会服务、传媒等走弱。</p>\n<p>消息面上，习近平表示，坚持互利共赢，让智能技术安全可靠普惠；美越贸易协定在G20峰会达成，86层河内特朗普大厦项目快速获批；中央财办表示，房地产新模式制度文件已全部出齐；11月经济数据出炉，一线城市新房二手房同比转正；新一代全国产超节点发布，提升我国算力供给能力；京沪高铁最快4小时8分钟，和谐号退出；长鑫科技表示，拟25亿元至50亿元回购公司股份。</p>",
+      "link": "https://finance.caixin.com/2026-12-16/102515875.html",
+      "published": "Wed, 16 Dec 2026 01:29:53 GMT"
+    },
+    {
+      "source": "央视网",
+      "title": "取暖医疗餐饮保障到位 记者探访会宁震中安置点 - 央视网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE9yUS1fZEpnVDlpM0RaNVo1UFlucmtIV2pWWjV3N1IwblJtQ21lOERpT3ZGbXZ0YUhITHk4OVV3Yk5CcVNSZHBDWnVMTHJfVk50SHFGVm02WEluTUpOMjdqTWJSQ3BuTXlYbzJleFdIX2NhMC1RRXpMZg?oc=5\" target=\"_blank\">取暖医疗餐饮保障到位 记者探访会宁震中安置点</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">央视网</font>",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9yUS1fZEpnVDlpM0RaNVo1UFlucmtIV2pWWjV3N1IwblJtQ21lOERpT3ZGbXZ0YUhITHk4OVV3Yk5CcVNSZHBDWnVMTHJfVk50SHFGVm02WEluTUpOMjdqTWJSQ3BuTXlYbzJleFdIX2NhMC1RRXpMZg?oc=5",
+      "published": "Wed, 16 Dec 2026 02:31:25 GMT"
     },
     {
       "source": "央视网",
@@ -103,10 +376,31 @@
     },
     {
       "source": "央视网",
+      "title": "生活服务台：雨雪天气低速行车 不要猛打方向 - 央视网",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE9odk9zQ3JZZVRuTTdJaURXZFZGb3lkUngwZkthLU1SSWoxV21JekZTOTZWcXByODljTHVfdmV1VlhpWWZOSkZzYXFWUkQ0VlhVX2ppRURHZE5VbzgtSkl5S3lIM0d0X1Q3ZjNEVzlLQmtBbWUydGdyTw?oc=5\" target=\"_blank\">生活服务台：雨雪天气低速行车 不要猛打方向</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">央视网</font>",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9odk9zQ3JZZVRuTTdJaURXZFZGb3lkUngwZkthLU1SSWoxV21JekZTOTZWcXByODljTHVfdmV1VlhpWWZOSkZzYXFWUkQ0VlhVX2ppRURHZE5VbzgtSkl5S3lIM0d0X1Q3ZjNEVzlLQmtBbWUydGdyTw?oc=5",
+      "published": "Wed, 16 Dec 2026 03:33:45 GMT"
+    },
+    {
+      "source": "央视网",
       "title": "国家统计局：发展新质生产力成为投资重点 - 央视网",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFBuSHBPc3B4bDB1WDJKdElFR0J0emYxNTRjald2ckVhWW5sM0dPeXRGdHBud0ZBdVFfN0dWb3hxYnVFSldRMnQ1WGJtZ0lQU3JQV1hJcjMtTGNvZnRuY2o4TTVrUl9BMUpRUkJCUnp1T2FqTXJVMS1Gcg?oc=5\" target=\"_blank\">国家统计局：发展新质生产力成为投资重点</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">央视网</font>",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBuSHBPc3B4bDB1WDJKdElFR0J0emYxNTRjald2ckVhWW5sM0dPeXRGdHBud0ZBdVFfN0dWb3hxYnVFSldRMnQ1WGJtZ0lQU3JQV1hJcjMtTGNvZnRuY2o4TTVrUl9BMUpRUkJCUnp1T2FqTXJVMS1Gcg?oc=5",
       "published": "Tue, 15 Dec 2026 16:18:10 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+      "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 16 Dec 2026 02:34:59 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "G20 exposes rifts between Trump and allies on Russia",
+      "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+      "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 16 Dec 2026 01:44:27 GMT"
     },
     {
       "source": "BBC",
@@ -117,10 +411,10 @@
     },
     {
       "source": "BBC",
-      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-      "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
-      "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 15 Dec 2026 18:22:58 GMT"
+      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+      "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 15 Dec 2026 18:02:43 GMT"
     },
     {
       "source": "BBC",
@@ -135,6 +429,13 @@
       "summary": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
       "link": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 15 Dec 2026 19:32:53 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
+      "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 15 Dec 2026 18:22:58 GMT"
     },
     {
       "source": "BBC",
@@ -165,67 +466,25 @@
       "published": "Tue, 15 Dec 2026 17:42:03 GMT"
     },
     {
-      "source": "Reuters",
-      "title": "Lutnick blames Biden as US senators scrutinize his China chip record - Reuters",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ1A4TUZyTldtMHJnQ2UwNDB1Z240OE9TQ0p3V1NadlNSeXhUdmpidElfc0pIdVBxZUVSWDdyTFQwbGNRZXVEMU5qSENPdGN6Zms4LURBT3B5YlNEV0lTSHltV0QtQlJra0N3WlhoTU5sOVlHc1dsR1BkY3p1Vm5welFGLWV2aGlGYzMyeXFvRjJiZDZmU0VSVVloOHZtSlBXV2RYRjNBUjFMQW9USnRKeUlqNWt4QTlzcHc?oc=5\" target=\"_blank\">Lutnick blames Biden as US senators scrutinize his China chip record</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ1A4TUZyTldtMHJnQ2UwNDB1Z240OE9TQ0p3V1NadlNSeXhUdmpidElfc0pIdVBxZUVSWDdyTFQwbGNRZXVEMU5qSENPdGN6Zms4LURBT3B5YlNEV0lTSHltV0QtQlJra0N3WlhoTU5sOVlHc1dsR1BkY3p1Vm5welFGLWV2aGlGYzMyeXFvRjJiZDZmU0VSVVloOHZtSlBXV2RYRjNBUjFMQW9USnRKeUlqNWt4QTlzcHc?oc=5",
-      "published": "Tue, 15 Dec 2026 20:42:48 GMT"
+      "source": "BBC",
+      "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+      "summary": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
+      "link": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 16 Dec 2026 00:23:55 GMT"
+    },
+    {
+      "source": "BBC",
+      "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
+      "summary": "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.",
+      "link": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 16 Dec 2026 00:25:42 GMT"
     },
     {
       "source": "Reuters",
-      "title": "Trump rejects global AI rules at G20 as Xi, Europeans urge cooperation - Reuters",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPb081NWRjeV9RZzBUT0tiRU12Q0hoc1V6Zm5Qd3NXOEdPdkhoQkRwUERncXdQUEptQTFiTWdsdDlSQ19zRVMxOV9hLTJLdHpPb3ROREpZZkNfMEZSaXlJdnB6bGVfa01rUWRmdVozdjVhNmdUc25ST3d1MUYyUV9aNElHdG0xSUVXTUU2Uk8xUURkS2V6UzV1QU8yUnVtdjAyRXMwNjNn?oc=5\" target=\"_blank\">Trump rejects global AI rules at G20 as Xi, Europeans urge cooperation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb081NWRjeV9RZzBUT0tiRU12Q0hoc1V6Zm5Qd3NXOEdPdkhoQkRwUERncXdQUEptQTFiTWdsdDlSQ19zRVMxOV9hLTJLdHpPb3ROREpZZkNfMEZSaXlJdnB6bGVfa01rUWRmdVozdjVhNmdUc25ST3d1MUYyUV9aNElHdG0xSUVXTUU2Uk8xUURkS2V6UzV1QU8yUnVtdjAyRXMwNjNn?oc=5",
-      "published": "Tue, 15 Dec 2026 22:56:42 GMT"
-    },
-    {
-      "source": "Reuters",
-      "title": "US Border Patrol agent charged with murder in Alex Pretti killing - Reuters",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUkd4MVBBV3JKcWZFWFFMVGFwM0NhZTZaRTE3dm1XSkgxYzgyNlF2N0djQ0djUFcybWcyMDhTWF9VTXN4T0F4d0xvNmVtNWZTNFY5dkZ3QmJXQmoteGw5dEJ2LXpJZU0wVWFNYjl4OC1RcDFqN1ZHbE5BVlhLWmxsN19RSW50TUZpcnhqTjlBbGdiVXphWEFfejY5WmhuUDRkNmNIRXB5QmxXZHc?oc=5\" target=\"_blank\">US Border Patrol agent charged with murder in Alex Pretti killing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUkd4MVBBV3JKcWZFWFFMVGFwM0NhZTZaRTE3dm1XSkgxYzgyNlF2N0djQ0djUFcybWcyMDhTWF9VTXN4T0F4d0xvNmVtNWZTNFY5dkZ3QmJXQmoteGw5dEJ2LXpJZU0wVWFNYjl4OC1RcDFqN1ZHbE5BVlhLWmxsN19RSW50TUZpcnhqTjlBbGdiVXphWEFfejY5WmhuUDRkNmNIRXB5QmxXZHc?oc=5",
-      "published": "Tue, 15 Dec 2026 21:45:47 GMT"
-    },
-    {
-      "source": "Reuters",
-      "title": "MetLife reveals data breach as cyber hacks jump at life insurers - Reuters",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQRnZ3Rkp4UW1rQ0ZCWS1qelFidTBkeGE4cGp1Z1BpM0xvcmRUUXdkOXltcU10Mk5Kc3gxc2ZDelpGcWZzbUhEeTZDN3BRZHFFUGF2QnY4QXlyNThxSFdxMjBRRGoycFE2WE9WWndpTVdsRXk1bzFNT3J4X1Z2WnNZTU1BZUxuZlhsdTQ4Z0FramhfMHRKM0oyeFE4Q1NkYTg?oc=5\" target=\"_blank\">MetLife reveals data breach as cyber hacks jump at life insurers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRnZ3Rkp4UW1rQ0ZCWS1qelFidTBkeGE4cGp1Z1BpM0xvcmRUUXdkOXltcU10Mk5Kc3gxc2ZDelpGcWZzbUhEeTZDN3BRZHFFUGF2QnY4QXlyNThxSFdxMjBRRGoycFE2WE9WWndpTVdsRXk1bzFNT3J4X1Z2WnNZTU1BZUxuZlhsdTQ4Z0FramhfMHRKM0oyeFE4Q1NkYTg?oc=5",
-      "published": "Tue, 15 Dec 2026 18:03:39 GMT"
-    },
-    {
-      "source": "Reuters",
-      "title": "Dollar hovers around one-year high ahead of central bank meetings - Reuters",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOdEVqRnFqNDk3VHdQdGV4a2xwbTRLUmR2YzZxdzBTV2JyMkV5ZVpady1BdjRoZTVlZ3JDMjlWd2F1bkZ0RGRHblZKRHFod1MyY01zMnIwWVh5MWc0U0Z6alJWUGpxeHc4QjRuXzYxNUVSOTRMN0NPS2ZDai1Wdkl6LXZOM3NKWWI3cFRuRGNzOW5aZTEwblVUbkVzMUs5UmNneEVqOWFhQXV4SDdG?oc=5\" target=\"_blank\">Dollar hovers around one-year high ahead of central bank meetings</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdEVqRnFqNDk3VHdQdGV4a2xwbTRLUmR2YzZxdzBTV2JyMkV5ZVpady1BdjRoZTVlZ3JDMjlWd2F1bkZ0RGRHblZKRHFod1MyY01zMnIwWVh5MWc0U0Z6alJWUGpxeHc4QjRuXzYxNUVSOTRMN0NPS2ZDai1Wdkl6LXZOM3NKWWI3cFRuRGNzOW5aZTEwblVUbkVzMUs5UmNneEVqOWFhQXV4SDdG?oc=5",
-      "published": "Tue, 15 Dec 2026 20:40:22 GMT"
-    },
-    {
-      "source": "Reuters",
-      "title": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive - Reuters",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5\" target=\"_blank\">Gold rises on bargain hunting; inflation fears keep Fed hike bets alive</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
-      "published": "Tue, 15 Dec 2026 19:19:22 GMT"
-    },
-    {
-      "source": "Reuters",
-      "title": "India's top court asks for Air India crash report to be submitted privately - Reuters",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNdllWUzNQVUE4MVpHMWt3TmZSUDZGd2k4eEQ4YWhJUzJOUUszYnBfZ1EzdFdwcTc5OGVMQWp2MjNLNzNZZzJsck4yLXZuT0hvMDNyVF9NdzF6SEE5R01DY2JZQ0puZHlrQ2lpcHBCck8wZnpNcTJuTk9XSlp1d203cmRUcU1wa3JpLWdyTU1rZHFKRTc3aW9NbGdzUDg3bEhtMFE0SmpZeWJTRTBKOWxWMURn?oc=5\" target=\"_blank\">India's top court asks for Air India crash report to be submitted privately</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdllWUzNQVUE4MVpHMWt3TmZSUDZGd2k4eEQ4YWhJUzJOUUszYnBfZ1EzdFdwcTc5OGVMQWp2MjNLNzNZZzJsck4yLXZuT0hvMDNyVF9NdzF6SEE5R01DY2JZQ0puZHlrQ2lpcHBCck8wZnpNcTJuTk9XSlp1d203cmRUcU1wa3JpLWdyTU1rZHFKRTc3aW9NbGdzUDg3bEhtMFE0SmpZeWJTRTBKOWxWMURn?oc=5",
-      "published": "Tue, 15 Dec 2026 18:07:43 GMT"
-    },
-    {
-      "source": "Reuters",
-      "title": "GM reshuffles top brass, names Reuss vice chair and Anderson president - Reuters",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPeVBUYWFSUE05cGNHQmdkT3pvOGV1ZlpUSXZFQThwek9aa19XbS1aNjJqMmJzbmRnZnhOQXBVNGtyaC1IaVJpTTBjbDRmbl95NXFYaW5HYXpvWlhHSnliNzlVUGxJRDVGcmI5eDJJWHd0Si1lX0w1eDFiUjBjRmN4Q2plOTRZYy1WWFhkdFB5NEVUamx6T1pOTjRlNE1ZOU1MZHpfU0V6bDAzZ29qM21OQWk5U00?oc=5\" target=\"_blank\">GM reshuffles top brass, names Reuss vice chair and Anderson president</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeVBUYWFSUE05cGNHQmdkT3pvOGV1ZlpUSXZFQThwek9aa19XbS1aNjJqMmJzbmRnZnhOQXBVNGtyaC1IaVJpTTBjbDRmbl95NXFYaW5HYXpvWlhHSnliNzlVUGxJRDVGcmI5eDJJWHd0Si1lX0w1eDFiUjBjRmN4Q2plOTRZYy1WWFhkdFB5NEVUamx6T1pOTjRlNE1ZOU1MZHpfU0V6bDAzZ29qM21OQWk5U00?oc=5",
-      "published": "Tue, 15 Dec 2026 18:18:38 GMT"
-    },
-    {
-      "source": "Reuters",
-      "title": "Trump says Turkey qualifies for F-35 jets after S-400 pledge - Reuters",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOeXM0b25zazJxb0ZxUl8zZmYxS0tZMWFMMDJUS0ZSM0xueVYxdzlMbFgtQWZyTDlqNEpiRnhNaVNQWDdjN2VDZXVYeWE5cnk3RlBERURseFc3UVZ5XzdyZFdGRTI5UnptSE1rdGRNYzBWb2tvRzY2MEVMWXJHUFI5SkdhN09lNjVFSE5TZ2owaHNmSE93eDN2cHk3cmdPZw?oc=5\" target=\"_blank\">Trump says Turkey qualifies for F-35 jets after S-400 pledge</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeXM0b25zazJxb0ZxUl8zZmYxS0tZMWFMMDJUS0ZSM0xueVYxdzlMbFgtQWZyTDlqNEpiRnhNaVNQWDdjN2VDZXVYeWE5cnk3RlBERURseFc3UVZ5XzdyZFdGRTI5UnptSE1rdGRNYzBWb2tvRzY2MEVMWXJHUFI5SkdhN09lNjVFSE5TZ2owaHNmSE93eDN2cHk3cmdPZw?oc=5",
-      "published": "Tue, 15 Dec 2026 17:41:20 GMT"
+      "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say - Reuters",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5\" target=\"_blank\">Nvidia CEO Huang acknowledged more affairs with foreigners, sources say</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5",
+      "published": "Wed, 16 Dec 2026 03:13:34 GMT"
     },
     {
       "source": "Reuters",
@@ -236,6 +495,90 @@
     },
     {
       "source": "Reuters",
+      "title": "Trump, Xi and Europeans differ over global AI rules - Reuters",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPb081NWRjeV9RZzBUT0tiRU12Q0hoc1V6Zm5Qd3NXOEdPdkhoQkRwUERncXdQUEptQTFiTWdsdDlSQ19zRVMxOV9hLTJLdHpPb3ROREpZZkNfMEZSaXlJdnB6bGVfa01rUWRmdVozdjVhNmdUc25ST3d1MUYyUV9aNElHdG0xSUVXTUU2Uk8xUURkS2V6UzV1QU8yUnVtdjAyRXMwNjNn?oc=5\" target=\"_blank\">Trump, Xi and Europeans differ over global AI rules</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb081NWRjeV9RZzBUT0tiRU12Q0hoc1V6Zm5Qd3NXOEdPdkhoQkRwUERncXdQUEptQTFiTWdsdDlSQ19zRVMxOV9hLTJLdHpPb3ROREpZZkNfMEZSaXlJdnB6bGVfa01rUWRmdVozdjVhNmdUc25ST3d1MUYyUV9aNElHdG0xSUVXTUU2Uk8xUURkS2V6UzV1QU8yUnVtdjAyRXMwNjNn?oc=5",
+      "published": "Wed, 16 Dec 2026 03:05:47 GMT"
+    },
+    {
+      "source": "Reuters",
+      "title": "Lutnick blames Biden as US senators scrutinize his China chip record - Reuters",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ1A4TUZyTldtMHJnQ2UwNDB1Z240OE9TQ0p3V1NadlNSeXhUdmpidElfc0pIdVBxZUVSWDdyTFQwbGNRZXVEMU5qSENPdGN6Zms4LURBT3B5YlNEV0lTSHltV0QtQlJra0N3WlhoTU5sOVlHc1dsR1BkY3p1Vm5welFGLWV2aGlGYzMyeXFvRjJiZDZmU0VSVVloOHZtSlBXV2RYRjNBUjFMQW9USnRKeUlqNWt4QTlzcHc?oc=5\" target=\"_blank\">Lutnick blames Biden as US senators scrutinize his China chip record</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ1A4TUZyTldtMHJnQ2UwNDB1Z240OE9TQ0p3V1NadlNSeXhUdmpidElfc0pIdVBxZUVSWDdyTFQwbGNRZXVEMU5qSENPdGN6Zms4LURBT3B5YlNEV0lTSHltV0QtQlJra0N3WlhoTU5sOVlHc1dsR1BkY3p1Vm5welFGLWV2aGlGYzMyeXFvRjJiZDZmU0VSVVloOHZtSlBXV2RYRjNBUjFMQW9USnRKeUlqNWt4QTlzcHc?oc=5",
+      "published": "Tue, 15 Dec 2026 20:42:48 GMT"
+    },
+    {
+      "source": "Reuters",
+      "title": "Oracle jumps but US stocks close down as energy shares weigh - Reuters",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3A3Tl9NbTNHdExmQUhVQ1pIOUdqbFJtZFpPcjQydnBYTlpVdkktaHFiZE5DOV9SRGE3RXhtZUN2OHNnMjlYeThDZVJieUEzTXBmWkFPUm81WFFBQ0QyUlhlODZFQ0x3QVVWZDJQNmVhRTI4Mzk1LUd3RlZwRmw0eFZ5NENHUjZhdlBWWV8xMS1VWm5LWWd5MWYtZl9fZzlJTUZxNFN3?oc=5\" target=\"_blank\">Oracle jumps but US stocks close down as energy shares weigh</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3A3Tl9NbTNHdExmQUhVQ1pIOUdqbFJtZFpPcjQydnBYTlpVdkktaHFiZE5DOV9SRGE3RXhtZUN2OHNnMjlYeThDZVJieUEzTXBmWkFPUm81WFFBQ0QyUlhlODZFQ0x3QVVWZDJQNmVhRTI4Mzk1LUd3RlZwRmw0eFZ5NENHUjZhdlBWWV8xMS1VWm5LWWd5MWYtZl9fZzlJTUZxNFN3?oc=5",
+      "published": "Wed, 16 Dec 2026 00:55:21 GMT"
+    },
+    {
+      "source": "Reuters",
+      "title": "Mexico leaves G20 without US trade deal as tariffs weigh on manufacturers - Reuters",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxONE9VSkhUUE5rMVptWVdQV3ZFLWNhUDZHUEdzUDNiTElnczd0WVVIYjFCb3JRUzdLTU9Sd09yaFIwRWFvYWw1TGFwR3NWdTluSzd6U2JZTVBobVJ4NVA0SDRLQk9PcVRSTFl2WVlPWk80TFRKWW5VOFFpRGRsblRpN2RYZ3l1Z21VWW9URk1XOWFVQktyYTFnbDlKRVV2bkE3bUl3Z3k4VkRYSE9PcVN6RzVEQmR3R1hPbTUtUlZMWTNwVEF3YXhIYTd1d1JnUQ?oc=5\" target=\"_blank\">Mexico leaves G20 without US trade deal as tariffs weigh on manufacturers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONE9VSkhUUE5rMVptWVdQV3ZFLWNhUDZHUEdzUDNiTElnczd0WVVIYjFCb3JRUzdLTU9Sd09yaFIwRWFvYWw1TGFwR3NWdTluSzd6U2JZTVBobVJ4NVA0SDRLQk9PcVRSTFl2WVlPWk80TFRKWW5VOFFpRGRsblRpN2RYZ3l1Z21VWW9URk1XOWFVQktyYTFnbDlKRVV2bkE3bUl3Z3k4VkRYSE9PcVN6RzVEQmR3R1hPbTUtUlZMWTNwVEF3YXhIYTd1d1JnUQ?oc=5",
+      "published": "Tue, 15 Dec 2026 19:06:51 GMT"
+    },
+    {
+      "source": "Reuters",
+      "title": "India's top court asks for Air India crash report to be submitted privately - Reuters",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNdllWUzNQVUE4MVpHMWt3TmZSUDZGd2k4eEQ4YWhJUzJOUUszYnBfZ1EzdFdwcTc5OGVMQWp2MjNLNzNZZzJsck4yLXZuT0hvMDNyVF9NdzF6SEE5R01DY2JZQ0puZHlrQ2lpcHBCck8wZnpNcTJuTk9XSlp1d203cmRUcU1wa3JpLWdyTU1rZHFKRTc3aW9NbGdzUDg3bEhtMFE0SmpZeWJTRTBKOWxWMURn?oc=5\" target=\"_blank\">India's top court asks for Air India crash report to be submitted privately</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdllWUzNQVUE4MVpHMWt3TmZSUDZGd2k4eEQ4YWhJUzJOUUszYnBfZ1EzdFdwcTc5OGVMQWp2MjNLNzNZZzJsck4yLXZuT0hvMDNyVF9NdzF6SEE5R01DY2JZQ0puZHlrQ2lpcHBCck8wZnpNcTJuTk9XSlp1d203cmRUcU1wa3JpLWdyTU1rZHFKRTc3aW9NbGdzUDg3bEhtMFE0SmpZeWJTRTBKOWxWMURn?oc=5",
+      "published": "Tue, 15 Dec 2026 21:29:47 GMT"
+    },
+    {
+      "source": "Reuters",
+      "title": "INWIT's top shareholders launch $1.97 billion buyout offer to take firm private - Reuters",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSHI1SHY5dzlZUWF5QlNDYUZfdnRreHF3QUdtaHc3SWo1ZTJCcnBRR3FsYXVLMDc0MUpxMEloclJXZVJvSjZEV21vWTcxY3dvTnFCaTNScXRPNXFpQXZVMjJiWTBoUFVOZ2Y0QkZ6eS14UlRkTEQ2cFVleGp2YllaODVQTzFpbjh3ZUtpclV2YjVfYjhWOE96ZmMzclFoOXhSRlY5dnJhVkZqbW1HdFdQeFduSWtNeG96X2hTbFl1RXdRNk9pZVF0Sg?oc=5\" target=\"_blank\">INWIT's top shareholders launch $1.97 billion buyout offer to take firm private</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSHI1SHY5dzlZUWF5QlNDYUZfdnRreHF3QUdtaHc3SWo1ZTJCcnBRR3FsYXVLMDc0MUpxMEloclJXZVJvSjZEV21vWTcxY3dvTnFCaTNScXRPNXFpQXZVMjJiWTBoUFVOZ2Y0QkZ6eS14UlRkTEQ2cFVleGp2YllaODVQTzFpbjh3ZUtpclV2YjVfYjhWOE96ZmMzclFoOXhSRlY5dnJhVkZqbW1HdFdQeFduSWtNeG96X2hTbFl1RXdRNk9pZVF0Sg?oc=5",
+      "published": "Wed, 16 Dec 2026 01:02:33 GMT"
+    },
+    {
+      "source": "Reuters",
+      "title": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive - Reuters",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5\" target=\"_blank\">Gold rises on bargain hunting; inflation fears keep Fed hike bets alive</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
+      "published": "Tue, 15 Dec 2026 19:19:22 GMT"
+    },
+    {
+      "source": "Reuters",
+      "title": "Man faces 29 counts of manslaughter over 2010 New Zealand mining disaster - Reuters",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNOXFpTGp2ckJBQnlycUJoZmZFRlNMaklzRUEwRmVyNVNXT2NtSDBOd3Zjdk5McFQ0Y3V2N0padTZMVHRzRElnV1ZxWmlmNTROZGxyNHhaRHhKUnM3MVJHVmJxRFhPV19SQzBoSUY4UmdJWHJuWnp0bVRZS29DQUY5U0lreklYanRSTzV3RUlneTd4dWdYZUQtcnhQTEpDYnRsdmpRT1J5RlZiNU03Z0ZjNnBKVUVqdE9vaE96eERUYVdzOWY0?oc=5\" target=\"_blank\">Man faces 29 counts of manslaughter over 2010 New Zealand mining disaster</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOXFpTGp2ckJBQnlycUJoZmZFRlNMaklzRUEwRmVyNVNXT2NtSDBOd3Zjdk5McFQ0Y3V2N0padTZMVHRzRElnV1ZxWmlmNTROZGxyNHhaRHhKUnM3MVJHVmJxRFhPV19SQzBoSUY4UmdJWHJuWnp0bVRZS29DQUY5U0lreklYanRSTzV3RUlneTd4dWdYZUQtcnhQTEpDYnRsdmpRT1J5RlZiNU03Z0ZjNnBKVUVqdE9vaE96eERUYVdzOWY0?oc=5",
+      "published": "Wed, 16 Dec 2026 03:13:59 GMT"
+    },
+    {
+      "source": "Reuters",
+      "title": "GM reshuffles top brass, names Reuss vice chair and Anderson president - Reuters",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPeVBUYWFSUE05cGNHQmdkT3pvOGV1ZlpUSXZFQThwek9aa19XbS1aNjJqMmJzbmRnZnhOQXBVNGtyaC1IaVJpTTBjbDRmbl95NXFYaW5HYXpvWlhHSnliNzlVUGxJRDVGcmI5eDJJWHd0Si1lX0w1eDFiUjBjRmN4Q2plOTRZYy1WWFhkdFB5NEVUamx6T1pOTjRlNE1ZOU1MZHpfU0V6bDAzZ29qM21OQWk5U00?oc=5\" target=\"_blank\">GM reshuffles top brass, names Reuss vice chair and Anderson president</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeVBUYWFSUE05cGNHQmdkT3pvOGV1ZlpUSXZFQThwek9aa19XbS1aNjJqMmJzbmRnZnhOQXBVNGtyaC1IaVJpTTBjbDRmbl95NXFYaW5HYXpvWlhHSnliNzlVUGxJRDVGcmI5eDJJWHd0Si1lX0w1eDFiUjBjRmN4Q2plOTRZYy1WWFhkdFB5NEVUamx6T1pOTjRlNE1ZOU1MZHpfU0V6bDAzZ29qM21OQWk5U00?oc=5",
+      "published": "Tue, 15 Dec 2026 18:18:38 GMT"
+    },
+    {
+      "source": "Reuters",
+      "title": "Allstate investigates AI-driven cyberattacks, sees no material financial impact - Reuters",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxOaG1IOFpQTmhZS25Nb28zMGJfY24yQ0lFWklZN1A0ZXBxOHVhc05Yem5sSm9iTWhwczlrdFM5MGw0Z2p4cTV0T0ZvNFBYNHJHNTBvb2hhRHlmVjdGa3pIYmdKcHFuR25kOGtvWGlZVjJBSk9PT0F5ZE03cGw3Z1ZtNnpsSmtTeXhFS3J3aFg5bFo4Z3h5QTZjOGF0WG53Um9nVFg0aXp5cWpNV21XT2w4cjhPLTZIM1dEZDFkeDhNd09vUGFGd0lIdHgxbw?oc=5\" target=\"_blank\">Allstate investigates AI-driven cyberattacks, sees no material financial impact</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaG1IOFpQTmhZS25Nb28zMGJfY24yQ0lFWklZN1A0ZXBxOHVhc05Yem5sSm9iTWhwczlrdFM5MGw0Z2p4cTV0T0ZvNFBYNHJHNTBvb2hhRHlmVjdGa3pIYmdKcHFuR25kOGtvWGlZVjJBSk9PT0F5ZE03cGw3Z1ZtNnpsSmtTeXhFS3J3aFg5bFo4Z3h5QTZjOGF0WG53Um9nVFg0aXp5cWpNV21XT2w4cjhPLTZIM1dEZDFkeDhNd09vUGFGd0lIdHgxbw?oc=5",
+      "published": "Wed, 16 Dec 2026 00:33:13 GMT"
+    },
+    {
+      "source": "Reuters",
+      "title": "No. 6 Duke gets off to hot start, then hangs on to top Campbell - Reuters",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQR2x5b25jcVZEcU54N1F0RmJjNVhNR2sycGRhRXFXMHdhUlRwc0VGbmNUV1IzdW5pSmdOUDFYR1VpQmg4ZlAxc056WU5XNEFtODlGeGQ5N05IV1pvVUk2bEQzY29VVXEtbWNDZTVQemVTVXdiUkRvZ1l4V2dicWlmd3FvUlEtRTJJQ0tpTm5za0U2OUtNMzhxdEZHMkxaS0NERGlzVlBlbVdJRGYyZDVhSw?oc=5\" target=\"_blank\">No. 6 Duke gets off to hot start, then hangs on to top Campbell</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR2x5b25jcVZEcU54N1F0RmJjNVhNR2sycGRhRXFXMHdhUlRwc0VGbmNUV1IzdW5pSmdOUDFYR1VpQmg4ZlAxc056WU5XNEFtODlGeGQ5N05IV1pvVUk2bEQzY29VVXEtbWNDZTVQemVTVXdiUkRvZ1l4V2dicWlmd3FvUlEtRTJJQ0tpTm5za0U2OUtNMzhxdEZHMkxaS0NERGlzVlBlbVdJRGYyZDVhSw?oc=5",
+      "published": "Wed, 16 Dec 2026 02:44:32 GMT"
+    },
+    {
+      "source": "Reuters",
+      "title": "MetLife reveals data breach as cyber hacks jump at life insurers - Reuters",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQRnZ3Rkp4UW1rQ0ZCWS1qelFidTBkeGE4cGp1Z1BpM0xvcmRUUXdkOXltcU10Mk5Kc3gxc2ZDelpGcWZzbUhEeTZDN3BRZHFFUGF2QnY4QXlyNThxSFdxMjBRRGoycFE2WE9WWndpTVdsRXk1bzFNT3J4X1Z2WnNZTU1BZUxuZlhsdTQ4Z0FramhfMHRKM0oyeFE4Q1NkYTg?oc=5\" target=\"_blank\">MetLife reveals data breach as cyber hacks jump at life insurers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRnZ3Rkp4UW1rQ0ZCWS1qelFidTBkeGE4cGp1Z1BpM0xvcmRUUXdkOXltcU10Mk5Kc3gxc2ZDelpGcWZzbUhEeTZDN3BRZHFFUGF2QnY4QXlyNThxSFdxMjBRRGoycFE2WE9WWndpTVdsRXk1bzFNT3J4X1Z2WnNZTU1BZUxuZlhsdTQ4Z0FramhfMHRKM0oyeFE4Q1NkYTg?oc=5",
+      "published": "Tue, 15 Dec 2026 18:03:39 GMT"
+    },
+    {
+      "source": "Reuters",
       "title": "India's SpiceJet suffers court setback, extends flight suspension - Reuters",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR29JSDNlVldaUUFjaG53QkNJdzZPb2RqOFFkclVFM3FqWGRmVnZ4N1pDSkdld0JKWUdrT2U4Yk80d2VOeUJxYUtXa25ZMW1TUjNLaFdHTWRYa2VjWUt0Q3hhV3FaaEJla05SOGZ1V3p2ZnhuRFZ1cjFNLS10U2ZOemctbXF3ZVRuU2taa2U0Vi1lQ2YwNG1BRjktUTNCbGxWUlI4Y1YwTjBZV3F2bEZ5SGRFeHlNdDg5S0E3TUZQRms?oc=5\" target=\"_blank\">India's SpiceJet suffers court setback, extends flight suspension</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR29JSDNlVldaUUFjaG53QkNJdzZPb2RqOFFkclVFM3FqWGRmVnZ4N1pDSkdld0JKWUdrT2U4Yk80d2VOeUJxYUtXa25ZMW1TUjNLaFdHTWRYa2VjWUt0Q3hhV3FaaEJla05SOGZ1V3p2ZnhuRFZ1cjFNLS10U2ZOemctbXF3ZVRuU2taa2U0Vi1lQ2YwNG1BRjktUTNCbGxWUlI4Y1YwTjBZV3F2bEZ5SGRFeHlNdDg5S0E3TUZQRms?oc=5",
@@ -243,10 +586,10 @@
     },
     {
       "source": "NYTimes",
-      "title": "G20 Live Updates: Trump Says He Will Discuss A.I. Guardrails at Xi Dinner",
-      "summary": "President Trump discussed his plans with reporters at the end of the two-day G20 summit. The two leaders are scheduled to meet this evening.",
+      "title": "G20 Live Updates: Trump Ends Summit With Criticism of Zelensky and Dinner With Xi",
+      "summary": "President Trump blamed the Ukrainian president for the ongoing war against Russia and said he would discuss “A.I. guidelines” with the Chinese leader.",
       "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-      "published": "Tue, 15 Dec 2026 23:18:24 +0000"
+      "published": "Wed, 16 Dec 2026 04:03:02 +0000"
     },
     {
       "source": "NYTimes",
@@ -296,6 +639,20 @@
       "summary": "Locally developed A.I. agents are the latest in South Korea’s yearslong push to compete with industry leaders like the United States and China.",
       "link": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html",
       "published": "Tue, 15 Dec 2026 21:01:20 +0000"
+    },
+    {
+      "source": "NYTimes",
+      "title": "5 Takeaways From the G20 Summit",
+      "summary": "President Trump held the Group of 20 gathering at his private golf club in Florida, where he insisted that America was the “undisputed leader of the world.”",
+      "link": "https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html",
+      "published": "Wed, 16 Dec 2026 02:13:49 +0000"
+    },
+    {
+      "source": "NYTimes",
+      "title": "ICE Deportation Flight Carrying Iranians Heads to Oman",
+      "summary": "A previous effort to deport some of the same people via Pakistan failed last month. This is the first known attempt to use Oman as a transit point for deportation to Iran, rights groups said.",
+      "link": "https://www.nytimes.com/2026/12/15/world/middleeast/iran-deportation-flight-oman.html",
+      "published": "Wed, 16 Dec 2026 00:01:27 +0000"
     },
     {
       "source": "NYTimes",
@@ -390,75 +747,81 @@
     },
     {
       "source": "微博热搜",
-      "title": "新国标充电宝卖到400元",
-      "summary": "",
-      "link": "https://s.weibo.com/weibo?q=%23新国标充电宝卖到400元%23"
+      "title": "钢铁侠 复活",
+      "summary": "新",
+      "link": "https://s.weibo.com/weibo?q=%23钢铁侠 复活%23"
     },
     {
       "source": "微博热搜",
-      "title": "红果免广告月费30元",
-      "summary": "",
-      "link": "https://s.weibo.com/weibo?q=%23红果免广告月费30元%23"
+      "title": "特朗普称英伟达损害了经济",
+      "summary": "新",
+      "link": "https://s.weibo.com/weibo?q=%23特朗普称英伟达损害了经济%23"
     },
     {
       "source": "微博热搜",
-      "title": "中国农产品进口的G20朋友圈",
-      "summary": "",
-      "link": "https://s.weibo.com/weibo?q=%23中国农产品进口的G20朋友圈%23"
+      "title": "2026大国重器名场面",
+      "summary": "新",
+      "link": "https://s.weibo.com/weibo?q=%232026大国重器名场面%23"
     },
     {
       "source": "微博热搜",
-      "title": "享界G9总有享法在路上",
+      "title": "中国人把毛乌素沙漠种没了",
       "summary": "",
-      "link": "https://s.weibo.com/weibo?q=%23享界G9总有享法在路上%23"
+      "link": "https://s.weibo.com/weibo?q=%23中国人把毛乌素沙漠种没了%23"
     },
     {
       "source": "微博热搜",
-      "title": "红果免费模式被指变味",
-      "summary": "",
-      "link": "https://s.weibo.com/weibo?q=%23红果免费模式被指变味%23"
+      "title": "武汉暴雪非必要不外出",
+      "summary": "新",
+      "link": "https://s.weibo.com/weibo?q=%23武汉暴雪非必要不外出%23"
     },
     {
       "source": "微博热搜",
-      "title": "水谷隼说炒股亏钱跟孙颖莎拉球一样快",
-      "summary": "",
-      "link": "https://s.weibo.com/weibo?q=%23水谷隼说炒股亏钱跟孙颖莎拉球一样快%23"
+      "title": "黄景瑜隔着金晨给王楚然夹菜",
+      "summary": "新",
+      "link": "https://s.weibo.com/weibo?q=%23黄景瑜隔着金晨给王楚然夹菜%23"
     },
     {
       "source": "微博热搜",
-      "title": "金晨现在就出发的口碑",
+      "title": "龙餐馆进入奥斯卡国际影片短名单",
       "summary": "",
-      "link": "https://s.weibo.com/weibo?q=%23金晨现在就出发的口碑%23"
+      "link": "https://s.weibo.com/weibo?q=%23龙餐馆进入奥斯卡国际影片短名单%23"
     },
     {
       "source": "微博热搜",
-      "title": "冰雪大世界里想吹空调找海尔",
+      "title": "中美元首迈阿密会晤",
       "summary": "",
-      "link": "https://s.weibo.com/weibo?q=%23冰雪大世界里想吹空调找海尔%23"
+      "link": "https://s.weibo.com/weibo?q=%23中美元首迈阿密会晤%23"
     },
     {
       "source": "微博热搜",
-      "title": "许飞杭州演出状态",
+      "title": "救援物资陆续抵达会宁地震灾区",
       "summary": "",
-      "link": "https://s.weibo.com/weibo?q=%23许飞杭州演出状态%23"
+      "link": "https://s.weibo.com/weibo?q=%23救援物资陆续抵达会宁地震灾区%23"
     },
     {
       "source": "微博热搜",
-      "title": "AI或让癌症3年内迎来突破",
+      "title": "复仇者联盟5",
       "summary": "",
-      "link": "https://s.weibo.com/weibo?q=%23AI或让癌症3年内迎来突破%23"
+      "link": "https://s.weibo.com/weibo?q=%23复仇者联盟5%23"
     },
     {
       "source": "微博热搜",
-      "title": "我的有罪之人",
-      "summary": "",
-      "link": "https://s.weibo.com/weibo?q=%23我的有罪之人%23"
+      "title": "金晨和王楚然同上节目黄景瑜的态度",
+      "summary": "热",
+      "link": "https://s.weibo.com/weibo?q=%23金晨和王楚然同上节目黄景瑜的态度%23"
     },
     {
       "source": "微博热搜",
-      "title": "G20",
+      "title": "全红婵滑雪天赋有多炸裂",
+      "summary": "热",
+      "link": "https://s.weibo.com/weibo?q=%23全红婵滑雪天赋有多炸裂%23"
+    },
+    {
+      "source": "微博热搜",
+      "title": "60万的保时捷卖13万都没人要",
       "summary": "",
-      "link": "https://s.weibo.com/weibo?q=%23G20%23"
+      "link": "https://s.weibo.com/weibo?q=%2360万的保时捷卖13万都没人要%23"
     },
     {
       "source": "微博热搜",
@@ -468,45 +831,39 @@
     },
     {
       "source": "微博热搜",
-      "title": "红果免广告费变回原价谁还能用得起",
+      "title": "粉丝要求体坛放走白小纯",
+      "summary": "",
+      "link": "https://s.weibo.com/weibo?q=%23粉丝要求体坛放走白小纯%23"
+    },
+    {
+      "source": "微博热搜",
+      "title": "江西抚州车祸致6人死亡",
       "summary": "新",
-      "link": "https://s.weibo.com/weibo?q=%23红果免广告费变回原价谁还能用得起%23"
+      "link": "https://s.weibo.com/weibo?q=%23江西抚州车祸致6人死亡%23"
     },
     {
       "source": "微博热搜",
-      "title": "水均益后悔把孩子送去加拿大读书",
-      "summary": "热",
-      "link": "https://s.weibo.com/weibo?q=%23水均益后悔把孩子送去加拿大读书%23"
+      "title": "迪丽热巴商业价值断层",
+      "summary": "新",
+      "link": "https://s.weibo.com/weibo?q=%23迪丽热巴商业价值断层%23"
     },
     {
       "source": "微博热搜",
-      "title": "原研药市场将发生哪些变化",
+      "title": "A股",
+      "summary": "新",
+      "link": "https://s.weibo.com/weibo?q=%23A股%23"
+    },
+    {
+      "source": "微博热搜",
+      "title": "花2万矫正儿子跳河两月父母才知情",
       "summary": "",
-      "link": "https://s.weibo.com/weibo?q=%23原研药市场将发生哪些变化%23"
+      "link": "https://s.weibo.com/weibo?q=%23花2万矫正儿子跳河两月父母才知情%23"
     },
     {
       "source": "微博热搜",
-      "title": "王楚然刮彩票中20万第一想法",
-      "summary": "热",
-      "link": "https://s.weibo.com/weibo?q=%23王楚然刮彩票中20万第一想法%23"
-    },
-    {
-      "source": "微博热搜",
-      "title": "景甜非常具象的人间富贵花",
-      "summary": "热",
-      "link": "https://s.weibo.com/weibo?q=%23景甜非常具象的人间富贵花%23"
-    },
-    {
-      "source": "微博热搜",
-      "title": "井柏然没有否认有老婆",
-      "summary": "热",
-      "link": "https://s.weibo.com/weibo?q=%23井柏然没有否认有老婆%23"
-    },
-    {
-      "source": "微博热搜",
-      "title": "高市早苗G20尴尬之行",
+      "title": "豆包回应换头像被戏称整容",
       "summary": "",
-      "link": "https://s.weibo.com/weibo?q=%23高市早苗G20尴尬之行%23"
+      "link": "https://s.weibo.com/weibo?q=%23豆包回应换头像被戏称整容%23"
     },
     {
       "source": "知乎热榜",
@@ -538,50 +895,22 @@
     },
     {
       "source": "知乎热榜",
-      "title": "古代人为什么要在墓室画画？",
-      "summary": "<div class=\"main-wrap content-wrap\">\n<div class=\"headline\">\n\n<div class=\"img-place-holder\"></div>\n\n\n\n</div>\n\n<div class=\"content-inner\">\n\n\n\n\n<div class=\"question\">\n<h2 class=\"question-title\"></h2>\n\n<div class=\"answer\">\n\n<div class=\"meta\">\n<img class=\"avatar\" src=\"https://picx.zhimg.com/v2-33d9a23b791768b78e11801a48c65f4d_l.jpg?source=8673f162\" />\n<span class=\"author\">震旦校书郎，</span><span class=\"bio\">地图控+历史迷！爱扒老地图里的战争八卦、古道秘闻一名普通的历史爱好者，喜欢读书屯书。</span>\n<a class=\"originUrl\" hidden=\"\" href=\"https://www.",
-      "link": "https://daily.zhihu.com/story/9794672",
-      "published": ""
-    },
-    {
-      "source": "知乎热榜",
-      "title": "世界上一共有多少种问号？",
-      "summary": "<div class=\"main-wrap content-wrap\">\n<div class=\"headline\">\n\n<div class=\"img-place-holder\"></div>\n\n\n\n</div>\n\n<div class=\"content-inner\">\n\n\n\n\n<div class=\"question\">\n<h2 class=\"question-title\"></h2>\n\n<div class=\"answer\">\n\n<div class=\"meta\">\n<img class=\"avatar\" src=\"https://pic1.zhimg.com/v2-cfeecf0b8d980e7ad283b51bf77bdcc5_l.jpg?source=8673f162\" />\n<span class=\"author\">GodForever，</span><span class=\"bio\">To be the God of my own.什么都懂一点，但只有一点。</span>\n<a class=\"originUrl\" hidden=\"\" href=\"https://www.",
-      "link": "https://daily.zhihu.com/story/9794680",
-      "published": ""
-    },
-    {
-      "source": "知乎热榜",
-      "title": "为什么《茶花女》里玛格丽特会欠下那么多债务？",
-      "summary": "<div class=\"main-wrap content-wrap\">\n<div class=\"headline\">\n\n<div class=\"img-place-holder\"></div>\n\n\n\n</div>\n\n<div class=\"content-inner\">\n\n\n\n\n<div class=\"question\">\n<h2 class=\"question-title\"></h2>\n\n<div class=\"answer\">\n\n<div class=\"meta\">\n<img class=\"avatar\" src=\"https://picx.zhimg.com/v2-9c3886256908fe75077aa82eca4c0d76_l.jpg?source=8673f162\" />\n<span class=\"author\">鞭临天下，</span><span class=\"bio\">满朝公卿，夜哭到明，明哭到夜，还能哭死董卓否？</span>\n<a class=\"originUrl\" hidden=\"\" href=\"https://www.zhihu.com/question/2",
-      "link": "https://daily.zhihu.com/story/9794671",
-      "published": ""
-    },
-    {
-      "source": "知乎热榜",
-      "title": "瞎扯 · 如何正确地吐槽",
-      "summary": "<div class=\"main-wrap content-wrap\">\n<div class=\"headline\">\n\n<div class=\"img-place-holder\"></div>\n\n\n\n</div>\n\n<div class=\"content-inner\">\n\n\n\n\n<div class=\"question\">\n<h2 class=\"question-title\">瞎扯 · 你听过最有趣的外号 (称呼) 是什么?</h2>\n\n<div class=\"answer\">\n\n<div class=\"meta\">\n<img class=\"avatar\" src=\"https://picx.zhimg.com/v2-fc734cfcc0b308e24640f9b5a2d2316d_l.jpg?source=8673f162\" />\n<span class=\"author\">知乎日报</span>\n<a class=\"originUrl\" hidden=\"\" href=\"https://www.zhihu.com/question/None/answer/None\">查看知乎原文</",
-      "link": "https://daily.zhihu.com/story/9794681",
-      "published": ""
-    },
-    {
-      "source": "知乎热榜",
       "title": "三颗恒星以上的恒星系系统能运转的起来吗 ？",
-      "summary": "<div class=\"main-wrap content-wrap\">\n<div class=\"headline\">\n\n<div class=\"img-place-holder\"></div>\n\n\n\n</div>\n\n<div class=\"content-inner\">\n\n\n\n\n<div class=\"question\">\n<h2 class=\"question-title\"></h2>\n\n<div class=\"answer\">\n\n<div class=\"meta\">\n<img class=\"avatar\" src=\"https://picx.zhimg.com/a568fe3a1_l.jpg?source=8673f162\" />\n<span class=\"author\">七小七，</span><span class=\"bio\">脚踏实地，仰望星空。心有猛喵，细嗅鱼干。</span>\n<a class=\"originUrl\" hidden=\"\" href=\"https://www.zhihu.com/question/602034409/answer/19849323836156",
+      "summary": "<div class=\"main-wrap content-wrap\">\n<div class=\"headline\">\n\n<div class=\"img-place-holder\"></div>\n\n\n\n</div>\n\n<div class=\"content-inner\">\n\n\n\n\n<div class=\"question\">\n<h2 class=\"question-title\"></h2>\n\n<div class=\"answer\">\n\n<div class=\"meta\">\n<img class=\"avatar\" src=\"https://pica.zhimg.com/a568fe3a1_l.jpg?source=8673f162\" />\n<span class=\"author\">七小七，</span><span class=\"bio\">脚踏实地，仰望星空。心有猛喵，细嗅鱼干。</span>\n<a class=\"originUrl\" hidden=\"\" href=\"https://www.zhihu.com/question/602034409/answer/19849323836156",
       "link": "https://daily.zhihu.com/story/9794659",
       "published": ""
     },
     {
       "source": "知乎热榜",
       "title": "历史上有没有那种面积特别大但是知名度却很小的帝国？",
-      "summary": "<div class=\"main-wrap content-wrap\">\n<div class=\"headline\">\n\n<div class=\"img-place-holder\"></div>\n\n\n\n</div>\n\n<div class=\"content-inner\">\n\n\n\n\n<div class=\"question\">\n<h2 class=\"question-title\"></h2>\n\n<div class=\"answer\">\n\n<div class=\"meta\">\n<img class=\"avatar\" src=\"https://picx.zhimg.com/v2-a4dfae10a72b7487147f1cd009a2ff3b_l.jpg?source=8673f162\" />\n<span class=\"author\">铜锣卫门小叮当</span>\n<a class=\"originUrl\" hidden=\"\" href=\"https://www.zhihu.com/question/658644571/answer/1966432136098746950\">查看知乎原文</a",
+      "summary": "<div class=\"main-wrap content-wrap\">\n<div class=\"headline\">\n\n<div class=\"img-place-holder\"></div>\n\n\n\n</div>\n\n<div class=\"content-inner\">\n\n\n\n\n<div class=\"question\">\n<h2 class=\"question-title\"></h2>\n\n<div class=\"answer\">\n\n<div class=\"meta\">\n<img class=\"avatar\" src=\"https://pica.zhimg.com/v2-a4dfae10a72b7487147f1cd009a2ff3b_l.jpg?source=8673f162\" />\n<span class=\"author\">铜锣卫门小叮当</span>\n<a class=\"originUrl\" hidden=\"\" href=\"https://www.zhihu.com/question/658644571/answer/1966432136098746950\">查看知乎原文</a",
       "link": "https://daily.zhihu.com/story/9794660",
       "published": ""
     },
     {
       "source": "知乎热榜",
       "title": "五线谱是屎山代码吗?",
-      "summary": "<div class=\"main-wrap content-wrap\">\n<div class=\"headline\">\n\n<div class=\"img-place-holder\"></div>\n\n\n\n</div>\n\n<div class=\"content-inner\">\n\n\n\n\n<div class=\"question\">\n<h2 class=\"question-title\"></h2>\n\n<div class=\"answer\">\n\n<div class=\"meta\">\n<img class=\"avatar\" src=\"https://pic1.zhimg.com/v2-a9f306ac529124b9583edea9a088ac9e_l.jpg?source=8673f162\" />\n<span class=\"author\">Rax Xu，</span><span class=\"bio\">旋律与和声写作课已上线，欢迎垂询~【网易云：https://music.163.com/#/artist?id=1041063 】【郵箱：raxxu147362@gmail.com】q群59375",
+      "summary": "<div class=\"main-wrap content-wrap\">\n<div class=\"headline\">\n\n<div class=\"img-place-holder\"></div>\n\n\n\n</div>\n\n<div class=\"content-inner\">\n\n\n\n\n<div class=\"question\">\n<h2 class=\"question-title\"></h2>\n\n<div class=\"answer\">\n\n<div class=\"meta\">\n<img class=\"avatar\" src=\"https://picx.zhimg.com/v2-a9f306ac529124b9583edea9a088ac9e_l.jpg?source=8673f162\" />\n<span class=\"author\">Rax Xu，</span><span class=\"bio\">旋律与和声写作课已上线，欢迎垂询~【网易云：https://music.163.com/#/artist?id=1041063 】【郵箱：raxxu147362@gmail.com】q群59375",
       "link": "https://daily.zhihu.com/story/9794652",
       "published": ""
     },
@@ -595,7 +924,7 @@
     {
       "source": "知乎热榜",
       "title": "为什么《红楼梦》几乎没有正面「宅斗」，却仍然是中国最残酷的权力叙事？",
-      "summary": "<div class=\"main-wrap content-wrap\">\n<div class=\"headline\">\n\n<div class=\"img-place-holder\"></div>\n\n\n\n</div>\n\n<div class=\"content-inner\">\n\n\n\n\n<div class=\"question\">\n<h2 class=\"question-title\">为什么《红楼梦》几乎没有正面“宅斗”，却仍然是中国最残酷的权力叙事？</h2>\n\n<div class=\"answer\">\n\n<div class=\"meta\">\n<img class=\"avatar\" src=\"https://picx.zhimg.com/v2-63039bbe0071cab2ff6b139e5c83d40e_l.jpg?source=8673f162\" />\n<span class=\"author\">苏桃桃，</span><span class=\"bio\">看书 | 发呆 |周末种地 公中号「苏桃桃的戏本子」</span>\n<a class=\"originUrl\" hidden=\"\" hr",
+      "summary": "<div class=\"main-wrap content-wrap\">\n<div class=\"headline\">\n\n<div class=\"img-place-holder\"></div>\n\n\n\n</div>\n\n<div class=\"content-inner\">\n\n\n\n\n<div class=\"question\">\n<h2 class=\"question-title\">为什么《红楼梦》几乎没有正面“宅斗”，却仍然是中国最残酷的权力叙事？</h2>\n\n<div class=\"answer\">\n\n<div class=\"meta\">\n<img class=\"avatar\" src=\"https://pic1.zhimg.com/v2-63039bbe0071cab2ff6b139e5c83d40e_l.jpg?source=8673f162\" />\n<span class=\"author\">苏桃桃，</span><span class=\"bio\">看书 | 发呆 |周末种地 公中号「苏桃桃的戏本子」</span>\n<a class=\"originUrl\" hidden=\"\" hr",
       "link": "https://daily.zhihu.com/story/9794629",
       "published": ""
     },
@@ -609,7 +938,7 @@
     {
       "source": "知乎热榜",
       "title": "如何看待江西在古代名人辈出，而现在却没有什么存在感了？",
-      "summary": "<div class=\"main-wrap content-wrap\">\n<div class=\"headline\">\n\n<div class=\"img-place-holder\"></div>\n\n\n\n</div>\n\n<div class=\"content-inner\">\n\n\n\n\n<div class=\"question\">\n<h2 class=\"question-title\"></h2>\n\n<div class=\"answer\">\n\n<div class=\"meta\">\n<img class=\"avatar\" src=\"https://pica.zhimg.com/v2-8415800020e9b9bda2265016814417e9_l.jpg?source=8673f162\" />\n<span class=\"author\">克段于鄢，</span><span class=\"bio\">到底是一屋不扫何以扫天下，还是成大事者不拘小节？</span>\n<a class=\"originUrl\" hidden=\"\" href=\"https://www.zhihu.com/question/",
+      "summary": "<div class=\"main-wrap content-wrap\">\n<div class=\"headline\">\n\n<div class=\"img-place-holder\"></div>\n\n\n\n</div>\n\n<div class=\"content-inner\">\n\n\n\n\n<div class=\"question\">\n<h2 class=\"question-title\"></h2>\n\n<div class=\"answer\">\n\n<div class=\"meta\">\n<img class=\"avatar\" src=\"https://pic1.zhimg.com/v2-8415800020e9b9bda2265016814417e9_l.jpg?source=8673f162\" />\n<span class=\"author\">克段于鄢，</span><span class=\"bio\">到底是一屋不扫何以扫天下，还是成大事者不拘小节？</span>\n<a class=\"originUrl\" hidden=\"\" href=\"https://www.zhihu.com/question/",
       "link": "https://daily.zhihu.com/story/9794641",
       "published": ""
     },
@@ -623,14 +952,14 @@
     {
       "source": "知乎热榜",
       "title": "如何评价《流浪地球 3》首支片段？",
-      "summary": "<div class=\"main-wrap content-wrap\">\n<div class=\"headline\">\n\n<div class=\"img-place-holder\"></div>\n\n\n\n</div>\n\n<div class=\"content-inner\">\n\n\n\n\n<div class=\"question\">\n<h2 class=\"question-title\"></h2>\n\n<div class=\"answer\">\n\n<div class=\"meta\">\n<img class=\"avatar\" src=\"https://pica.zhimg.com/v2-d2c0f6399672b8579348e66cfcc99f5b_l.jpg?source=8673f162\" />\n<span class=\"author\">杂然赋流形丶，</span><span class=\"bio\">Talk is cheap.</span>\n<a class=\"originUrl\" hidden=\"\" href=\"https://www.zhihu.com/question/21139359",
+      "summary": "<div class=\"main-wrap content-wrap\">\n<div class=\"headline\">\n\n<div class=\"img-place-holder\"></div>\n\n\n\n</div>\n\n<div class=\"content-inner\">\n\n\n\n\n<div class=\"question\">\n<h2 class=\"question-title\"></h2>\n\n<div class=\"answer\">\n\n<div class=\"meta\">\n<img class=\"avatar\" src=\"https://pic1.zhimg.com/v2-d2c0f6399672b8579348e66cfcc99f5b_l.jpg?source=8673f162\" />\n<span class=\"author\">杂然赋流形丶，</span><span class=\"bio\">Talk is cheap.</span>\n<a class=\"originUrl\" hidden=\"\" href=\"https://www.zhihu.com/question/21139359",
       "link": "https://daily.zhihu.com/story/9794607",
       "published": ""
     },
     {
       "source": "知乎热榜",
       "title": "古代有哪些政权之间存在着面积不小的荒芜隙地？",
-      "summary": "<div class=\"main-wrap content-wrap\">\n<div class=\"headline\">\n\n<div class=\"img-place-holder\"></div>\n\n\n\n</div>\n\n<div class=\"content-inner\">\n\n\n\n\n<div class=\"question\">\n<h2 class=\"question-title\"></h2>\n\n<div class=\"answer\">\n\n<div class=\"meta\">\n<img class=\"avatar\" src=\"https://pica.zhimg.com/v2-83d218e3543e1b0c3ad8fe6cf00540f6_l.jpg?source=8673f162\" />\n<span class=\"author\">宽容低调，</span><span class=\"bio\">只是一个普通的历史爱好者……</span>\n<a class=\"originUrl\" hidden=\"\" href=\"https://www.zhihu.com/question/320633346/",
+      "summary": "<div class=\"main-wrap content-wrap\">\n<div class=\"headline\">\n\n<div class=\"img-place-holder\"></div>\n\n\n\n</div>\n\n<div class=\"content-inner\">\n\n\n\n\n<div class=\"question\">\n<h2 class=\"question-title\"></h2>\n\n<div class=\"answer\">\n\n<div class=\"meta\">\n<img class=\"avatar\" src=\"https://picx.zhimg.com/v2-83d218e3543e1b0c3ad8fe6cf00540f6_l.jpg?source=8673f162\" />\n<span class=\"author\">宽容低调，</span><span class=\"bio\">只是一个普通的历史爱好者……</span>\n<a class=\"originUrl\" hidden=\"\" href=\"https://www.zhihu.com/question/320633346/",
       "link": "https://daily.zhihu.com/story/9794621",
       "published": ""
     },
@@ -649,6 +978,40 @@
       "published": ""
     },
     {
+      "source": "知乎热榜",
+      "title": "为什么 12306 不买 https 证书？",
+      "summary": "<div class=\"main-wrap content-wrap\">\n<div class=\"headline\">\n\n<div class=\"img-place-holder\"></div>\n\n\n\n</div>\n\n<div class=\"content-inner\">\n\n\n\n\n<div class=\"question\">\n<h2 class=\"question-title\"></h2>\n\n<div class=\"answer\">\n\n<div class=\"meta\">\n<img class=\"avatar\" src=\"https://pica.zhimg.com/v2-1d23d9a1173c2d2f369d6cebd27df0c8_l.jpg?source=8673f162\" />\n<span class=\"author\">绅士喵，</span><span class=\"bio\">博客：blog.hentioe.dev我正在博客（https://blog.hentioe.dev）高强度输出。知乎主要用来吹水，严格、用心的内容都在博客。关注我的博客吧～如果你要私信向我提问，不要问我",
+      "link": "https://daily.zhihu.com/story/9794586",
+      "published": ""
+    },
+    {
+      "source": "知乎热榜",
+      "title": "有没有一种可能，现在的大语言模型已经发展得接近极限了？",
+      "summary": "<div class=\"main-wrap content-wrap\">\n<div class=\"headline\">\n\n<div class=\"img-place-holder\"></div>\n\n\n\n</div>\n\n<div class=\"content-inner\">\n\n\n\n\n<div class=\"question\">\n<h2 class=\"question-title\"></h2>\n\n<div class=\"answer\">\n\n<div class=\"meta\">\n<img class=\"avatar\" src=\"https://pica.zhimg.com/v2-859f7d68844a75f1f4013ab4560c923d_l.jpg?source=8673f162\" />\n<span class=\"author\">BugBuster喵</span>\n<a class=\"originUrl\" hidden=\"\" href=\"https://www.zhihu.com/question/2005359066768221510/answer/20118579154898461",
+      "link": "https://daily.zhihu.com/story/9794593",
+      "published": ""
+    },
+    {
+      "source": "知乎热榜",
+      "title": "大连一公交雪天打滑，司机指挥全车人一起蹦让车往前出溜，为什么这样会有用？除了全车蹦迪还有其它好办法吗？",
+      "summary": "<div class=\"main-wrap content-wrap\">\n<div class=\"headline\">\n\n<div class=\"img-place-holder\"></div>\n\n\n\n</div>\n\n<div class=\"content-inner\">\n\n\n\n\n<div class=\"question\">\n<h2 class=\"question-title\"></h2>\n\n<div class=\"answer\">\n\n<div class=\"meta\">\n<img class=\"avatar\" src=\"https://pica.zhimg.com/v2-23a5ac848ef7c6e98ed157c37ef33b6c_l.jpg?source=8673f162\" />\n<span class=\"author\">野狸子，</span><span class=\"bio\">山人自有妙计</span>\n<a class=\"originUrl\" hidden=\"\" href=\"https://www.zhihu.com/question/2113331145144394041",
+      "link": "https://daily.zhihu.com/story/9794588",
+      "published": ""
+    },
+    {
+      "source": "知乎热榜",
+      "title": "瞎扯 · 如何正确地吐槽",
+      "summary": "<div class=\"main-wrap content-wrap\">\n<div class=\"headline\">\n\n<div class=\"img-place-holder\"></div>\n\n\n\n</div>\n\n<div class=\"content-inner\">\n\n\n\n\n<div class=\"question\">\n<h2 class=\"question-title\">瞎扯 · 孩子画过什么画让你非常震惊？</h2>\n\n<div class=\"answer\">\n\n<div class=\"meta\">\n<img class=\"avatar\" src=\"https://pic1.zhimg.com/v2-fc734cfcc0b308e24640f9b5a2d2316d_l.jpg?source=8673f162\" />\n<span class=\"author\">知乎日报</span>\n<a class=\"originUrl\" hidden=\"\" href=\"https://www.zhihu.com/question/None/answer/None\">查看知乎原文</a>\n</",
+      "link": "https://daily.zhihu.com/story/9794598",
+      "published": ""
+    },
+    {
+      "source": "B站热门",
+      "title": "这将是你见过最帅的宝可梦对战！甲贺忍蛙VS喷火龙！",
+      "summary": "本视频为个人兴趣制作的二次创作，纯属交流，无任何商业用途及盈利目的。\n这期做爽了，虽然花了不少积分，但是值得。这就是我心目中的宝可梦战斗，实在是太酷了！兄弟们，可以猜猜视频中甲贺忍蛙和喷火龙用了哪些技能",
+      "link": "https://b23.tv/BV12cUTzvEWa"
+    },
+    {
       "source": "B站热门",
       "title": "《卫青传》实机首曝宣传片",
       "summary": "Steam页面：https://store.steampowered.com/app/4583600\n\n从一介骑奴，直至大将军——既有朝堂的义利取舍，也有江湖的白刃相向。\n内朝、外戚、百姓、豪强、诸侯、异族……多方势力，各怀诉求。卫青承天子之命，亲赴其中，掌握关键，权衡禀报，助汉廷裁定乾坤。\n一步抉择，牵动天下。与“西汉群星”一同推动时势演化，见证汉武一朝的壮阔时代！\n\n异美工作室历史推演 RPG《卫青传》现已正式曝光，敬请加入愿望单！",
@@ -656,33 +1019,15 @@
     },
     {
       "source": "B站热门",
-      "title": "b 站 热 度 年 度 总 结 ★【年度套娃2026】",
-      "summary": "恭喜你发现b站隐藏功能~\n做年度套娃的第八年，今年的热闹程度一半是AI，一半是夺冠，所以视频的数量和时长都远超前几年，累死...烧了五位数的积分，AE崩溃了无数次，但是看着这一年无比伟大的时间线，屏幕前的我也由衷感到喜悦，熙熙攘攘的2026，我大概一辈子也不会忘记你了。\n最后，希望这有限的14分钟能给你带来无限的快乐，我在2027年等着你★",
-      "link": "https://b23.tv/BV1qPCFzQEBR"
+      "title": "“起初人们以为只是一场普通的雪...”",
+      "summary": "“起初人们以为只是一场普通的雪...”\n\n歌曲名：认真的雪，歌手名：薛之谦，专辑名：薛之谦",
+      "link": "https://b23.tv/BV1GwUPzuE2a"
     },
     {
       "source": "B站热门",
-      "title": "《原神》角色预告-「达妮卡：锚刃旋游」",
-      "summary": "阻碍可能来自各个方面：敌人，环境，甚至…盟友。\n举起锋刃，一并扫除吧。\n \n中文CV：\n薇斯纳——龟娘\n达妮卡——朱婧\n\n日文CV：\n薇斯纳——平野绫\n达妮卡——原由实\n\n《原神》bilibili服下载地址： https://www.biligame.com/detail/?id=103496",
-      "link": "https://b23.tv/BV1WBUAz9ERF"
-    },
-    {
-      "source": "B站热门",
-      "title": "新 宿 决 战 E01",
-      "summary": "AI制作",
-      "link": "https://b23.tv/BV1zPUczuEFq"
-    },
-    {
-      "source": "B站热门",
-      "title": "断眉劝你别读博",
-      "summary": "参考文献：\n【1】Charlie Puth.《We Don't Talk Anymore》EP, 2016.\n【2】查理·普斯. Live Lounge受邀演出, 伦敦, 2016.",
-      "link": "https://b23.tv/BV13RCCzqEUX"
-    },
-    {
-      "source": "B站热门",
-      "title": "本期规则：一人只能说一个字！！！",
-      "summary": "一期视频遵守一个规则，本期的规则是：只能一个人说一个字！！！\n点赞5000万更新下一期！！！",
-      "link": "https://b23.tv/BV1eBUPzCEfz"
+      "title": "兵不厌诈，声东击西，将计就计",
+      "summary": "",
+      "link": "https://b23.tv/BV1tBUTzgEP9"
     },
     {
       "source": "B站热门",
@@ -698,63 +1043,45 @@
     },
     {
       "source": "B站热门",
-      "title": "鸿蒙这一路走来，连质疑它的方式都更新了",
-      "summary": "本期视频提及的事件以及信息来源如下：\n《千行百业与鸿蒙生态同行，共话生态未来》，新华网，2026-12-15\n《鸿蒙“过亿”，科技自信赢得市场底气》，新华网，2026-11-25\n《AI追赶中美，欧洲还有多少机会？》，环球网，2026-12-04",
-      "link": "https://b23.tv/BV1m8UAzFEMx"
+      "title": "12月25日 周年破界 | 袁和平指导，新武器「盘龙棍」幕后",
+      "summary": "棍起有势，进退有法。\n全新武器「盘龙棍」由世界级动作指导、《燕云十六声》全球动作总顾问袁和平参与设计，袁家班全程动捕。\n从招式的推敲到身法的打磨，让武学的章法与想象融于一招一式。\n诚邀诸位游侠一同走进大师动捕现场，看「盘龙棍」是如何炼成的，感受方寸之间的功夫与匠心。",
+      "link": "https://b23.tv/BV165UTzdEVv"
     },
     {
       "source": "B站热门",
-      "title": "来到一家荒废游乐场里的动物园，没有热闹的人流，园长依旧按时喂食打扫，用心照顾每一只小动物，日复一日的坚持，希望能被更多人看见。",
+      "title": "本期规则：一人只能说一个字！！！",
+      "summary": "一期视频遵守一个规则，本期的规则是：只能一个人说一个字！！！\n点赞5000万更新下一期！！！",
+      "link": "https://b23.tv/BV1eBUPzCEfz"
+    },
+    {
+      "source": "B站热门",
+      "title": "我高先生一尺身，先生高我一昆仑",
+      "summary": "-",
+      "link": "https://b23.tv/BV1h8UTz1ENd"
+    },
+    {
+      "source": "B站热门",
+      "title": "证明黎曼猜想的莱文特，一夜间从巨星变为小丑",
+      "summary": "-",
+      "link": "https://b23.tv/BV1wbUMzKEy6"
+    },
+    {
+      "source": "B站热门",
+      "title": "《异环》妮夏角色PV丨努力",
+      "summary": "超自然都市开放世界RPG《异环》全新版本「绯愿的终幕曲」即将开启！立刻下载>>>https://www.biligame.com/detail/?id=111795\n\n完成抓捕任务，做好工作总结和述职报告，努力给E.T.D六队的前辈们帮上忙！\n即便现在还不够成熟，自己也已经准备好了迎接未来的一切挑战……\n至少此刻，妮夏还这么认为。",
+      "link": "https://b23.tv/BV1g9kZz6Ejm"
+    },
+    {
+      "source": "B站热门",
+      "title": "【零基础学中餐】第一课：刀工入门！厨房小白也能听懂的基本功",
+      "summary": "很多人学做饭，都是从模仿菜谱开始的，却忽略了最基础的刀工。\n这一期，北京唐人美食学校带大家走进真实的中餐课堂，从零开始学习刀工基本功。\n不拼速度，不炫技巧，把每一个基础动作讲清楚，让第一次走进厨房的你也能跟着学。",
+      "link": "https://b23.tv/BV1v6CDzFExM"
+    },
+    {
+      "source": "B站热门",
+      "title": "元旦休假请4休9，大家怎么都不放啊？",
       "summary": "",
-      "link": "https://b23.tv/BV1NWCXzSEBT"
-    },
-    {
-      "source": "B站热门",
-      "title": "💲如果有一天我变得很有钱...💲",
-      "summary": "Bgm：《如果有一天我变得很有钱》",
-      "link": "https://b23.tv/BV1vSCRzzEvg"
-    },
-    {
-      "source": "B站热门",
-      "title": "沈腾·斯内普在霍格沃茨的第一堂课",
-      "summary": "AI二创，仅供娱乐\n原素材来源：电影《哈利波特与魔法石》00:53:19-00:56:46 斯内普的魔药课片段\n这期做的是剧情二创，希望大家喜欢！",
-      "link": "https://b23.tv/BV1uPCvzzEGC"
-    },
-    {
-      "source": "B站热门",
-      "title": "《原神》角色预告-「安娜丝塔夏：破晓」",
-      "summary": "黑夜啊！习惯了无边的苦寂，可还记得极星的光！\n \n演唱：polnalyubvi\n \n中文CV：\n安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——刘校妤\n\n日文CV：\n安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——户松遥\n\n《原神》bilibili服下载地址： https://www.biligame.com/detail/?id=103496",
-      "link": "https://b23.tv/BV1JGCQzMECs"
-    },
-    {
-      "source": "B站热门",
-      "title": "一个人去锦州溜达，3天吃了3顿烧烤认识了10个人",
-      "summary": "-",
-      "link": "https://b23.tv/BV1okCXziEv2"
-    },
-    {
-      "source": "B站热门",
-      "title": "假如你每年增长一岁，会怎样？",
-      "summary": "观众出的题。在这个世界，每个人长到 22 岁就不再长，太奶奶 15 万岁了也是 22 岁的脸，孩子几千年才添一个。只有你，每年增长一岁。20 多岁谁也看不出来，只有体检数据在变；30 岁眼角有了细纹，你成了「世界上第一个变老的人」。路人以为你病了，法律里没有退休这一条，别人做什么都能拖上几千年，只有你的时间会用完。她和你同岁，一直停在 22 岁，陪你走到最后。\n背景音乐：Flash Funk（英雄联盟 / Marshmello）",
-      "link": "https://b23.tv/BV153C1zyEvx"
-    },
-    {
-      "source": "B站热门",
-      "title": "自首无效",
-      "summary": "-",
-      "link": "https://b23.tv/BV1hdCRzvEzQ"
-    },
-    {
-      "source": "B站热门",
-      "title": "假如我是美少女侦探！？丨魔法Zc目录",
-      "summary": "12月14日，白银之城上线！启动！",
-      "link": "https://b23.tv/BV1nQUTzhEYm"
-    },
-    {
-      "source": "B站热门",
-      "title": "改画哪有不疯的！（第36期）",
-      "summary": "-",
-      "link": "https://b23.tv/BV1fZCQziEAR"
+      "link": "https://b23.tv/BV1kDUTzwEoa"
     },
     {
       "source": "B站热门",
@@ -764,39 +1091,45 @@
     },
     {
       "source": "B站热门",
-      "title": "【自制ai动画】聊斋系列之《陆判》（下）",
-      "summary": "本片取材自《聊斋志异》陆判\n我的妈呀，陆判下终于来了，我终于做完了！\n陆判下的改动很大，基本上是把原著都改了，毕竟原著就只是个古代爽文嘛，既然是按照批判讽刺的意向去做的，就一定要改的，不过对朱尔旦来说还是爽文。\n陆判下的内容大概就是，\n朱尔旦携发妻赴护国寺上香，恰遇所换之头的亲人——吏部侍郎李大人夫妇；此头原属侍郎千金，千金死前与安王爷关系非同一般。时官场朝廷已极度腐败，安王爷抢夺官员妻子亦不鲜见。朱尔旦在贪婪与算计心驱使下卖妻求荣、换官发财，仕途从此通达，反使官场更加腐败溃烂，民不聊生，叛乱四起。天台上",
-      "link": "https://b23.tv/BV18DCDzpEkE"
+      "title": "新 宿 决 战 E01",
+      "summary": "AI制作",
+      "link": "https://b23.tv/BV1zPUczuEFq"
+    },
+    {
+      "source": "B站热门",
+      "title": "b 站 热 度 年 度 总 结 ★【年度套娃2026】",
+      "summary": "恭喜你发现b站隐藏功能~\n做年度套娃的第八年，今年的热闹程度一半是AI，一半是夺冠，所以视频的数量和时长都远超前几年，累死...烧了五位数的积分，AE崩溃了无数次，但是看着这一年无比伟大的时间线，屏幕前的我也由衷感到喜悦，熙熙攘攘的2026，我大概一辈子也不会忘记你了。\n最后，希望这有限的14分钟能给你带来无限的快乐，我在2027年等着你★",
+      "link": "https://b23.tv/BV1qPCFzQEBR"
+    },
+    {
+      "source": "B站热门",
+      "title": "💲如果有一天我变得很有钱...💲",
+      "summary": "Bgm：《如果有一天我变得很有钱》",
+      "link": "https://b23.tv/BV1vSCRzzEvg"
+    },
+    {
+      "source": "B站热门",
+      "title": "《蓝色星原：旅谣》源千代PV | 此身此刃",
+      "summary": "刀皆有其锋芒，人亦如此。\n世界广阔，好在，我会与你同行。\n\n✦《蓝色星原：旅谣》下载地址：https://www.biligame.com/detail/?id=111392&spm_id_from=333.1369.0.0",
+      "link": "https://b23.tv/BV1sBUNzaEJY"
+    },
+    {
+      "source": "B站热门",
+      "title": "断眉劝你别读博",
+      "summary": "参考文献：\n【1】Charlie Puth.《We Don't Talk Anymore》EP, 2016.\n【2】查理·普斯. Live Lounge受邀演出, 伦敦, 2016.",
+      "link": "https://b23.tv/BV13RCCzqEUX"
+    },
+    {
+      "source": "B站热门",
+      "title": "《异环》妮夏角色短片丨朋友",
+      "summary": "超自然都市开放世界RPG《异环》全新版本「绯愿的终幕曲」即将开启！立刻下载>>>https://www.biligame.com/detail/?id=111795\n\n——就算不被需要，我也想帮上忙。女孩选择握住▆▆的手。\n「那么，欢迎来到这个世界。」",
+      "link": "https://b23.tv/BV1VSkZzVEPt"
     },
     {
       "source": "抖音热搜",
-      "title": "习近平将同特朗普举行会晤",
+      "title": "习近平同特朗普举行会晤",
       "summary": 1797375105,
-      "link": "https://www.douyin.com/search/习近平将同特朗普举行会晤"
-    },
-    {
-      "source": "抖音热搜",
-      "title": "国防部批日本推进新型军国主义",
-      "summary": 1797321293,
-      "link": "https://www.douyin.com/search/国防部批日本推进新型军国主义"
-    },
-    {
-      "source": "抖音热搜",
-      "title": "G20经贸合作应因时而生与时俱进",
-      "summary": 1797335813,
-      "link": "https://www.douyin.com/search/G20经贸合作应因时而生与时俱进"
-    },
-    {
-      "source": "抖音热搜",
-      "title": "湖北宜昌多条高速因大雪管制",
-      "summary": 1797314462,
-      "link": "https://www.douyin.com/search/湖北宜昌多条高速因大雪管制"
-    },
-    {
-      "source": "抖音热搜",
-      "title": "我的年度总结是吃好玩好",
-      "summary": 1797324428,
-      "link": "https://www.douyin.com/search/我的年度总结是吃好玩好"
+      "link": "https://www.douyin.com/search/习近平同特朗普举行会晤"
     },
     {
       "source": "抖音热搜",
@@ -806,9 +1139,21 @@
     },
     {
       "source": "抖音热搜",
-      "title": "被一口肥嘟嘟鱼火锅香晕了",
-      "summary": 1797325016,
-      "link": "https://www.douyin.com/search/被一口肥嘟嘟鱼火锅香晕了"
+      "title": "数看11月国民经济成绩单",
+      "summary": 1797389352,
+      "link": "https://www.douyin.com/search/数看11月国民经济成绩单"
+    },
+    {
+      "source": "抖音热搜",
+      "title": "国防部批日本推进新型军国主义",
+      "summary": 1797321293,
+      "link": "https://www.douyin.com/search/国防部批日本推进新型军国主义"
+    },
+    {
+      "source": "抖音热搜",
+      "title": "我的年度总结是吃好玩好",
+      "summary": 1797324428,
+      "link": "https://www.douyin.com/search/我的年度总结是吃好玩好"
     },
     {
       "source": "抖音热搜",
@@ -818,33 +1163,21 @@
     },
     {
       "source": "抖音热搜",
-      "title": "我国多领域重大工程传来好消息",
-      "summary": 1797335876,
-      "link": "https://www.douyin.com/search/我国多领域重大工程传来好消息"
+      "title": "被一口肥嘟嘟鱼火锅香晕了",
+      "summary": 1797325016,
+      "link": "https://www.douyin.com/search/被一口肥嘟嘟鱼火锅香晕了"
     },
     {
       "source": "抖音热搜",
-      "title": "上抖音挑战苏翊鸣",
-      "summary": 1797243434,
-      "link": "https://www.douyin.com/search/上抖音挑战苏翊鸣"
+      "title": "风景这边独好热播",
+      "summary": 1797392512,
+      "link": "https://www.douyin.com/search/风景这边独好热播"
     },
     {
       "source": "抖音热搜",
-      "title": "11月辟谣榜",
-      "summary": 1797340836,
-      "link": "https://www.douyin.com/search/11月辟谣榜"
-    },
-    {
-      "source": "抖音热搜",
-      "title": "赵心童晋级苏格兰公开赛32强",
-      "summary": 1797344712,
-      "link": "https://www.douyin.com/search/赵心童晋级苏格兰公开赛32强"
-    },
-    {
-      "source": "抖音热搜",
-      "title": "泰国将向外国游客收取旅游入境费",
-      "summary": 1797331625,
-      "link": "https://www.douyin.com/search/泰国将向外国游客收取旅游入境费"
+      "title": "消费税后移对消费者有何影响",
+      "summary": 1797306203,
+      "link": "https://www.douyin.com/search/消费税后移对消费者有何影响"
     },
     {
       "source": "抖音热搜",
@@ -854,9 +1187,21 @@
     },
     {
       "source": "抖音热搜",
-      "title": "天准科技创始人徐一华病逝",
-      "summary": 1797343155,
-      "link": "https://www.douyin.com/search/天准科技创始人徐一华病逝"
+      "title": "乐山机场今日正式通航",
+      "summary": 1797387332,
+      "link": "https://www.douyin.com/search/乐山机场今日正式通航"
+    },
+    {
+      "source": "抖音热搜",
+      "title": "11月辟谣榜",
+      "summary": 1797340836,
+      "link": "https://www.douyin.com/search/11月辟谣榜"
+    },
+    {
+      "source": "抖音热搜",
+      "title": "哈尔滨冰雪大世界正式开园",
+      "summary": 1797380004,
+      "link": "https://www.douyin.com/search/哈尔滨冰雪大世界正式开园"
     },
     {
       "source": "抖音热搜",
@@ -866,41 +1211,53 @@
     },
     {
       "source": "抖音热搜",
-      "title": "此刻的生活大结局",
-      "summary": 1797337629,
-      "link": "https://www.douyin.com/search/此刻的生活大结局"
-    },
-    {
-      "source": "抖音热搜",
       "title": "一件暖fufu外套承包整个冬天",
       "summary": 1797311628,
       "link": "https://www.douyin.com/search/一件暖fufu外套承包整个冬天"
     },
     {
       "source": "抖音热搜",
-      "title": "南京发布暴雪预警多校提前放学",
-      "summary": 1797315589,
-      "link": "https://www.douyin.com/search/南京发布暴雪预警多校提前放学"
+      "title": "原神7.3版本更新",
+      "summary": 1797384447,
+      "link": "https://www.douyin.com/search/原神7.3版本更新"
     },
     {
       "source": "抖音热搜",
-      "title": "范丞丞拉着沈腾欧巴拍抖音",
-      "summary": 1797334166,
-      "link": "https://www.douyin.com/search/范丞丞拉着沈腾欧巴拍抖音"
+      "title": "复仇者联盟5正式上映",
+      "summary": 1797388624,
+      "link": "https://www.douyin.com/search/复仇者联盟5正式上映"
+    },
+    {
+      "source": "抖音热搜",
+      "title": "天准科技创始人徐一华病逝",
+      "summary": 1797343155,
+      "link": "https://www.douyin.com/search/天准科技创始人徐一华病逝"
+    },
+    {
+      "source": "抖音热搜",
+      "title": "赵心童晋级苏格兰公开赛32强",
+      "summary": 1797344712,
+      "link": "https://www.douyin.com/search/赵心童晋级苏格兰公开赛32强"
+    },
+    {
+      "source": "抖音热搜",
+      "title": "17日晚湖北将再迎大暴雪",
+      "summary": 1797388836,
+      "link": "https://www.douyin.com/search/17日晚湖北将再迎大暴雪"
     },
     {
       "source": "豆瓣讨论",
       "title": "人到底能捅多大篓子 - 豆瓣",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE8yRVZsOTBySGh2dk1aX3ZhdjNoeVFKUTVzZE5TY09UeGE1V0tNTmd6NlM4MmdPa0stNUVFWllybjB4WEFTUkVEazlNZU40d2pDVnllVjlvZ2JWMFd1dGppWVFRS2RucGZkY0Rn?oc=5\" target=\"_blank\">人到底能捅多大篓子</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">豆瓣</font>",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yRVZsOTBySGh2dk1aX3ZhdjNoeVFKUTVzZE5TY09UeGE1V0tNTmd6NlM4MmdPa0stNUVFWllybjB4WEFTUkVEazlNZU40d2pDVnllVjlvZ2JWMFd1dGppWVFRS2RucGZkY0Rn?oc=5",
-      "published": "Tue, 15 Dec 2026 17:48:45 GMT"
+      "published": "Tue, 15 Dec 2026 18:46:07 GMT"
     },
     {
-      "source": "雪球热帖",
-      "title": "财经 - 新浪财经",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiQkFVX3lxTE9PS3Z1VFAxaDRraFNaWUF2OUE4a1FsZEZlV2NoYi1YcFVQWXFIRF9FWUVVYnRlbHFVYjBlVE9fUkZwdw?oc=5\" target=\"_blank\">财经</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
-      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9PS3Z1VFAxaDRraFNaWUF2OUE4a1FsZEZlV2NoYi1YcFVQWXFIRF9FWUVVYnRlbHFVYjBlVE9fUkZwdw?oc=5",
-      "published": "Tue, 15 Dec 2026 20:10:00 GMT"
+      "source": "丁香园",
+      "title": "武汉大学人民医院肝胆胰外科将学术交流延伸至手术室与病床旁 - 丁香园",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCblM1VXhoblBMVTNRYTFnX2pQR1NQYTB3SnpaWmtnazdod0dxWDk2YU1EOFFGTFc0MlphRFBud2hFT2l6RmZ6TE9BdWFOZ3RVMlA4?oc=5\" target=\"_blank\">武汉大学人民医院肝胆胰外科将学术交流延伸至手术室与病床旁</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">丁香园</font>",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCblM1VXhoblBMVTNRYTFnX2pQR1NQYTB3SnpaWmtnazdod0dxWDk2YU1EOFFGTFc0MlphRFBud2hFT2l6RmZ6TE9BdWFOZ3RVMlA4?oc=5",
+      "published": "Wed, 16 Dec 2026 03:07:56 GMT"
     },
     {
       "source": "雪球热帖",
@@ -932,176 +1289,449 @@
     },
     {
       "source": "雪球热帖",
-      "title": "股利增长指数ETF-Vanguard收跌1.4%，成交额4.68亿美元 - 新浪财经",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQU2xPUFIxTXdwRWtLY3ZSd2ZtZFhUUGVkdjUxU1Zaa1c5RDlraFRISlNLSS1WQzNsUlhTRVgtTkpMaWxXVnpsZ0xqdFU0Q3ZZckctb2xzcmw1cWU1TDJ5U1V2S2hvTWV3YWpkcHZ3WHRObmlPZEJHNkxfZkV4QW1NOUVPRTNudTZlSzczYkln?oc=5\" target=\"_blank\">股利增长指数ETF-Vanguard收跌1.4%，成交额4.68亿美元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU2xPUFIxTXdwRWtLY3ZSd2ZtZFhUUGVkdjUxU1Zaa1c5RDlraFRISlNLSS1WQzNsUlhTRVgtTkpMaWxXVnpsZ0xqdFU0Q3ZZckctb2xzcmw1cWU1TDJ5U1V2S2hvTWV3YWpkcHZ3WHRObmlPZEJHNkxfZkV4QW1NOUVPRTNudTZlSzczYkln?oc=5",
-      "published": "Tue, 15 Dec 2026 21:33:31 GMT"
+      "title": "NGIF收跌0.79%，成交额3.03万美元 - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPSXdZalM3c2JtQ25wSnRXSUhlU1RXRmpvb01zaFNXUXRZQTRqbUlhemp4MEhhaWluN1BXMWJibnNQUVluZkI0ckpGV1hpMEZhSWdiZlFSZnNqUVpWOXY0TlQyQmQxSmFLRzJGaGI5dU1hQ2VjN0tOZWgxWUhadDBvSzRTSDBHNURENHZJM3F3?oc=5\" target=\"_blank\">NGIF收跌0.79%，成交额3.03万美元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSXdZalM3c2JtQ25wSnRXSUhlU1RXRmpvb01zaFNXUXRZQTRqbUlhemp4MEhhaWluN1BXMWJibnNQUVluZkI0ckpGV1hpMEZhSWdiZlFSZnNqUVpWOXY0TlQyQmQxSmFLRzJGaGI5dU1hQ2VjN0tOZWgxWUhadDBvSzRTSDBHNURENHZJM3F3?oc=5",
+      "published": "Wed, 16 Dec 2026 01:10:02 GMT"
     },
     {
       "source": "雪球热帖",
-      "title": "iShares 罗素领先200成长型 ETF收跌0.95%，成交额1.01亿美元 - 新浪财经",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQNmZ2WFB1M25oVTFHUFYwOE5MS0dsNGR1OG0wcFc3d0RUdXRnRUJZOFF3Vlk1QmU2c1Y3bDRKY3VLSE9uN3pIU2x0WG84LVV4QUtKSDctcThSOXE1WjNNNnlRc045T0JYZ1pTWGRxbnRsUnAxOVhKUnVtenM4dDBwNjhQUXNpSml1Y3g4NlR3?oc=5\" target=\"_blank\">iShares 罗素领先200成长型 ETF收跌0.95%，成交额1.01亿美元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNmZ2WFB1M25oVTFHUFYwOE5MS0dsNGR1OG0wcFc3d0RUdXRnRUJZOFF3Vlk1QmU2c1Y3bDRKY3VLSE9uN3pIU2x0WG84LVV4QUtKSDctcThSOXE1WjNNNnlRc045T0JYZ1pTWGRxbnRsUnAxOVhKUnVtenM4dDBwNjhQUXNpSml1Y3g4NlR3?oc=5",
-      "published": "Tue, 15 Dec 2026 21:50:16 GMT"
+      "title": "AdvisorShares Focused Equity ETF收跌1.93%，成交额9.55万美元 - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPUXJpOXBwUzQxOXgySnJieDZjSDdNdE5YblFUQnI1eEhZcnJOM0E0aDM3bU1zSFZ1TDV4R1luQ3c1OEd6bHJ6RXBBbXlNVWhnaHNGcmZhek4zMHg4SU8yYXByd1RPWmxONWdVN29ZZ1hxM2Z4MDhqZjFhZHFxdWVwWTc1WC0wVVdGNjE0NGVB?oc=5\" target=\"_blank\">AdvisorShares Focused Equity ETF收跌1.93%，成交额9.55万美元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUXJpOXBwUzQxOXgySnJieDZjSDdNdE5YblFUQnI1eEhZcnJOM0E0aDM3bU1zSFZ1TDV4R1luQ3c1OEd6bHJ6RXBBbXlNVWhnaHNGcmZhek4zMHg4SU8yYXByd1RPWmxONWdVN29ZZ1hxM2Z4MDhqZjFhZHFxdWVwWTc1WC0wVVdGNjE0NGVB?oc=5",
+      "published": "Wed, 16 Dec 2026 00:09:53 GMT"
     },
     {
       "source": "雪球热帖",
-      "title": "史上首次，美联储、英国央行、欧洲央行、日本央行或同月加息 - 新浪财经",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFA2SXJWWWVKRWMycWo1QWdSQU1oSnAtcG1udUZRQlhTTTZycm1fUHRBdV9BeDFjczdEOEFFdUFHS08xajAxYkZHcmtmbVA3cVZmb3plVjFqcl9QTjdPZktRWWlTdU9sWUN0VE5WX3VELXN6ck9GeFE?oc=5\" target=\"_blank\">史上首次，美联储、英国央行、欧洲央行、日本央行或同月加息</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2SXJWWWVKRWMycWo1QWdSQU1oSnAtcG1udUZRQlhTTTZycm1fUHRBdV9BeDFjczdEOEFFdUFHS08xajAxYkZHcmtmbVA3cVZmb3plVjFqcl9QTjdPZktRWWlTdU9sWUN0VE5WX3VELXN6ck9GeFE?oc=5",
-      "published": "Tue, 15 Dec 2026 16:02:01 GMT"
+      "title": "特斯拉每日2倍做空ETF收跌2.19%，成交额3102.98万美元 - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNZTc4M015SlhfcDZhUHZPTl8wZUUwdmQ5MjVxdVE4S0steXBOZE5kWVRCNVlLR1ZXNzVCLUpjOG5GSU83MjNxZkpCM0J1SUhpN1RmSG14NUJTUkZwZzllT0Q2T2RUTG10dkUyZlljVExVMXZlTWpiUF9rNl9kM0NmUnVicWFyaWpOQkFNc3hB?oc=5\" target=\"_blank\">特斯拉每日2倍做空ETF收跌2.19%，成交额3102.98万美元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZTc4M015SlhfcDZhUHZPTl8wZUUwdmQ5MjVxdVE4S0steXBOZE5kWVRCNVlLR1ZXNzVCLUpjOG5GSU83MjNxZkpCM0J1SUhpN1RmSG14NUJTUkZwZzllT0Q2T2RUTG10dkUyZlljVExVMXZlTWpiUF9rNl9kM0NmUnVicWFyaWpOQkFNc3hB?oc=5",
+      "published": "Wed, 16 Dec 2026 00:55:51 GMT"
+    },
+    {
+      "source": "雪球热帖",
+      "title": "SCNC收跌0.47%，成交额93.04万美元 - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQNzJtaUFuNTZfLUp6RjlEZklGM2VILVdybkgzM2xDXzN2VWl1Y3ZuaFB3Q3JabTFfNkhNelNYaElBd0xDSWp0MlUxNmFaU1JGUzF3THFsZWJqU0U3WUk4ZGFoVWI5OTRjcFQ2YmZXRmxmQ2hiSGhhN3UtSUtYMmRVMlAtdjg1THh2YUJWVEpn?oc=5\" target=\"_blank\">SCNC收跌0.47%，成交额93.04万美元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNzJtaUFuNTZfLUp6RjlEZklGM2VILVdybkgzM2xDXzN2VWl1Y3ZuaFB3Q3JabTFfNkhNelNYaElBd0xDSWp0MlUxNmFaU1JGUzF3THFsZWJqU0U3WUk4ZGFoVWI5OTRjcFQ2YmZXRmxmQ2hiSGhhN3UtSUtYMmRVMlAtdjg1THh2YUJWVEpn?oc=5",
+      "published": "Wed, 16 Dec 2026 00:10:22 GMT"
+    },
+    {
+      "source": "雪球热帖",
+      "title": "PowerShares S&P 500 Downside Hed收跌0.66%，成交额8385美元 - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOS0NBdEp3bjB0ZnE0UUpJY3RJcVI1Ry1sLXFndnFSeGpRYXNZX3phUm1aVzd0UnlPU3BieVBPblRqcGxWTWxfUTlibVZPVVU3ZU5xQ09NWmFaV0hZbENueFRONXNxNmVqVGpULWFXTWxtVWRmRjlQdDhUc2NWX1hkSHZOMXBMN3BqazFINXFB?oc=5\" target=\"_blank\">PowerShares S&amp;P 500 Downside Hed收跌0.66%，成交额8385美元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS0NBdEp3bjB0ZnE0UUpJY3RJcVI1Ry1sLXFndnFSeGpRYXNZX3phUm1aVzd0UnlPU3BieVBPblRqcGxWTWxfUTlibVZPVVU3ZU5xQ09NWmFaV0hZbENueFRONXNxNmVqVGpULWFXTWxtVWRmRjlQdDhUc2NWX1hkSHZOMXBMN3BqazFINXFB?oc=5",
+      "published": "Wed, 16 Dec 2026 00:27:34 GMT"
+    },
+    {
+      "source": "雪球热帖",
+      "title": "ISVL收跌0.91%，成交额308.63万美元 - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOSGI3SzlhVEFOZzBvR3NpRmQxaml5bmtsZllaSVQwUWJFT2puYjF1YmI2QV9SanliZzB2TzNJNW84clhzbzB4OUpKY1B5cmtyRDY0akpFN09RM0N5Ymdoel9JOFh6dWsyZ3lNVzZKb3hrM3pydHN1WkZjWFRPQXZydEVCU0hiZFd5WWJ2cE53?oc=5\" target=\"_blank\">ISVL收跌0.91%，成交额308.63万美元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSGI3SzlhVEFOZzBvR3NpRmQxaml5bmtsZllaSVQwUWJFT2puYjF1YmI2QV9SanliZzB2TzNJNW84clhzbzB4OUpKY1B5cmtyRDY0akpFN09RM0N5Ymdoel9JOFh6dWsyZ3lNVzZKb3hrM3pydHN1WkZjWFRPQXZydEVCU0hiZFd5WWJ2cE53?oc=5",
+      "published": "Wed, 16 Dec 2026 00:10:25 GMT"
+    },
+    {
+      "source": "雪球热帖",
+      "title": "最近访问债券 - 新浪",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFA3ZEJxaGV2V2RJa3NCQ3pjN2drZGxzWVJPRWhRWWNTaUxYVEN1Ry00SXBYeFA2UHdER2xiU0xEQ0hUZUV4ZDBQbzlmUWtIYTlja1MzeldMang2eVZOanNVblFEZFFXN1hrWXc?oc=5\" target=\"_blank\">最近访问债券</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪</font>",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3ZEJxaGV2V2RJa3NCQ3pjN2drZGxzWVJPRWhRWWNTaUxYVEN1Ry00SXBYeFA2UHdER2xiU0xEQ0hUZUV4ZDBQbzlmUWtIYTlja1MzeldMang2eVZOanNVblFEZFFXN1hrWXc?oc=5",
+      "published": "Wed, 16 Dec 2026 01:48:08 GMT"
+    },
+    {
+      "source": "雪球热帖",
+      "title": "Masonglory收平，成交额133.17万美元 - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQdW91QklrQXB0ZFVjUHpTLU9SQmZPeE5xY3VpQ1VzMktJX0pKa2xQT0hndGtsczRydEdLVGoteDZnWENvNllRd2s3VkJxVmdDbjk1WVN4TWhzVzU5SUhCU3gyRFRxYzlMQzR0TUo0SDE3ejRRQlpDalNJVW8ycjUtSElYUHBzTDZoMUtGbm1B?oc=5\" target=\"_blank\">Masonglory收平，成交额133.17万美元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdW91QklrQXB0ZFVjUHpTLU9SQmZPeE5xY3VpQ1VzMktJX0pKa2xQT0hndGtsczRydEdLVGoteDZnWENvNllRd2s3VkJxVmdDbjk1WVN4TWhzVzU5SUhCU3gyRFRxYzlMQzR0TUo0SDE3ejRRQlpDalNJVW8ycjUtSElYUHBzTDZoMUtGbm1B?oc=5",
+      "published": "Wed, 16 Dec 2026 01:22:27 GMT"
+    },
+    {
+      "source": "雪球热帖",
+      "title": "CFND收涨1.27%，成交额9.26万美元 - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQT1Foc3U0NGc3dU1DNHFlN2p1Wk94cTAzQm5UQTB2TmUxZjkyUG0yb3dZM01kcDRpWi1XOG03bEJQNndDUEVFZGhFeXBHa3dscmU2b3piMEJLM0ZUU0l3RlNBMzAzUUlWN3EzNmhOemdDQ2J4V1UxMlB2TjJleGh4VFVqV2ppVlp2aFp1N3NR?oc=5\" target=\"_blank\">CFND收涨1.27%，成交额9.26万美元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT1Foc3U0NGc3dU1DNHFlN2p1Wk94cTAzQm5UQTB2TmUxZjkyUG0yb3dZM01kcDRpWi1XOG03bEJQNndDUEVFZGhFeXBHa3dscmU2b3piMEJLM0ZUU0l3RlNBMzAzUUlWN3EzNmhOemdDQ2J4V1UxMlB2TjJleGh4VFVqV2ppVlp2aFp1N3NR?oc=5",
+      "published": "Wed, 16 Dec 2026 01:19:51 GMT"
+    },
+    {
+      "source": "雪球热帖",
+      "title": "Annaly Capital Management收跌2.24%，成交额2.34亿美元 - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNX1dDVlVEcXVqOWpadFBfWnVmdmhMM21aTklJVE1MVVJnTEFVUlV6RkNLNHRGXzdkTlJQQmlLOG1tZjV1X044a0ZGb2hfM0YtdHdkRE5IMVFLcHUwa3Z5WDdnRktodFhaWGR0VTBHb3ZBYWpRNFRJOGtaM1lCaEpQSVhneDFCNTVOd2xzY0ZB?oc=5\" target=\"_blank\">Annaly Capital Management收跌2.24%，成交额2.34亿美元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX1dDVlVEcXVqOWpadFBfWnVmdmhMM21aTklJVE1MVVJnTEFVUlV6RkNLNHRGXzdkTlJQQmlLOG1tZjV1X044a0ZGb2hfM0YtdHdkRE5IMVFLcHUwa3Z5WDdnRktodFhaWGR0VTBHb3ZBYWpRNFRJOGtaM1lCaEpQSVhneDFCNTVOd2xzY0ZB?oc=5",
+      "published": "Tue, 15 Dec 2026 21:49:48 GMT"
+    },
+    {
+      "source": "雪球热帖",
+      "title": "JOUL收跌1.35%，成交额214.03万美元 - 新浪财经",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOWG5JdlZCMDRsNFg4cVY5RjNjZjJHbEFJWUphMnVKZEotQTR0dVlnNTBNTmpQRW9rSXNlbHd2TFVWUjhsc3l5ZjBDcURBeGZiY0JJRWE3YXZhcEpXRWhhSnR6NkV5TXRTT3BsRlRYNmtMNmhheW9iN0hRY2Nrb0h4LVdnSnBacGstSHVzWVNn?oc=5\" target=\"_blank\">JOUL收跌1.35%，成交额214.03万美元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪财经</font>",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWG5JdlZCMDRsNFg4cVY5RjNjZjJHbEFJWUphMnVKZEotQTR0dVlnNTBNTmpQRW9rSXNlbHd2TFVWUjhsc3l5ZjBDcURBeGZiY0JJRWE3YXZhcEpXRWhhSnR6NkV5TXRTT3BsRlRYNmtMNmhheW9iN0hRY2Nrb0h4LVdnSnBacGstSHVzWVNn?oc=5",
+      "published": "Wed, 16 Dec 2026 01:22:29 GMT"
     },
     {
       "source": "36氪",
-      "title": "英迈扩大与谷歌云合作，加速全球中小企业AI应用",
-      "summary": "12月15日，全球IT分销商Ingram Micro宣布扩大与谷歌云的合作，旨在加速全球中小企业采用AI技术。此次合作将进一步扩大客户对谷歌云AI产品组合的使用，包括企业版Gemini、行业AI智能体、Google Workspace及网络安全能力。双方将依托Ingram Micro全球及区域渠道合作伙伴网络，以及其AI驱动的Xvantage平台，帮助中小企业提升日常生产力、安全部署AI，并将AI投资转化为可衡量的业务成果。Ingram Micro表示，公司正推动Xvantage平台向智能运营系统转型，整合数据、AI及合作伙伴能力，覆盖整个价值链。（财联社）",
-      "link": "https://www.36kr.com/newsflashes/4114101706884869",
-      "published": "Tue, 15 Dec 2026 23:20:40 GMT"
+      "title": "豆包世界模型Seed-World 1.0 Preview正式亮相",
+      "summary": "36氪获悉，火山引擎Force原动力大会在上海举办，豆包世界模型Seed-World 1.0 Preview正式亮相。该模型支持以单张图片构建可交互场景，用户可用键鼠移动、以对话指令或拖拽方式改变场景，并在长时间交互中保持空间结构与主体特征一致。此外，火山引擎还发布了 Seed3D 3.0，为工业、游戏、3D 打印、自动驾驶与机器人仿真等场景提供三维资产。",
+      "link": "https://www.36kr.com/newsflashes/4114398975264264",
+      "published": "Wed, 16 Dec 2026 04:23:04 GMT"
     },
     {
       "source": "36氪",
-      "title": "习近平继续出席二十国集团领导人第二十一次峰会",
-      "summary": "习近平指出，当前国际能源格局深度调整，机遇和挑战交织叠加。二十国集团应当坚持多措并举，合力实现全球能源共享富足的美好愿景。一是大力提高能源可及性，优先关注解决发展中国家需求，建设高效、普惠、可负担、有韧性的国际能源供给体系；二是切实维护能源安全，加强政策沟通和协调，维护全球能源市场稳定，保障能源通道畅通，提升能源产业链供应链韧性；三是稳步推进能源转型，支持各国基于本国国情和发展阶段自主选择能源转型路径，发达国家应该切实履行承诺，为发展中国家提供支持；四是积极开展矿产合作，帮助发展中国家在国际合作中公平受益，构建开放包容、互利共赢、绿色清洁的矿产国际合作体系。中国已经建成全球最大可再生能源体系和最完整清洁能源产业链，为各国获得清洁、可靠、可负担的能源提供了有力支撑。中方愿同各方一道，持续加强全球能源合作，共创清洁美丽的世界。（新华社）",
-      "link": "https://www.36kr.com/newsflashes/4114100392625666",
-      "published": "Tue, 15 Dec 2026 23:19:20 GMT"
+      "title": "Seedance 2.6正式发布",
+      "summary": "36氪获悉，火山引擎Force原动力大会在上海举办，火山引擎集中展示了GenMedia （生成式多媒体）模型矩阵。其中，Seedance 2.6的指令遵循相比之前版本进一步加强，能更好地把握导演意图，运镜更加专业。生成质量方面，Seedance 2.6场景布局逼真合理，人物表演生动，其API将于近期上线。",
+      "link": "https://www.36kr.com/newsflashes/4114397145581320",
+      "published": "Wed, 16 Dec 2026 04:21:12 GMT"
     },
     {
       "source": "36氪",
-      "title": "习近平在二十国集团领导人迈阿密峰会第三阶段会议关于“创新”议题的讲话",
-      "summary": "习近平表示，智能技术发展为世界提供机遇，也带来挑战。中国主张，不管是人工智能还是超级智能，都应该秉持以人为本、向上向善理念，确保其始终成为人类的可控可信工具，始终有利于生产力发展和社会进步，始终有利于提高人民生活水平，始终有利于世界和平稳定。我们要坚定合作信心，坚持互利共赢，让智能技术安全、可靠、普惠，更好造福全人类。在二十国集团领导人里约热内卢峰会上说过，人工智能不能成为“富国和富人的游戏”。我们是这么说的，也是这么做的。今年，中国发起成立世界人工智能合作组织，还将建设“新兴技术治理联合研究中心”，欢迎二十国集团成员积极参与。借此机会，我要祝贺特朗普总统主持了一场成功、精彩的二十国集团领导人峰会，再次感谢特朗普总统对中国代表团的友好接待。同时，祝贺英国担任下一届二十国集团主席国。（央视新闻）",
-      "link": "https://www.36kr.com/newsflashes/4114098597840649",
-      "published": "Tue, 15 Dec 2026 23:17:30 GMT"
+      "title": "IDC：全球腕戴设备市场前三季度出货1.5亿台，同比下滑1.3%",
+      "summary": "36氪获悉，根据国际数据公司（IDC）最新发布的《全球可穿戴设备市场季度跟踪报告》，2026年前三季度全球腕戴设备市场出货量为1.5亿台，同比下滑1.3%。腕戴设备市场包含智能手表和手环产品。其中，全球智能手表市场出货量1.2亿台，同比下滑1.1%。手环市场出货量3297万台，同比下滑2.1%。",
+      "link": "https://www.36kr.com/newsflashes/4114379969627656",
+      "published": "Wed, 16 Dec 2026 04:11:39 GMT"
     },
     {
       "source": "36氪",
-      "title": "上交所向华新精科下发监管工作函",
-      "summary": "36氪获悉，上交所向华新精科下发关于江阴华新精密科技股份有限公司有关股价波动事项的监管工作函。该函涉及对象为上市公司，处理事由为关于江阴华新精密科技股份有限公司有关股价波动事项的监管工作函。",
-      "link": "https://www.36kr.com/newsflashes/4114096385279748",
-      "published": "Tue, 15 Dec 2026 23:15:15 GMT"
+      "title": "习近平出席美国总统特朗普举行的晚宴",
+      "summary": "当地时间12月15日晚，国家主席习近平在迈阿密多拉尔庄园应邀出席美国总统特朗普举行的晚宴，两国元首就中美关系及共同关心的问题深入交换意见，达成重要共识。习近平感谢特朗普总统热情友好接待，祝贺二十国集团峰会取得成功。习近平指出，今年是中美关系历史性、标志性的一年。我同特朗普总统4次会晤，共同引领双方积极探索中美两个大国正确相处之道，确立了基于尊重、公平、对等的建设性战略稳定关系新定位，造福两国、惠及世界。双方要坚持建设性战略稳定关系定位不动摇，尊重彼此核心利益和重大关切，继续把稳中美关系这艘大船的航向。特朗普感谢习近平主席对此次二十国集团峰会成功举行作出的重大贡献，表示习近平主席是伟大的领导人，我很尊重习近平主席，我们相互理解、相互尊重。我愿同习近平主席保持密切交往，就美中关系重大问题坦诚深入沟通，促进两国战略稳定关系不断发展。习近平阐述了关于台湾问题的立场。特朗普表示美方对台政策不变，不支持台湾地区领导人的想法和举动。特朗普表示美国愿向中国出口更多芯片。双方同意在芯片领域开展合作，实现互利共赢。蔡奇、王毅、何立峰等参加上述活动。（新华社）",
+      "link": "https://www.36kr.com/newsflashes/4114385886250758",
+      "published": "Wed, 16 Dec 2026 04:09:45 GMT"
     },
     {
       "source": "36氪",
-      "title": "美国11月PPI环比下降0.1%，同比上涨5.7%",
-      "summary": "12月15日，美国劳工统计局公布的数据显示，美国11月最终需求生产者价格指数（PPI）环比下降0.1%，10月环比上涨0.1%；同比上涨5.7%。剔除食品、能源和贸易服务价格后，核心PPI环比上涨0.4%，同比上涨4.9%。（界面）",
-      "link": "https://www.36kr.com/newsflashes/4114095193294598",
-      "published": "Tue, 15 Dec 2026 23:14:02 GMT"
+      "title": "高盛：预计美联储将于2027年1月加息25个基点",
+      "summary": "高盛预计美联储将于2027年1月加息25个基点，此前预测为3月加息。（财联社）",
+      "link": "https://www.36kr.com/newsflashes/4114380899681794",
+      "published": "Wed, 16 Dec 2026 04:04:41 GMT"
     },
     {
       "source": "36氪",
-      "title": "谷歌分析6000万次AI交互：年轻人使用率领先，AI应用覆盖全球九成以上职业",
-      "summary": "12月15日，谷歌发布《AI与经济图谱2.0》报告，分析来自Gemini应用、谷歌搜索AI模式及Gemini API的6000万次匿名化交互数据，覆盖151个国家和地区。报告发现，全球18至34岁人群使用AI的比例是45至64岁人群的两倍；AI已应用于全球就业人口所从事职业的90%以上，但各国普及程度仍存在明显差距。报告还显示，全球超过2000种工作活动中，仅12%的活动就占工作相关AI使用量的近四分之三，主要包括文件撰写、视觉材料制作和数据分析等。非工作场景占AI对话量的约九成，其中学习类互动占全球成年人AI互动的近17%，高于工作相关互动。谷歌认为，互联网接入不足是制约AI全球普及的主要因素。（界面）",
-      "link": "https://www.36kr.com/newsflashes/4114094259684870",
-      "published": "Tue, 15 Dec 2026 23:13:05 GMT"
+      "title": "恒指午间休盘跌0.83%，长光辰芯涨超10%",
+      "summary": "36氪获悉，恒指午间休盘跌0.83%，恒生科技指数跌1.05%；耐用消费品、汽车与零配件、可选消费零售板块跌幅居前，比亚迪股份跌超4%，名创优品跌超3%，布鲁可跌近2%；硬件设备、煤炭、半导体板块领涨，长光辰芯涨超10%，中际旭创涨超7%，中煤能源涨超2%；南向资金净买入39.4亿港元。",
+      "link": "https://www.36kr.com/newsflashes/4114378001942023",
+      "published": "Wed, 16 Dec 2026 04:01:44 GMT"
     },
     {
       "source": "36氪",
-      "title": "长鑫科技：拟以25亿元至50亿元回购公司股份，其中5亿元至10亿元用于注销并减少注册资本",
-      "summary": "36氪获悉，长鑫科技12月15日公告，公司拟以集中竞价交易方式回购股份，回购金额不低于25亿元且不超过50亿元，回购价格不超过63.78元/股。回购股份将用于股权激励/员工持股计划、注销并减少注册资本及维护公司价值及股东权益。其中，用于股权激励或员工持股计划的回购金额为5亿元至10亿元，用于注销并减少注册资本的为5亿元至10亿元，用于维护公司价值及股东权益的为15亿元至30亿元。回购期限为股东会审议通过后12个月内，其中维护公司价值及股东权益部分在3个月内实施。",
-      "link": "https://www.36kr.com/newsflashes/4114091970627334",
-      "published": "Tue, 15 Dec 2026 23:10:46 GMT"
+      "title": "我国成功发射中国移动03星、泰景六号卫星",
+      "summary": "北京时间2026年12月16日11时21分，我国太原卫星发射中心在山东日照附近海域使用力箭一号遥十六运载火箭，成功将中国移动03星、泰景六号卫星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。（央视新闻）",
+      "link": "https://www.36kr.com/newsflashes/4114364022752772",
+      "published": "Wed, 16 Dec 2026 03:47:30 GMT"
     },
     {
       "source": "36氪",
-      "title": "习近平在二十国集团领导人迈阿密峰会第二阶段会议关于“能源富足”议题的讲话",
-      "summary": "习近平表示，当前，国际能源格局深度调整，机遇和挑战交织叠加。二十国集团应当坚持多措并举，合力实现全球能源共享富足的美好愿景。中方愿提出4点主张。第一，大力提高能源可及性。优先关注解决发展中国家需求，坚持人民至上，建设高效、普惠、可负担、有韧性的国际能源供给体系，提升能源基础设施互联互通水平，推动能源来源多元化。第二，切实维护能源安全。加强政策沟通和协调，维护全球能源市场稳定。保障能源通道畅通，提升能源产业链供应链韧性。加强能源市场监测，维护能源价格稳定。第三，稳步推进能源转型。支持各国基于本国国情和发展阶段自主选择能源转型路径。持续推动能源技术变革，拓展“绿色能源”合作，带动产业升级和优质技术普及。发达国家应该切实履行承诺，为发展中国家提供资金、技术、能力建设支持。第四，积极开展矿产合作。强化政策协调和产业对接，帮助发展中国家在关键矿产国际合作中公平受益，构建开放包容、互利共赢、绿色清洁的矿产国际合作体系。（央视新闻）",
-      "link": "https://www.36kr.com/newsflashes/4114089185101575",
-      "published": "Tue, 15 Dec 2026 23:07:56 GMT"
+      "title": "半日主力资金加仓电子板块，抛售计算机板块",
+      "summary": "主力资金早间净流入电子、通信、电力设备等板块，净流出计算机、公用事业、商贸零售等板块。具体到个股来看，中际旭创、双环传动、超声电子获净流入16.83亿元、11.92亿元、7.47亿元。净流出方面，常山北明、寒武纪、浙大网新遭抛售28.78亿元、8.09亿元、7.68亿元。（第一财经）",
+      "link": "https://www.36kr.com/newsflashes/4114361546769922",
+      "published": "Wed, 16 Dec 2026 03:44:59 GMT"
     },
     {
       "source": "36氪",
-      "title": "美联储威廉姆斯：需要通过继续加息来遏制通胀，2027年货币政策可能“进一步收紧”",
-      "summary": "美联储威廉姆斯表示，需要通过继续加息来遏制通胀，2027年货币政策可能“进一步收紧”。美联储必须将通胀降至2%，加息将有助于实现这一目标；预计未来通胀将有所缓解，到2029年回落至2%。近期数据证实，通胀的潜在趋势尚未朝着理想方向发展；核心服务领域的通胀回落已陷入停滞。（财联社）",
-      "link": "https://www.36kr.com/newsflashes/4114087209207560",
-      "published": "Tue, 15 Dec 2026 23:05:55 GMT"
+      "title": "我国生物制造产业总规模突破1.25万亿元",
+      "summary": "从工业和信息化部了解到，我国生物制造发展环境不断优化，产业规模持续壮大，截至目前，全国生物制造产业总规模突破1.25万亿元，我国生物制造产业不断取得新成就。数据显示，目前我国生物发酵总产能占全球70%以上，维生素、赖氨酸等产品产量全球占比超80%，年营业收入超50亿元的骨干企业数量持续增多，生物制造领域上市企业超100家，生物制造重点企业研发经费投入强度超4%，建成10余家全国重点实验室和多个重大科技基础设施，创新能力稳步增强。（央视新闻）",
+      "link": "https://www.36kr.com/newsflashes/4114353510401800",
+      "published": "Wed, 16 Dec 2026 03:42:44 GMT"
     },
     {
       "source": "36氪",
-      "title": "习近平将同美国总统特朗普举行会晤",
-      "summary": "当地时间12月15日，国家主席习近平将在迈阿密同美国总统特朗普举行会晤。（央视新闻）",
-      "link": "https://www.36kr.com/newsflashes/4114078675093255",
-      "published": "Tue, 15 Dec 2026 23:03:07 GMT"
+      "title": "A股三大指数午间休盘集体上涨，通信设备板块领涨",
+      "summary": "36氪获悉，A股三大指数午间休盘集体上涨，沪指涨0.13%，深成指涨0.79%，创业板指涨1.83%；通信设备板块领涨，汇源通信涨停，天孚通信涨超7%，杰普特涨超6%；半导体板块涨幅居前，矽电股份涨停，源杰科技、臻宝科技涨超12%；电子元器件板块走强，卡莱特涨超12%，国力电子涨超9%，联讯仪器涨超6%；餐饮旅游板块领跌，西安饮食、峨眉山A跌停，桂林旅游跌超9%；日用化工板块跌幅居前，百亚股份跌超7%，登康口腔跌超4%，豪悦护理跌超2%；零售板块下挫，国芳集团跌停，宁波中百跌超8%，百大集团跌超7%。",
+      "link": "https://www.36kr.com/newsflashes/4114351235827465",
+      "published": "Wed, 16 Dec 2026 03:34:30 GMT"
     },
     {
       "source": "36氪",
-      "title": "美股三大指数集体收跌，Anthropic涨近5%",
-      "summary": "36氪获悉，12月15日收盘，美股三大指数集体下跌，纳指跌0.87%，标普500跌1.3%，道指跌1.62%；大型科技股跌多涨少，英伟达跌超3%，谷歌、苹果、微软跌超1%，亚马逊、Meta小幅下跌，Anthropic涨近5%，特斯拉涨1%；热门中概股多数走弱，蔚来跌超6%，小鹏集团跌超3%，阿里巴巴、百度跌超2%，理想汽车跌超1%，京东、哔哩哔哩小幅下跌，拼多多涨超5%，网易小幅下跌。",
-      "link": "https://www.36kr.com/newsflashes/4114081935771137",
-      "published": "Tue, 15 Dec 2026 23:00:33 GMT"
+      "title": "前11个月国开行发放基础设施贷款超1.4万亿元",
+      "summary": "从国家开发银行获悉，今年1至11月，国开行发放基础设施贷款超1.4万亿元，基础设施投融资占比进一步提升。今年以来，国开行立足职能定位，聚焦主责主业，围绕服务优化基础设施布局、结构、功能和系统集成，加力支持以“六张网”为代表的现代化基础设施体系建设，着力推进交通、能源、水利等基础设施数智化升级，把高质量金融服务贯穿项目规划、建设、运营全过程。同时，国开行于今年10月底完成国开新型政策性金融工具3650亿元投放，全部补充项目资本金，其中近一半投向人工智能、数字经济、绿色低碳、生物医药、消费等领域，推动实物工作量加速转化。（新华社）",
+      "link": "https://www.36kr.com/newsflashes/4114340569974272",
+      "published": "Wed, 16 Dec 2026 03:23:39 GMT"
+    },
+    {
+      "source": "36氪",
+      "title": "创业板指涨超2%，算力硬件股走高",
+      "summary": "36氪获悉，指数走强，创业板指拉升涨超2%，沪指涨0.18%，深成指涨0.88%。光通信、PCB、半导体、锂电池等方向涨幅居前，沪深京三市上涨个股近2300只。",
+      "link": "https://www.36kr.com/newsflashes/4114331923072768",
+      "published": "Wed, 16 Dec 2026 03:14:51 GMT"
+    },
+    {
+      "source": "36氪",
+      "title": "SpaceX：位于“星际基地”的Massey’s测试点发生小规模火灾，未造成人员受伤",
+      "summary": "SpaceX当地时间15日在社交平台X上发文表称，“今晚，位于“星际基地”的Massey’s测试点发生了一起小规模火灾。该事件与“星舰”飞行器或当时正在进行的测试无关。事件未造成人员受伤，也未对公众构成任何危险。”（财联社）",
+      "link": "https://www.36kr.com/newsflashes/4114323304285700",
+      "published": "Wed, 16 Dec 2026 03:13:38 GMT"
+    },
+    {
+      "source": "36氪",
+      "title": "梁汝波：豆包工作日活破1200万，豆包工作和飞书企业客户ARR超过65亿元",
+      "summary": "36氪获悉，在2026火山引擎FORCE原动力大会上，字节跳动CEO梁汝波表示，上线四个月后，豆包工作DAU（日活跃用户）超过1200万，豆包工作和飞书企业客户ARR（年度经常性收入）超过65亿元。",
+      "link": "https://www.36kr.com/newsflashes/4114327120054018",
+      "published": "Wed, 16 Dec 2026 03:09:58 GMT"
+    },
+    {
+      "source": "36氪",
+      "title": "三大指数全线翻红",
+      "summary": "36氪获悉，三大指数全线翻红，沪指上涨0.01%，深证成指上涨0.38%，创业板指上涨1.12%。沪深京三市上涨个股超1700只。",
+      "link": "https://www.36kr.com/newsflashes/4114322244158984",
+      "published": "Wed, 16 Dec 2026 03:05:01 GMT"
+    },
+    {
+      "source": "36氪",
+      "title": "创业板指涨超1%，光通信反弹",
+      "summary": "36氪获悉，指数分化，创业板指拉升涨超1%，沪指跌0.03%，深成指涨0.32%。半导体、光通信、锂电池等方向涨幅居前，沪深京三市上涨个股近1700只。",
+      "link": "https://www.36kr.com/newsflashes/4114321648109064",
+      "published": "Wed, 16 Dec 2026 03:04:24 GMT"
+    },
+    {
+      "source": "36氪",
+      "title": "2026 YSS国际青年创新大会圆满落幕",
+      "summary": "2026年12月12日至13日，第四届YSS国际青年创新大会在北京JW万豪酒店举办，主题为“共筑全球跨境创新生态”。大会设星河、云帆双会场，聚焦人工智能、智能制造、未来交通、文化创新、科技投融、科技出海、青年创新等核心议题展开深入研讨，并设全球青年科技领袖论坛，充分发挥了YSS链接全球科创资源、凝聚全球青年、推动创新生态建设的国际化影响力。",
+      "link": "https://www.36kr.com/newsflashes/4114321166354177",
+      "published": "Wed, 16 Dec 2026 03:03:55 GMT"
+    },
+    {
+      "source": "36氪",
+      "title": "中国物流、中国一重等成立供应链公司，注册资本2亿",
+      "summary": "36氪获悉，天眼查App显示，近日，中国物流集团重装供应链科技有限公司成立，法定代表人为邓玉山，注册资本2亿元人民币，注册地址位于黑龙江省哈尔滨市，经营范围含供应链管理服务、国际货物运输代理、航空国际货物运输代理、国内集装箱货物运输代理、无船承运业务等。股权穿透图显示，该公司由中国物流集团有限公司、中国第一重型机械股份公司（中国一重）、中储发展股份有限公司（中储股份）分别持股51%、40%、9%，认缴出资额分别为1.02亿元、8000万元、1800万元。",
+      "link": "https://www.36kr.com/newsflashes/4114319203599879",
+      "published": "Wed, 16 Dec 2026 03:01:55 GMT"
+    },
+    {
+      "source": "36氪",
+      "title": "日本11月出口增速大幅不及预期，贸易逆差达预估两倍",
+      "summary": "日本财务省12月16日公布的贸易统计速报显示，11月出口同比增长 11.5%，虽为连续第15个月正增长，却创下今年2月以来最低增速，并远低于市场预期的15.1%。与此同时，进口激增27.5%，推动贸易逆差扩大至 1.2166万亿日元（约75亿美元），是经济学家预期6021亿日元的两倍以上，也是2025年1月以来最大单月逆差，且为连续第七个月出现赤字。（新浪财经）",
+      "link": "https://www.36kr.com/newsflashes/4114295618815496",
+      "published": "Wed, 16 Dec 2026 02:44:50 GMT"
+    },
+    {
+      "source": "36氪",
+      "title": "郑栅洁：支持有能力的民营企业牵头承担国家重大技术攻关任务，支持培育更多独角兽企业",
+      "summary": "36氪获悉，国家发展改革委主任郑栅洁在《求是》杂志发文指出，“十五五”期间，要坚持推动科技创新与产业创新深度融合，突出因地制宜、稳中求进，积极塑造新优势、占据制高点。一是发展壮大新兴产业。突出应用牵引、因地制宜、深化改革、扩大开放，重点培育集成电路、航空航天、生物医药、低空经济、新型储能、智能机器人等6大新兴支柱产业。巩固提升海洋装备制造业优势，构建现代化海洋产业体系。二是前瞻布局未来产业。明确主攻方向，注重梯次培育，重点发展量子科技、生物制造、氢能和核聚变能、脑机接口、具身智能、第六代移动通信等未来产业。加强未来产业识别和动态调整，强化基础性、前沿性、颠覆性技术布局。三是完善产业创新发展生态。强化企业科技创新主体地位，支持有能力的民营企业牵头承担国家重大技术攻关任务，支持培育更多独角兽企业。充分发挥国家创业投资引导基金示范作用，带动社会资本投早、投小、投长期、投硬科技。",
+      "link": "https://www.36kr.com/newsflashes/4114293698414336",
+      "published": "Wed, 16 Dec 2026 02:35:58 GMT"
+    },
+    {
+      "source": "虎嗅",
+      "title": "中国女装，被越南“反超”了",
+      "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/16/47461-prod-db-general-1-1797394649976.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" /></figure>这是深氪新消费第2353期分享：越南女装怎么突然靠设计和审美出圈了？越南女装火了。微博、小红书等社交媒体上，有不少博主分享越南女装，很多明星也穿着越南品牌的衣服出现在公众场合。赵露思穿着越南女装品牌Phan Huy出现在上海直播间，虞书欣裹着越南设计师品牌LE THANH HOA的礼服进行剧宣。Badbiss......<p><span>本文来自微信公众号：</span><a href=\"https://mp.weixin.qq.com/s?__biz=MzkzNzY3MTA2NA==&amp;mid=2247692110&amp;idx=1&amp;sn=0e3bc0ff5375e",
+      "link": "https://www.huxiu.com/article/4913911.html",
+      "published": "Wed, 16 Dec 2026 04:19:25 GMT"
+    },
+    {
+      "source": "虎嗅",
+      "title": "转转，转错了算盘",
+      "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/16/47460-prod-db-general-1-1797394289181.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" /></figure>转转在去哪儿找用户这件事上，广告打得挺精。只不过，它似乎忘了——那些被它精准触达的用户，也都是有算盘的人。如果说凭着「挖掘机技术哪家强，中国山东找蓝翔」爆火出圈的蓝翔，是电视营销时代的神，那凭着「-你换新手机了？旧的呢？-旧的我放转转回收了」成功将自己钉进无数用户脑海中的转转，无疑是互联网种草时代的版本之神。......<p><span>本文来自微信公众号：</span><a href=\"https://mp.weixin.qq.com/s?__biz=Mzg2MDY0MTc4OA==&amp;mid=2247502093&amp;idx=1&amp;sn=7156815b62bb0",
+      "link": "https://www.huxiu.com/article/4913910.html",
+      "published": "Wed, 16 Dec 2026 04:13:40 GMT"
+    },
+    {
+      "source": "虎嗅",
+      "title": "算力上天：需求与技术风险",
+      "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/16/47458-prod-db-general-1-1797394128586.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" /></figure>《从投资驱动走向2C驱动——商业航天发展阶段的反思》专题目录第一部分商业航天的钱是什么钱第二部分商业航天的三条赛道第三部分我们还要不要星辰大海？第四部分解构马斯克4-1重新审视马斯克——深度思考商业航天的中国逻辑4-2马斯克收入构成：发射、星链、特斯拉与其他4-3订单即战略：美国政府如何托举SpaceX成为航......<p><span>本文来自微信公众号：</span><a href=\"https://mp.weixin.qq.com/s?__biz=MzA3ODMxNTIxMA==&amp;mid=2650687400&amp;idx=2&amp;sn=5544c3ec0aac8",
+      "link": "https://www.huxiu.com/article/4913908.html",
+      "published": "Wed, 16 Dec 2026 04:11:26 GMT"
+    },
+    {
+      "source": "虎嗅",
+      "title": "马斯克把三星墙脚挖塌了",
+      "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/16/47459-prod-db-general-1-1797394135669.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" /></figure>在美国德州，三星电子正经历一场尴尬的挖墙脚，其中动手的恰恰是去年才签下百亿美元大单的重要客户——马斯克。近日，据媒体报道，三星位于德州奥斯汀和泰勒的两座晶圆厂正面临资深工程师持续流失。两座厂区合计约4500名员工，当地一位半导体业内人士称，厂里“每天都有人离职”。从特斯拉近期的招聘方向来看，负责设备安装、工艺......<p><span>本文来自微信公众号：</span><a href=\"https://mp.weixin.qq.com/s/U7iGTXqIoJHLCWnMVQ0lJQ\" rel=\"nofollow\" style=\"text-decoration: none;\" ta",
+      "link": "https://www.huxiu.com/article/4913907.html",
+      "published": "Wed, 16 Dec 2026 04:11:02 GMT"
+    },
+    {
+      "source": "虎嗅",
+      "title": "这条赛道，挤满10亿级融资",
+      "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/16/47456-prod-gptqnf-general-1-1797392705558.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" /></figure>推理芯片融资潮背后。2026下半年，国内推理芯片领域已经挤满了10亿级融资。11月，凌川科技10亿元B轮，墨芯近10亿元C+轮，影微创新超10亿元C轮。再往前翻，微纳核芯C2轮超10亿元，加上9月C1轮两个月融了超20亿元，曦望8月完成20亿元B轮，一年内融资近30亿元，已经启动赴港IPO。如果把单笔10亿元......<p><span>本文来自微信公众号：</span><a href=\"https://mp.weixin.qq.com/s?__biz=MzA3OTMxMDUzOQ==&amp;mid=2653839987&amp;idx=1&amp;sn=72c9a44b3",
+      "link": "https://www.huxiu.com/article/4913904.html",
+      "published": "Wed, 16 Dec 2026 03:46:52 GMT"
+    },
+    {
+      "source": "虎嗅",
+      "title": "VOGUE编辑挑战优衣库穿搭，大翻车？",
+      "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/16/47455-prod-gptqnf-general-1-1797392475948.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" /></figure>VOGUE去优衣库拍穿搭，翻车了。评论区纷纷调侃：“像行李超重”“廉航风”“看完更不想买了”。时尚圈还想教普通人怎么穿，但现在，普通人已经懒得听了。VOGUE编辑折戟优衣库？刘冲大概没想到，带着VOGUE编辑部去优衣库拍一期“基础款叠穿挑战”，会以这种方式出圈。事情不复杂。他带队去了上海优衣库全球旗舰店，在店......<p><span>本文来自微信公众号：</span><a href=\"https://mp.weixin.qq.com/s?__biz=MzA4Mzc5NDk1Mg==&amp;mid=2652343694&amp;idx=1&amp;sn=c067df20c",
+      "link": "https://www.huxiu.com/article/4913901.html",
+      "published": "Wed, 16 Dec 2026 03:42:46 GMT"
+    },
+    {
+      "source": "虎嗅",
+      "title": "三硕博母亲之死，揭穿了“托举”叙事的伪善面孔",
+      "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/16/47454-prod-gptqnf-general-1-1797392336899.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" /></figure>当下的亲子关系里，父母不仅要尽养育之责，还要在经济上无限托举：子女买房、买车、找工作，都成了父母的“托举义务”。爹妈没有“托举之力”，在孩子眼里就是“失职”。近日，全网热议“三硕博母亲遇害案”。案子本身并不复杂。据《南方周末》报道，53岁的受害人李某是性工作者，2025年7月20日晚在地铁站附近出租屋内，因1......<p><span>本文来自微信公众号：</span><a href=\"https://mp.weixin.qq.com/s?__biz=MzI1MjcwNzExMg==&amp;mid=2247628062&amp;idx=1&amp;sn=69a39015f",
+      "link": "https://www.huxiu.com/article/4913899.html",
+      "published": "Wed, 16 Dec 2026 03:40:36 GMT"
+    },
+    {
+      "source": "虎嗅",
+      "title": "从近千家门店到退出中国，摩恩为何断腕？",
+      "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/16/47453-prod-db-general-1-1797392244213.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" /></figure>从曾经中产家庭装修的“身份选择”，到如今主动收缩退出，这一转身折射出外资厨卫品牌在华生存环境的深刻变化。在华经营三十余年、巅峰时门店近千家、在龙头建材渠道占有率一度超过四成的摩恩，如今却选择加速撤离终端零售市场。其母公司富俊创新集团近日披露亚洲业务战略重组计划，摩恩品牌将停止面向亚洲本地市场的品牌商业销售运营......<p><span>本文来自微信公众号：</span><a href=\"https://mp.weixin.qq.com/s?__biz=MzIyMzYyOTk2OA==&amp;mid=2247623475&amp;idx=1&amp;sn=224347bb92487",
+      "link": "https://www.huxiu.com/article/4913898.html",
+      "published": "Wed, 16 Dec 2026 03:39:15 GMT"
+    },
+    {
+      "source": "虎嗅",
+      "title": "渐冻症专利写“疗效确切”，片仔癀经得起临床检验吗？",
+      "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/16/47452-prod-db-general-1-1797392110504.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" /></figure>继抗肿瘤转移、带状疱疹后遗神经痛之后，片仔癀又盯上了渐冻症。近日，漳州片仔癀药业股份有限公司申请的一项渐冻症治疗相关发明专利已在国家知识产权局官网公开。尽管尚未获得专利授权，申请人已在摘要中使用了“机制清晰、疗效确切、适用范围广”等表述。该项渐冻症相关专利的法律状态为发明专利申请公布图源：国家知识产权局专利查......<p><span>本文来自微信公众号：</span><a href=\"https://mp.weixin.qq.com/s?__biz=Mzk0NjIxNjkxNw==&amp;mid=2247547105&amp;idx=1&amp;sn=2c8466a49e70d",
+      "link": "https://www.huxiu.com/article/4913896.html",
+      "published": "Wed, 16 Dec 2026 03:36:43 GMT"
+    },
+    {
+      "source": "虎嗅",
+      "title": "深圳如何用空间供给完成创新跃迁？",
+      "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/16/47451-prod-db-general-1-1797391893512.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" /></figure>编者按：1979年，中央决定在深圳、珠海、汕头试办出口特区。作为“南风窗”“试验场”，深圳应运而生，承担了在贫困短缺中“杀出一条血路”的历史使命。回望这四十余年，深圳早期改革的实质，是将计划经济条件下由行政性配置的土地、劳动力和资本等要素逐步纳入市场机制，解除对生产力发展的制度性约束。这一开窗与制度解绑带来了......<p><span>本文来自微信公众号：</span><a href=\"https://mp.weixin.qq.com/s?__biz=MzA5MDUwOTI5MQ==&amp;mid=2650075929&amp;idx=1&amp;sn=7d3eab415130d",
+      "link": "https://www.huxiu.com/article/4913895.html",
+      "published": "Wed, 16 Dec 2026 03:33:31 GMT"
+    },
+    {
+      "source": "虎嗅",
+      "title": "考研在即，那些先去工作的同学怎么样了？",
+      "summary": "<figure><img src=\"https://img.huxiucdn.com/article/content/2026/12/16/112723055221.jpeg?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/jpeg\" /></figure>2027 年全国硕士研究生招生考试初试即将开考。据教育部公布，本次考试共有 347 万人报名，比上一年度多 4 万人。中国传媒大学的小念曾是宿舍里唯一不准备考研的人。室友忙着早起自习备考，小念却往剧组跑，做兼职，还去旁听其他专业的课程，准备享受就业前最后的大学时光。（在剧组的小念，左一）小念这样的选择，其实并......<p><span>本文来自微信公众号：</span><a href=\"https://mp.weixin.qq.com/s/ywws1CLbb_OoJ9_v-7hNjA\" style=\"text-decoration: none;\" target=\"_blank\"><span>家书工作室</span></a><span",
+      "link": "https://www.huxiu.com/article/4913889.html",
+      "published": "Wed, 16 Dec 2026 03:30:31 GMT"
+    },
+    {
+      "source": "虎嗅",
+      "title": "美股这轮跌势最危险之处：连银行也被砸崩了",
+      "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/16/47446-prod-gptqnf-general-1-1797388880134.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" /></figure>对于美股投资者而言，随着道指和纳指年内的涨幅在本周二双双“归零”，本轮市场大幅回调最令人脊背发凉的地方，或许并不在于科技股的估值震荡，而在于一向被视为经济“晴雨表”与金融体系压舱石的银行股，竟然也被砸崩了。就在上周，追踪美国大型银行的KBW银行指数与追踪中小银行的KBW区域银行指数双双较今年夏季创下的历史高点......<p><span>本文来自微信公众号：</span><a href=\"https://mp.weixin.qq.com/s?__biz=Mzg5MzEyNzEwNQ==&amp;mid=2247888465&amp;idx=1&amp;sn=c287fb90e",
+      "link": "https://www.huxiu.com/article/4913885.html",
+      "published": "Wed, 16 Dec 2026 02:43:03 GMT"
+    },
+    {
+      "source": "虎嗅",
+      "title": "ED和更年期成风险因素，速读2026版美国《心血管疾病一级预防指南》",
+      "summary": "<figure><img src=\"https://img.huxiucdn.com/article/content/2026/12/16/101427845305.jpg?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/jpg\" /></figure>2026年12月10日，美国2026版《心血管疾病一级预防指南》正式发布[1]，发布方为美国心脏病学会/美国心脏协会临床实践指南联合委员会，这是7年来，两机构第一次大幅更新该指南。这是一份实用性强、动态的指南文件，与2019年版相比，新版《指南》有大量增补内容。虽然它主要是为心脏相关的专科医生提供参考，但有些......<p><span>本文由虎嗅旗下健康与抗衰公众号“九叶刀研究”首发，全文约2700字。封面图来自Unsplash。</span></p><p>2026年12月10日，美国2026版《心血管疾病一级预防指南》<span>（Guideline on the Primary Prevention of Cardiovascula",
+      "link": "https://www.huxiu.com/article/4913880.html",
+      "published": "Wed, 16 Dec 2026 02:31:26 GMT"
+    },
+    {
+      "source": "虎嗅",
+      "title": "这年头，AI 融资何去何从？",
+      "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/16/47445-prod-db-general-1-1797387935657.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" /></figure>有一次和新加坡一家颇有名气的VC进行了一场ego对抗。厮杀到最后，对方突然抛出了一个问题：“你觉得Tesla和Toyota，哪家公司更值钱？”我当场懵逼。倒不是问题有多难，而是这两家公司虽然都在造汽车，却很难放在同一个估值框架里讨论。丰田的价值建立在制造能力、供应链、品牌和经营效率之上；特斯拉的估值里，除了汽......<p><span>本文来自微信公众号：</span><a href=\"https://mp.weixin.qq.com/s?__biz=MzAxMzgyMzM4OA==&amp;mid=2247484537&amp;idx=1&amp;sn=bbd8018ed7742",
+      "link": "https://www.huxiu.com/article/4913881.html",
+      "published": "Wed, 16 Dec 2026 02:27:31 GMT"
+    },
+    {
+      "source": "虎嗅",
+      "title": "南方如何被生活？",
+      "summary": "<figure><img src=\"https://img.huxiucdn.com/article/content/2026/12/16/100816432121.jpg?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/jpg\" /></figure>在上一篇《南方如何被书写？》中，我们借由《岭外代答》与《广东新语》，试图辨认南方如何成为一个被命名、分类与解释的对象。从作为外部视角的“岭外”，到地方士人试图建立自身知识秩序的“广东”，南方始终处于不同叙述的交汇之中。那些留存于典籍中的山川、物产、风俗与人群，并......<p><span>本文来自微信公众号：</span><a href=\"https://mp.weixin.qq.com/s/Vq1QwNDMyyZX_GROF-OVow\" style=\"text-decoration: none;\" target=\"_blank\"><span>illusionism幻象</span></a><span>，作者：幻象编辑部，题图来自：视觉",
+      "link": "https://www.huxiu.com/article/4913874.html",
+      "published": "Wed, 16 Dec 2026 02:19:17 GMT"
+    },
+    {
+      "source": "虎嗅",
+      "title": "乐享科技的50亿估值，和还没交付的2万台订单",
+      "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/16/47444-prod-db-general-1-1797386961211.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" /></figure>能不能留在牌桌上，不看估值，看三个数：2026年全年的确认收入，3万台订单里已付款和已交付的比例，以及扣掉迪士尼授权费之后每台机器人的毛利。今年7月，乐享科技创始人郭人杰在接受采访时，给自己定了一把尺子：“我们希望能把单一产品的出货量做到一、两万台，这就起码能证明我们跑通了这款产品的PMF。”PMF，产品与市......<p><span>本文来自微信公众号：</span><a href=\"https://mp.weixin.qq.com/s/E4pneuL0J17CqecBSKCHOw?click_id=976436178\" rel=\"nofollow\" style=\"text-de",
+      "link": "https://www.huxiu.com/article/4913875.html",
+      "published": "Wed, 16 Dec 2026 02:10:53 GMT"
+    },
+    {
+      "source": "虎嗅",
+      "title": "豆包手机“失智”：一场被155款App叫停的AI入口革命",
+      "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/16/47443-prod-db-general-1-1797386751559.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" /></figure>上线一周年，豆包手机助手的AI入口实验按下了终止键。2026年12月14日上午，豆包手机助手团队发布公告称，因功能调整，将于当晚22时下线系统级智能体服务，涵盖图形界面智能体等功能，涉及努比亚M153、NaviX Ultra两款机型。与此同时，豆包与合作方努比亚为相关机型的消费者提供了补偿。其中努比亚M153......<p><span>本文来自微信公众号：</span><a href=\"https://mp.weixin.qq.com/s/vKNr7YOPJcqh7jQWIH9ljA\" rel=\"nofollow\" style=\"text-decoration: none;\" ta",
+      "link": "https://www.huxiu.com/article/4913872.html",
+      "published": "Wed, 16 Dec 2026 02:07:48 GMT"
+    },
+    {
+      "source": "虎嗅",
+      "title": "美国把一场大国竞争，打成了一场舆论竞赛",
+      "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/16/47442-prod-db-general-1-1797386008412.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" /></figure>美国似乎已经不太愿意在绝大多数产业领域与中国进行正面竞争了，却又不断向全世界宣告，中美竞争进入了最关键的阶段，甚至把这场竞争的全部希望，都押在了人工智能身上。芯片、AI、算力、先进制造，这些当然是大国竞争的重要领域。但美国媒体、华尔街和政界的大喇叭们把AI塑造成中美竞争的唯一决战场，其他产业去了哪里？一个国家......<p><span>本文来自微信公众号：</span><a href=\"https://mp.weixin.qq.com/s?__biz=MzA3MTI1MjU1Mw==&amp;mid=2651146863&amp;idx=1&amp;sn=b1c1a34a51174",
+      "link": "https://www.huxiu.com/article/4913869.html",
+      "published": "Wed, 16 Dec 2026 01:55:18 GMT"
+    },
+    {
+      "source": "虎嗅",
+      "title": "答得准≠有人用：AI知识库死在流程外？｜502线上同行",
+      "summary": "<figure><img src=\"https://img.huxiucdn.com/article/content/2026/12/15/165903739232.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" /></figure>在零售消费行业，知识从来都是散着的—制度、SOP、商品卖点、店长与导购的经验，分布在多个系统和很多人的脑子里。促销、价格、库存、售后政策几乎每天都在变，同一条规则还会因业态、区域、门店、会员层级而不同。这两年，越来越多零售消费企业开始建AI知识库。文档传上去了，问答也接上了，看上去\"知识\"终于有了......<p><span>作者：虎嗅智库</span></p><p><span>头图：AI生成</span><br /><br /></p><p>在零售消费行业，知识从来都是散着的—制度、SOP、商品卖点、店长与导购的经验，分布在多个系统和很多人的脑子里。促销、价格、库存、售后政策几乎每天都在变，同一条规则还会因业态、区域、门店、会员层级而不",
+      "link": "https://www.huxiu.com/article/4913693.html",
+      "published": "Wed, 16 Dec 2026 01:54:40 GMT"
+    },
+    {
+      "source": "虎嗅",
+      "title": "当思考从必需品变成消费品，人类社会将如何演化？",
+      "summary": "<figure><img src=\"https://img.huxiucdn.com/ai/ai-general-cover/202612/16/47441-prod-db-general-1-1797385292428.png?imageView2/1/w/1440/h/810/|imageMogr2/strip/interlace/1/quality/85/format/png\" /></figure>当AI进一步解放人类的脑力劳动，人性的差异将如何推动商业演进，商业力量又如何反过来塑造人性、加剧认知分化？普通人该如何在这个过程中保持自身的成长与自主性？如果从一个不那么严肃的角度审视人类文明史，过去几千年，人类最成功的一项事业可能就是偷懒。从驯养牲畜到建立现代工业体系，一代又一代人付出了巨大的努力，让今天的......<p><span>本文来自微信公众号：</span><a href=\"https://mp.weixin.qq.com/s/VE-LgIP7WZRVvW1YdsOYzw\" rel=\"nofollow\" style=\"text-decoration: none;\" ta",
+      "link": "https://www.huxiu.com/article/4913866.html",
+      "published": "Wed, 16 Dec 2026 01:43:29 GMT"
+    },
+    {
+      "source": "少数派",
+      "title": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
+      "summary": "用任何 AI 工具之前，先弄清自己的数据从哪来、到哪去，我认为比先学什么技巧都更有长期价值。<a href=\"https://sspai.com/post/118379\" target=\"_blank\">查看全文</a>",
+      "link": "https://sspai.com/post/118379",
+      "published": "Wed, 16 Dec 2026 11:08:23 +0800"
+    },
+    {
+      "source": "少数派",
+      "title": "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等",
+      "summary": "Google 发布 Lyria 4 音乐模型，iPhone 国行上线地震预警通知等。<a href=\"https://sspai.com/post/120800\" target=\"_blank\">查看全文</a>",
+      "link": "https://sspai.com/post/120800",
+      "published": "Wed, 16 Dec 2026 09:30:35 +0800"
     },
     {
       "source": "GitHub Trending",
       "title": "BitterSecurity/Decepticon",
-      "summary": "<img src=\"https://opengraph.githubassets.com/0b4cf00f2ee7c913c0ea83105ee8ac1bddf2404dcdb206dbbc43b1fc758f1e24/BitterSecurity/Decepticon\" /><br />Autonomous Hacking Agent for Red Team<br /><br />Language: Python<br />Stars: 15925<br />Forks: 2849",
+      "summary": "<img src=\"https://opengraph.githubassets.com/319c1cb3b79897e17eba110a5f7958ddc597b80aff22078fb57d6e334c8224a7/BitterSecurity/Decepticon\" /><br />Autonomous Hacking Agent for Red Team<br /><br />Language: Python<br />Stars: 16443<br />Forks: 2919",
       "link": "https://github.com/BitterSecurity/Decepticon",
       "published": ""
     },
     {
       "source": "GitHub Trending",
       "title": "heygen-com/hyperframes",
-      "summary": "<img src=\"https://repository-images.githubusercontent.com/1177402105/22efe22c-0a60-4b45-90ef-316575d95375\" /><br />Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.<br /><br />Language: TypeScript<br />Stars: 106636<br />Forks: 10083",
+      "summary": "<img src=\"https://repository-images.githubusercontent.com/1177402105/22efe22c-0a60-4b45-90ef-316575d95375\" /><br />Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.<br /><br />Language: TypeScript<br />Stars: 107077<br />Forks: 10102",
       "link": "https://github.com/heygen-com/hyperframes",
       "published": ""
     },
     {
       "source": "GitHub Trending",
       "title": "NousResearch/hermes-agent",
-      "summary": "<img src=\"https://opengraph.githubassets.com/2b58fe06d60fcd5bd81b8f338122606ad5cde0245a92d2672c353a7348c6ee99/NousResearch/hermes-agent\" /><br />The agent that grows with you<br /><br />Language: Python<br />Stars: 272992<br />Forks: 62554",
+      "summary": "<img src=\"https://opengraph.githubassets.com/ccd7153729554879113a323129fb2a738b9dc9e0a78295ef68fab787da391c98/NousResearch/hermes-agent\" /><br />The agent that grows with you<br /><br />Language: Python<br />Stars: 273118<br />Forks: 62584",
       "link": "https://github.com/NousResearch/hermes-agent",
       "published": ""
     },
     {
       "source": "GitHub Trending",
       "title": "horizon-rust/horizon",
-      "summary": "<img src=\"https://repository-images.githubusercontent.com/1403446451/71a474f6-14eb-4789-875b-e7dea1b4f238\" /><br />Minecraft 26.3 rewritten in Rust.<br /><br />Language: Rust<br />Stars: 13930<br />Forks: 2549",
+      "summary": "<img src=\"https://repository-images.githubusercontent.com/1403446451/71a474f6-14eb-4789-875b-e7dea1b4f238\" /><br />Minecraft 26.3 rewritten in Rust.<br /><br />Language: Rust<br />Stars: 14134<br />Forks: 2562",
       "link": "https://github.com/horizon-rust/horizon",
       "published": ""
     },
     {
       "source": "GitHub Trending",
       "title": "twobirdsfly/Hentai-Park",
-      "summary": "<img src=\"https://opengraph.githubassets.com/3300ecb8bf44462073ea948305a0587fd3dd4442873dbe29ed49dbd49f719497/twobirdsfly/Hentai-Park\" /><br />跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls<br /><br />Language: TypeScript<br />Stars: 17256<br />Forks: 2011",
+      "summary": "<img src=\"https://opengraph.githubassets.com/8b6bfd4be55307276302959941830e2ea310e07bd4c28211a83e67d89a7782c8/twobirdsfly/Hentai-Park\" /><br />跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls<br /><br />Language: TypeScript<br />Stars: 17635<br />Forks: 2052",
       "link": "https://github.com/twobirdsfly/Hentai-Park",
       "published": ""
     },
     {
       "source": "GitHub Trending",
       "title": "obra/superpowers",
-      "summary": "<img src=\"https://opengraph.githubassets.com/a25f1632a06281e541bcfce266dcc712503989229a5f907c978c3811fab335f9/obra/superpowers\" /><br />An agentic skills framework &amp; software development methodology that works.<br /><br />Language: Shell<br />Stars: 338483<br />Forks: 30205",
+      "summary": "<img src=\"https://opengraph.githubassets.com/7b9bebbfcbdfbaf4d30ec9ca1f3dc31f34d80176d1645f62f2ac330e1431949a/obra/superpowers\" /><br />An agentic skills framework &amp; software development methodology that works.<br /><br />Language: Shell<br />Stars: 338643<br />Forks: 30211",
       "link": "https://github.com/obra/superpowers",
       "published": ""
     },
     {
       "source": "GitHub Trending",
       "title": "mksglu/context-mode",
-      "summary": "<img src=\"https://opengraph.githubassets.com/db4378b774d1bbebdea8e4100e0dc013116095f9d587f77090a102c954f9f984/mksglu/context-mode\" /><br />Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.<br /><br />Language: JavaScript<br />Stars: 41140<br />Forks: 2723",
+      "summary": "<img src=\"https://opengraph.githubassets.com/eb074eb96ebac331a7e67a5dc1afd6e08aa4a63a0c575d9f63b16e4d1bfe467d/mksglu/context-mode\" /><br />Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.<br /><br />Language: JavaScript<br />Stars: 41323<br />Forks: 2731",
       "link": "https://github.com/mksglu/context-mode",
       "published": ""
     },
     {
       "source": "GitHub Trending",
       "title": "shiyu-coder/Kronos",
-      "summary": "<img src=\"https://opengraph.githubassets.com/804e678c9e59c913dddc37f0f9ffe5b790a6d98bbbcee1cd1d0c55bad0f81cbf/shiyu-coder/Kronos\" /><br />Kronos: A Foundation Model for the Language of Financial Markets<br /><br />Language: Python<br />Stars: 49435<br />Forks: 8278",
+      "summary": "<img src=\"https://opengraph.githubassets.com/0b67349854ee7ef7fa9a478db8b2774505c1179b17bbf7baa0c2a60efc5868fe/shiyu-coder/Kronos\" /><br />Kronos: A Foundation Model for the Language of Financial Markets<br /><br />Language: Python<br />Stars: 49507<br />Forks: 8284",
       "link": "https://github.com/shiyu-coder/Kronos",
       "published": ""
     },
     {
       "source": "GitHub Trending",
       "title": "mattpocock/skills",
-      "summary": "<img src=\"https://opengraph.githubassets.com/be447f93bf1bcba6f0a4c12b7fedf7312bd78c79fd7fdc3d189e44b816c5bb84/mattpocock/skills\" /><br />Skills for Real Engineers. Straight from my .agents directory.<br /><br />Language: Shell<br />Stars: 348235<br />Forks: 29578",
+      "summary": "<img src=\"https://opengraph.githubassets.com/a6251365c7304dc48073fec156ff9b45d8e0c1067f9371f546e52702192f453b/mattpocock/skills\" /><br />Skills for Real Engineers. Straight from my .agents directory.<br /><br />Language: Shell<br />Stars: 348502<br />Forks: 29602",
       "link": "https://github.com/mattpocock/skills",
       "published": ""
     },
     {
       "source": "GitHub Trending",
       "title": "danieldaeschle/rusty-teams",
-      "summary": "<img src=\"https://opengraph.githubassets.com/f04f41f58cb13091d4be163911c1a689a9c3165329ae4c7d43e4f04586f5383d/danieldaeschle/rusty-teams\" /><br />A fast, native Microsoft Teams chat client.<br /><br />Language: Rust<br />Stars: 1828<br />Forks: 216",
+      "summary": "<img src=\"https://opengraph.githubassets.com/8e4bb50238748efe5149c3154028336227999209986bd41a6836f1b7844ae759/danieldaeschle/rusty-teams\" /><br />A fast, native Microsoft Teams chat client.<br /><br />Language: Rust<br />Stars: 1973<br />Forks: 221",
       "link": "https://github.com/danieldaeschle/rusty-teams",
       "published": ""
     },
     {
       "source": "GitHub Trending",
       "title": "openai/plugins",
-      "summary": "<img src=\"https://opengraph.githubassets.com/493bad8764c49af6055d89c55165124f699b3a3fec50913ed30c43eb7ff21970/openai/plugins\" /><br />OpenAI Plugins<br /><br />Language: JavaScript<br />Stars: 9160<br />Forks: 1193",
+      "summary": "<img src=\"https://opengraph.githubassets.com/c310ea13f2a6770118d9eb28dfd68e002c4e63181835a7daa52c2e4d9f6db4e8/openai/plugins\" /><br />OpenAI Plugins<br /><br />Language: JavaScript<br />Stars: 9305<br />Forks: 1197",
       "link": "https://github.com/openai/plugins",
       "published": ""
     }
