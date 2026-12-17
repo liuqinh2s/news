@@ -1,0 +1,326 @@
+{
+  "date": "2026-12-18",
+  "news": [
+    {
+      "title": "美国会推翻否决 爱泼斯坦文件成法",
+      "summary": "美国国会两院12月18日投票推翻总统特朗普对《爱泼斯坦文件法案》的否决，该法案正式成为法律。路透报道称，共和党主导的国会在数小时内完成推翻程序，罕见公开违抗特朗普意愿。特朗普此前否决该法案；司法部随即表态可能就该法提出法律挑战，被外界视为替特朗普背书。BBC分析指出，特朗普因此面临共和党内部新一轮愤怒，爱泼斯坦争议再次爆发。法案要求公开与已故富商爱泼斯坦相关的调查文件。深层影响：文件披露可能牵涉多名政商要人，司法部与国会间的权力对峙升温，事件将持续影响美国政治议程和2028年前的政坛格局。",
+      "reason": "国会推翻总统否决、司法部威胁起诉，美国政治与司法系统正面冲突，多源密集报道。",
+      "impact_areas": [
+        "政治",
+        "社会"
+      ],
+      "impact_level": "现象级",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMWZGTFVXMjliT1ZYVjkwcWNxZk9jbkJJN0llVzNVWURUTFBRcEI4d1lPcW9Ba1UzZmJXWVhfUnhLeWVqUl82YUF6RUFRUHVha0FGazZsSGUxUlNfb0Y1X3B5VE1QajNDdy1aN2hSTWxabVNZY2JRZWFTWDBDVlZIdEVITV9GMjJoVFJ1Z3J3VlJGU1o4YnVPVG5WcThqSVNES1hPTUhUWlp2bkQzMFln?oc=5"
+        },
+        {
+          "name": "央视网",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80YUhkWGpVRjVHbzJUY2gyQ1RXYzBpa3JleUM2NEw0eU9kTmM0bWQzRWVJcGpERTllWGVVQ1hsTUxJOG9EUTViRDdXN0RHYk5SLVpLcWxHMDFoMEh2ZGZNT0g1NmFmYjdVeGUzZzBMaW5YazJZTzY5Qg?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMGpyWGRGbmo5cGNoeWZDdEhUcElUMUoydjVoWl9OWVA4MXhJM25UbUFqT2lNT2Z0RFF4WklIOFg1bERXRVg5eHB1d3BMNGZTUHYxUkltRHNKXzlfNllIZmZ5SUJuei0zelk1QkgzVGdVYU5iTFAxdFBEa2dJQ2VZeXI4TXVQem85UEJlOS1uaHBuem5rc0preDc1Y0RWbEdOcTMw?oc=5"
+        }
+      ],
+      "card": {
+        "category": "政治·国会",
+        "headline": "国会推翻否决，爱泼斯坦文件成法",
+        "what": "美国国会两院12月18日投票推翻总统特朗普的否决，《爱泼斯坦文件法案》正式成法，要求公开相关调查文件。",
+        "question": "文件公开后，谁的名字会被牵出？",
+        "means": [
+          "美方政治内耗可能加大汇率和美股波动",
+          "在美有业务的企业需关注文件披露进展"
+        ],
+        "note": "司法部可能提出法律挑战，文件是否完整公开仍存变数。"
+      }
+    },
+    {
+      "title": "英伟达芯片输华丑闻持续发酵",
+      "summary": "美国商务部长卢特尼克12月18日出席国会听证会，就英伟达芯片流入中国的丑闻受到两党议员激烈质询，他拒绝承担责任、将矛头转向其他部门。BBC与路透均称听证会气氛火爆，共和党与民主党议员罕见一致表达不满。事件还牵出更多调查：国会民主党高层正追查司法部与FBI是否在芯片走私案中对英伟达CEO提供庇护。同日美股三大指数集体收涨，英伟达股价大涨近12%；AI公司Anthropic正洽谈斥资170亿美元购买英伟达芯片。深层影响：AI芯片出口管制已成为美国内政与中美科技博弈的核心议题，政策走向不确定性上升，直接牵动全球算力供应链与芯片股定价。",
+      "reason": "跨BBC、路透、36氪等多源密集报道，涉中美科技管制与全球AI算力供应链，市场反应剧烈。",
+      "impact_areas": [
+        "科技",
+        "政治",
+        "经济金融"
+      ],
+      "impact_level": "现象级",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMjgzZE03NmFIYUtfSlVEWXNhaGtaTm1iejItVGtNaGp6aW1LUGVVMUtndXVtYTdQTmljamRINmVZZ1JCb1JmbmZJUXE5Nkd4aTc5RVh4aFJoTmxHa2ZlTzJlekdybUdjX2VCcnV0Y1VlVjh3b0Fid2VSbHltS3NLYjh4bkpEdlZOYU5xYzdsQzdmRm9FOUx6Vkk4cmdLdlNXZGh2c3d1QjN0VjNiTzVKZVFGZw?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVWRfaG1iZzZjaXIxc0lSdEhyYXRVT1VTQjhKdEQycDRUMGU1RmZGMWxUV0pETlczVDhEQlFSTlBpY2JoZEpsampLRFBWR2VzTDg4Y3lmUTJRVjBkanhHNktha0pjMUFrbEd0SFdCNUk3dWhPS3loZU5QSm5ET1d2a2NnSU5iTUp5QmExd2cxR05rQ1cyTlZqVXF0OVpGY0xUVXdoWWtOWUI0VlZVSHo3cG81RUc3ZVNhM21TNFdmOEN3bnRsbXQw?oc=5"
+        },
+        {
+          "name": "36氪",
+          "url": "https://www.36kr.com/newsflashes/4116472961386754"
+        },
+        {
+          "name": "36氪",
+          "url": "https://www.36kr.com/newsflashes/4116900410018053"
+        }
+      ],
+      "card": {
+        "category": "科技·芯片",
+        "headline": "英伟达芯片输华，听证会上被追问",
+        "what": "美国商务部长12月18日出席国会听证会，就英伟达芯片流入中国的丑闻遭两党议员质询，拒绝承担责任。",
+        "question": "芯片管制会不会影响我买的电脑？",
+        "means": [
+          "国内算力采购和芯片价格或再波动",
+          "相关芯片股波动加大，持仓的人要留意"
+        ],
+        "note": "听证会仍在推进，出口管制政策走向尚未确定。"
+      }
+    },
+    {
+      "title": "美光称存储供需持续紧张",
+      "summary": "美光科技公布2027财年第一季度财报，营收636.1亿美元、净利润472.1亿美元，并表示仍预计2027年和2028年存储供需状况保持紧张。此前市场担忧AI服务器与HBM挤占通用存储产能。虎嗅报道称，内存价格已高到''内存比处理器还贵''的程度，部分手机厂商被迫在机型上退回8GB内存配置。深层影响：HBM与DRAM、NAND产能结构正被AI需求重塑，存储涨价沿产业链传导至手机、PC等终端，2027至2028年整机物料成本与售价面临上行压力，存储厂商议价能力与行业利润格局正在改写。",
+      "reason": "存储价格与供需极值信号明确，产值与利润数据异常强劲，直接传导至消费电子成本，属高权重消息面信号。",
+      "impact_areas": [
+        "科技",
+        "经济金融",
+        "产业"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "36氪",
+          "url": "https://www.36kr.com/newsflashes/4116926162323458"
+        },
+        {
+          "name": "36氪",
+          "url": "https://www.36kr.com/newsflashes/4116905618835719"
+        },
+        {
+          "name": "虎嗅",
+          "url": "https://www.huxiu.com/article/4914451.html"
+        }
+      ],
+      "card": {
+        "category": "科技·存储",
+        "headline": "内存还要贵，美光称供需持续紧张",
+        "what": "美光科技公布2027财年一季度财报，营收636.1亿美元，并预计2027至2028年存储供需仍紧张。",
+        "question": "明年换手机是不是要多花钱？",
+        "means": [
+          "手机和电脑内存涨价，换机预算要上调",
+          "存储厂商利润走高，相关产业链订单跟着变"
+        ],
+        "note": "供需预测来自企业自身判断，实际价格看后续报价。"
+      }
+    },
+    {
+      "title": "欧洲央行年内第三次加息",
+      "summary": "欧洲央行12月18日宣布上调政策利率，为2026年内第三次加息，延续该行年内逐步收紧货币政策的路径。年内三次加息意味着欧元区融资成本持续抬升，对债券市场、房地产业与银行息差均形成直接影响，同时推动欧元汇率与全球资本流动格局调整。深层影响：在主要经济体货币政策路径分化的背景下，欧洲央行的紧缩节奏将影响全球无风险利率定价、新兴市场资金流向以及与美元资产的利差关系，是判断2027年海外宏观环境的关键变量。",
+      "reason": "主要经济体央行年内第三次加息，直接改变全球利率与流动性定价，属重大宏观政策事件。",
+      "impact_areas": [
+        "经济金融",
+        "地缘"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "36氪",
+          "url": "https://www.36kr.com/newsflashes/4116466015996166"
+        }
+      ],
+      "card": {
+        "category": "经济·利率",
+        "headline": "欧洲央行再加息，年内已第三次",
+        "what": "欧洲央行12月18日宣布上调政策利率，为2026年内第三次加息，欧元区融资成本持续抬升。",
+        "question": "我换欧元、买欧洲货会更贵吗？",
+        "means": [
+          "换欧元、买欧洲货的成本可能上升",
+          "全球利率走高，理财和债基收益跟着波动"
+        ],
+        "note": "后续是否继续加息取决于通胀数据，尚无定论。"
+      }
+    },
+    {
+      "title": "英首相推上议院改革 拟设民选参院",
+      "summary": "英国首相伯纳姆12月18日公布改革计划，拟废除上议院，并以经选举产生的参议院取而代之，路透与《纽约时报》均作了报道。上议院现由任命产生的终身贵族构成，长期以来因合法性不足受到批评。伯纳姆提出用民选参议院替代，涉及英国宪制层面的重大调整，方案须经立法程序推进，具体选区与席位安排尚待明确。深层影响：这是英国议会制度数十年来最根本的改革构想，一旦推进将改变立法机构权力结构与政党博弈格局；改革过程本身可能引发宪制争论，并成为伯纳姆政府重塑政治议程的重要抓手。",
+      "reason": "英国宪制层级重大改革，路透、纽时等多家媒体同步报道，影响英国政治结构与中长期政策走向。",
+      "impact_areas": [
+        "政治"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUUM4RTY0R2dUc0xKYU9iM1N5LVVkOFNKalBPbHoyRno2bFE3RUlQb1hvX2VWanZqTUp5YnFpeWU1cTNGaGFzM1J4VkxaOXF3NHBIZm1wclY3VFVsc1hJTFVuTERueFBGQUltNU9uajBPeGRXMjBCVG1YMlpNQmdVdXJpRmJOZV90aXZNM3lJSmJqQTNYakVjS3RxSUlJelVEZnJUMS1ORGs?oc=5"
+        },
+        {
+          "name": "NYTimes",
+          "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html"
+        },
+        {
+          "name": "NYTimes",
+          "url": "https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html"
+        }
+      ],
+      "card": {
+        "category": "政治·议会",
+        "headline": "英首相要废除上议院，改民选参院",
+        "what": "英国首相伯纳姆12月18日公布改革计划，拟废除由任命的终身贵族构成的上议院，改以民选参议院替代。",
+        "question": "英国政治变动会影响我的留学计划吗？",
+        "means": [
+          "英国政治议程生变，留学签证走向需留意",
+          "英镑和英国资产或随改革进展波动"
+        ],
+        "note": "方案仍须经立法程序，选区与席位安排未定。"
+      }
+    },
+    {
+      "title": "国务院督办哈尔滨濒死猪肉事件",
+      "summary": "财新12月18日《财经早知道》报道，国务院已对哈尔滨屠宰、销售濒死猪肉事件挂牌督办。此前有报道称当地存在屠宰并销售濒死猪的问题，引发对生猪屠宰与鲜肉流通环节检验检疫、病死猪无害化处理的关注。挂牌督办意味着案件被列入国务院重点督办事项，处理结果需向上级报告。直接后果：地方农业农村和市场监管部门面临问责压力，涉事屠宰、销售链条将被倒查，相关企业面临查处。深层影响：猪肉是消费量最大的肉类，屠宰检疫与病死猪处置是食品安全监管的薄弱环节，此次督办可能推动相关环节监管规则进一步收紧。",
+      "reason": "国务院层级挂牌督办食品安全事件，与民生直接相关，牵动猪肉流通监管与消费信心。",
+      "impact_areas": [
+        "社会",
+        "公共卫生"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "财新网",
+          "url": "https://finance.caixin.com/2026-12-18/102516629.html"
+        }
+      ],
+      "card": {
+        "category": "社会·食安",
+        "headline": "哈尔滨濒死猪肉，国务院挂牌督办",
+        "what": "财新12月18日报道，国务院已对哈尔滨屠宰、销售濒死猪肉事件挂牌督办，涉事屠宰销售链条将被倒查。",
+        "question": "我买的猪肉还能放心吃吗？",
+        "means": [
+          "菜市场鲜肉检疫会更严，买肉多看检验章",
+          "屠宰和流通环节收紧，相关企业面临查处"
+        ],
+        "note": "案件处理结果以官方通报为准，勿轻信传言。"
+      }
+    },
+    {
+      "title": "欧盟对TikTok开19.1亿欧元罚单",
+      "summary": "12月18日，TikTok回应欧盟委员会的19.1亿欧元罚款。这是欧盟对平台企业开出的高额罚单之一，路透当日新闻播报也将其列为全球科技监管焦点。罚款涉及平台在欧盟境内的合规问题，TikTok表示将作出回应。直接后果：罚款金额对TikTok欧洲业务形成实质财务冲击，并可能伴随合规整改要求；欧盟针对大型在线平台的监管执法进一步趋严。深层影响：数字服务法框架下的平台责任正在成为欧盟对外与对内监管的核心工具，跨境平台的数据、内容与广告规则不确定性上升，对全球平台经济的合规成本与商业模式形成持续影响。",
+      "reason": "欧盟对头部平台开出巨额罚单，涉数据与内容合规，直接影响全球数字平台监管路径。",
+      "impact_areas": [
+        "科技",
+        "经济金融",
+        "社会"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "36氪",
+          "url": "https://www.36kr.com/newsflashes/4116472337778950"
+        }
+      ],
+      "card": {
+        "category": "科技·监管",
+        "headline": "欧盟开出19.1亿欧元罚单",
+        "what": "12月18日，TikTok回应欧盟委员会开出的19.1亿欧元罚单，罚款涉及平台在欧盟境内的合规问题。",
+        "question": "我用TikTok会受影响吗？",
+        "means": [
+          "欧洲用户内容与广告规则或更严",
+          "平台合规成本上升，服务价格或受影响"
+        ],
+        "note": "TikTok表示将作出回应，后续是否上诉待观察。"
+      }
+    },
+    {
+      "title": "今冬最强降雪来袭 铁路停运可退票",
+      "summary": "央视网12月18日报道，当日夜间将迎来本轮降雪最强时段，多地交通出行受到影响。报道提示公众关注出行注意事项，并说明因铁路停运车票的退票办法，停运车次旅客按规定办理退票。直接后果：降雪最强时段集中在夜间，将影响次日早高峰通勤，跨区域铁路、公路运输部分车次和路段停运或受阻，旅客行程被迫调整。深层影响：进入冬季后极端降雪、寒潮频次上升，交通应急与票务退改政策成为民生关注焦点，铁路、公路与民航的协同调度能力、气象预警发布时效直接决定公众出行成本和事故风险。",
+      "reason": "直接影响全国多地通勤与铁路出行，交通停运与退票规则是典型民生政策信息。",
+      "impact_areas": [
+        "社会"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "央视网",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10dFlLTTVpMm5XS2JqYW1QWnFzVEs1SHpmSEdiOHMxSnE3RWRjQWNsWXZDN3ppMHkxOU5RYUliVFJiY1dmNFN2ZHExRDQxNUMwTW9nWFBWUVJrb2hWeDN5OEdXcGlYZ1RrRnZpSGlSTHZCbnMtRGQwWA?oc=5"
+        }
+      ],
+      "card": {
+        "category": "社会·出行",
+        "headline": "今冬最强降雪，铁路停运可退票",
+        "what": "央视网12月18日报道，当日夜间将迎来本轮降雪最强时段，多地交通受影响，铁路停运车次旅客可按规定办理退票。",
+        "question": "我明天的车次会不会停运？",
+        "means": [
+          "夜间最强，明早通勤和跨城行程都要留余量",
+          "停运车次可退票，改签前先查铁路公告"
+        ],
+        "note": "具体停运车次和退票办法，以铁路部门公告为准。"
+      }
+    },
+    {
+      "title": "刚果埃博拉疫情逼近首都金沙萨",
+      "summary": "《纽约时报》12月18日报道，刚果（金）埃博拉疫情正威胁首都金沙萨，报道称''噩梦场景''正在逼近；另一篇报道追踪当地一座城镇埃博拉应对体系的崩溃过程。疫情向人口高度密集的首都蔓延，意味着病例追踪、隔离与疫苗接种的组织难度大幅上升，此前基层应对环节的失效已削弱防控能力。直接后果：金沙萨一座千万级人口城市的输入性风险上升，周边国家与跨境交通存在外溢压力。深层影响：在冲突和资金短缺地区，全球公共卫生监测体系的脆弱性再次暴露，国际援助与世卫组织的响应速度将受到检验，对区域人员往来与贸易构成潜在扰动。",
+      "reason": "埃博拉疫情逼近千万级人口首都，公共卫生风险显著上升，属全球关注的高影响疫情事件。",
+      "impact_areas": [
+        "公共卫生",
+        "社会"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "NYTimes",
+          "url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html"
+        },
+        {
+          "name": "NYTimes",
+          "url": "https://www.nytimes.com/video/world/africa/100000011263367/how-the-ebola-response-collapsed-in-this-congolese-town.html"
+        }
+      ],
+      "card": {
+        "category": "公共卫生·疫情",
+        "headline": "埃博拉逼近刚果首都金沙萨",
+        "what": "《纽约时报》12月18日报道，刚果（金）埃博拉疫情正向千万级人口的首都金沙萨逼近，当地基层应对环节此前已失效。",
+        "question": "这波疫情会传到国内吗？",
+        "means": [
+          "对非人员往来和航班检疫或更严格",
+          "周边国家跨境贸易和出行成本可能上升"
+        ],
+        "note": "疫情扩散范围仍在变化，国际响应速度待观察。"
+      }
+    },
+    {
+      "title": "减肥针销售乱象调查曝光",
+      "summary": "凤凰网12月18日刊发调查报道，''减肥针''（GLP-1类减重药物）销售存在乱象：有药店在咨询者体重55公斤的情况下仍开具肥胖症处方，并在记者告知无糖尿病史时反过来纠正''要说有糖尿病''，以便让用药符合适应症要求。直接后果：处方药被违规超适应症开具、药店与线上渠道审核不严，使用者面临低血糖、胃肠反应等用药安全风险，同时挤占真正糖尿病患者的药物供应。深层影响：减重药市场近年快速扩张，处方合规、适应症把控与流通环节监管明显滞后，该类调查对药品监管部门和平台销售规则的收紧具有直接推动作用。",
+      "reason": "处方药违规销售涉及用药安全与药品监管，属与普通人健康和消费直接相关的民生报道。",
+      "impact_areas": [
+        "公共卫生",
+        "社会"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "凤凰网",
+          "url": "https://news.ifeng.com/c/8ywPgYmpz2k"
+        }
+      ],
+      "card": {
+        "category": "公共卫生·用药",
+        "headline": "减肥针乱象：没糖尿病也开处方",
+        "what": "凤凰网12月18日调查报道，有药店在咨询者体重55公斤、无糖尿病史的情况下仍开具肥胖症处方。",
+        "question": "我想打减肥针，安全吗？",
+        "means": [
+          "违规开药可能带来低血糖和胃肠反应",
+          "药被挤占，糖尿病人可能买不到药"
+        ],
+        "note": "此类药属处方药，是否适用需医生评估后判断。"
+      }
+    }
+  ],
+  "total_fetched": 186,
+  "generated_at": "2026-12-18T07:28:04.259263+08:00"
+}
