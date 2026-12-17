@@ -2,58 +2,153 @@
   "date": "2026-12-17",
   "news": [
     {
-      "title": "中美元首迈阿密会晤",
-      "summary": "二十国集团领导人第二十一次峰会闭幕，习近平结束出席行程。据凤凰网报道，会议期间中美元首在迈阿密举行年内第四次会晤，美国民众关心关税能否下调、双边关系能否稳定。G20会场上，美国国务卿鲁比奥主动拥抱王毅，双方均称这是中美关系历史性、标志性的一年。特朗普在峰会期间表态愿向中国出口更多芯片，但美国内部围绕芯片出口管制的博弈仍在继续；多国领导人对特朗普政府政策提出异议，加拿大总理卡尼回国后称'没人能告诉我们该怎么做'。关税与芯片出口走向牵动全球供应链与市场预期。",
-      "reason": "中美元首年内第四次会晤叠加G20峰会，关税与芯片出口政策牵动全球市场，多源跨语种密集报道",
+      "title": "菲律宾副总统杜特尔特被罢免",
+      "summary": "12月17日，菲律宾参议院弹劾案表决通过，副总统莎拉·杜特尔特被定罪并解除职务。路透以实时报道全程跟进，凤凰网称其为“历史性一刻”，《纽约时报》也在当日刊发报道。莎拉·杜特尔特是前总统罗德里戈·杜特尔特的长女，此前长期被视为2028年总统选举的热门人选。弹劾通过意味着马科斯阵营与杜特尔特家族的政治联盟彻底破裂，菲律宾中期政治格局与下届大选路径将因此重写。市场与政界关注后续参议院权力重组，以及杜特尔特家族在南部基本盘的动向；这一结果也可能改变菲律宾对外经贸与安全政策的走向。",
+      "reason": "菲律宾史上首次副总统因弹劾被罢免，多家中英文媒体同日报道，直接改变东南亚政治格局与2028年大选走向。",
       "impact_areas": [
         "政治",
-        "地缘",
-        "经济金融",
-        "科技"
+        "地缘"
       ],
       "impact_level": "现象级",
       "sources": [
         {
-          "name": "凤凰网",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00NldKYjRPMzBDUkNBanllTGlJbHBpYXNLSzJXdy1rX0g2cUYteEh6TjBRaS1xQmFDb3Qyd2Z5NkZnMmtfTDFGZjdsNDIyNDN6M1E?oc=5"
-        },
-        {
-          "name": "凤凰网",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5HdU9uNGdJeUdtcjdtaHFuY3Z2VDhnV1M3RTZ5bTExTXczMHpxUDFad0pDQ25aZTR0anRZWFFWaUNPd3VMWllDUDhlYXE?oc=5"
-        },
-        {
-          "name": "凤凰网",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9lZ0xGNVZSSGdXZElDbW5zdGZsY3UxSi1Kd3lJMjlfUkQtZHpVYnlHc2tuU09ZeVUzSkNpal85Z0w3eWtaLVZWX0dmaFo?oc=5"
-        },
-        {
-          "name": "虎嗅",
-          "url": "https://www.huxiu.com/article/4914204.html"
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOODNqQU5iRzg1MVU0NjZVcWdSQ1FYTFhWSmp3dUpaZ2s4NDc4NTU1ZjZpVVBqVUZNRmlxczFfOXI2YXRnc0w5cS16bF9vZ19jb0hBWHZYQU9hNjF3LUVPRU9fWTJNUXZSUnRJVUJLNVdrb2RfcHhBSk5pVTZYR19IdzV0X25rX3MyQ09ZMV91czRwb29iejg4Z3BjSzhqbVk5aTJGaTB0ZXpmRXRsSjBEVWJWUEVaR2NjNl9JZzZn?oc=5"
         },
         {
           "name": "NYTimes",
-          "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html"
+          "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html"
         },
         {
-          "name": "NYTimes",
-          "url": "https://www.nytimes.com/2026/12/16/world/canada/carney-trump-china-trade.html"
+          "name": "凤凰网",
+          "url": "https://news.ifeng.com/c/8yvqXw7jcbM"
+        },
+        {
+          "name": "凤凰网",
+          "url": "https://original.ifeng.com/c/8yvuUvbk5n1"
         }
       ],
       "card": {
-        "category": "地缘·外交",
-        "headline": "中美元首年内四会，关税芯片待解",
-        "what": "G20峰会期间，中美元首在迈阿密举行年内第四次会晤，特朗普称愿向中国出口更多芯片，但美方内部对管制仍有分歧。",
-        "question": "我买的手机会便宜点吗？",
+        "category": "地缘·政治",
+        "headline": "菲律宾副总统被罢免，政坛变天",
+        "what": "12月17日，菲律宾参议院弹劾案表决通过，副总统莎拉·杜特尔特被定罪并解除职务，成为菲史上首位被罢免的副总统。",
+        "question": "菲律宾局势会波及我们的生意吗？",
         "means": [
-          "进口商品和部分手机电脑价格或有变化",
-          "外贸和芯片行业的订单节奏可能变化"
+          "赴菲旅游、留学与务工安排可能受政局影响",
+          "当地中资项目与外贸订单短期存变数"
         ],
-        "note": "芯片出口能否落地取决于美方内部博弈，以官方公告为准。"
+        "note": "后续参议院权力重组与杜特尔特家族动向仍待观察。"
       }
     },
     {
-      "title": "甘肃会宁5.8级地震救援推进",
-      "summary": "甘肃会宁5.8级地震发生后，12月17日抗震救灾与灾后恢复持续推进。教育部门开展'一对一'关爱帮扶，保障学生平安返校、安心学习；消防救援人员帮助震区群众抢救玉米、胡麻油等生活物资，'能守一件是一件'；新疆爱心人士赴会宁组建多民族志愿队，为受灾群众做大锅抓饭。地震造成当地民房和基础设施受损，当前正值低温雨雪天气，安置与取暖保障压力上升，物资抢救、学生复课与住房修复成为阶段性工作重点，冬季灾后安置能力面临考验。",
-      "reason": "5.8级地震进入灾后安置与复课阶段，冬季低温叠加盟生保障压力，多源持续跟进",
+      "title": "G20闭幕：中美同意芯片合作",
+      "summary": "12月17日，二十国集团领导人第二十一次峰会在美国迈阿密闭幕。据财新图集报道，中美同意在芯片领域开展合作；央视网报道，习近平主席圆满结束出席峰会后返回。本届峰会处于美国关税政策重塑全球贸易的背景下，多国领导人在会上对单边贸易措施表达关切；同期印度与欧盟签署被双方称为“万有协议”的贸易协定。芯片领域的中美合作，为持续数年的出口管制与产业链分割释放边际缓和信号，但执行范围、配套清单与监管安排仍待观察。峰会成果对2027年全球半导体供应链布局、先进制程设备与材料贸易流向具有直接指向意义。",
+      "reason": "G20峰会闭幕，中美同意在芯片领域合作，全球半导体供应链最敏感环节出现缓和信号，影响产业格局。",
+      "impact_areas": [
+        "地缘",
+        "科技",
+        "经济金融"
+      ],
+      "impact_level": "现象级",
+      "sources": [
+        {
+          "name": "财新网",
+          "url": "https://photos.caixin.com/2026-12-17/102516442.html"
+        },
+        {
+          "name": "央视网",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9WWTBTX2RtODZUVk9DS2lqVVZzSzJoMnc1V3VoSzlhdVgxU2U2dmhSU2FOQW1ROXNBbEZtT19rcmstYjZQZHJMU3VGRGswa1REc3IweUxzWC13cHdYOGxnb3Fvdm1EWlpxc1lWQjk1c21aRGtXX25Jdw?oc=5"
+        }
+      ],
+      "card": {
+        "category": "科技·芯片",
+        "headline": "G20闭幕：中美同意芯片合作",
+        "what": "12月17日，二十国集团领导人第二十一次峰会在美国迈阿密闭幕。据财新报道，中美同意在芯片领域开展合作。",
+        "question": "芯片合作会让手机电脑降价吗？",
+        "means": [
+          "电子产品与汽车芯片成本或有松动",
+          "芯片岗位招聘与行业订单可能回暖"
+        ],
+        "note": "合作执行范围、配套清单与监管安排仍待明确。"
+      }
+    },
+    {
+      "title": "特朗普否决爱泼斯坦文件法案",
+      "summary": "12月17日，美国总统特朗普在国会设定的截止期限前数分钟行使否决权，否决了要求公开更多爱泼斯坦案文件的法案。BBC与路透均报道了这一决定，BBC还发布了否决瞬间的视频。该法案要求披露与已故金融家杰弗里·爱泼斯坦案相关的更多调查材料。否决意味着文件公开进程再度受阻，国会预计将尝试推翻否决，相关司法调查与政治博弈将持续发酵。此案牵涉高层政商关系网络，证据是否公开同时涉及美国司法透明度议题，并对2028年选举周期的政治互信格局产生影响。",
+      "reason": "在截止前数分钟否决国会文件公开法案，涉及高层政商关系网，英国广播公司与路透同日报道，后续国会与司法冲突可期。",
+      "impact_areas": [
+        "政治"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNGJ5NzVXNXB3bmw5RTA1a1pyUGRMODBtTWFValJnSGgwQlByM1p0bkJVWDVWd0VpWnJ6U2FZQ2phU3A4TTlzUXZjX0VOcXZMcHdPc2FrSUx4eTk5VGlhQXZDQV9ZTWdYTW5tbGZxTlFKWm45SWFfaUZRQkFEd1ZDLXBhY1BSV1MyWHBmY1dVLUF3Y1R4WVRNSzllT1I3NlB5UDRacjhHREc0UQ?oc=5"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "card": {
+        "category": "政治·司法",
+        "headline": "特朗普否决爱泼斯坦文件法案",
+        "what": "12月17日，特朗普在国会设定的截止期限前数分钟行使否决权，否决了要求公开更多爱泼斯坦案文件的法案。",
+        "question": "这些文件最后还能公开吗？",
+        "means": [
+          "美国政治内耗拉长，市场情绪易波动",
+          "国会或尝试推翻否决，博弈仍将反复"
+        ],
+        "note": "国会是否推翻否决，以官方表决程序为准。"
+      }
+    },
+    {
+      "title": "俄乌最大规模战俘交换",
+      "summary": "12月17日，俄罗斯与乌克兰完成自2022年冲突爆发以来最大规模战俘交换，双方各释放1002人，财新与《纽约时报》均以图集和视频记录了交换现场。同日，特朗普公开表示“普京想结束战争，乌克兰总统不想”，泽连斯基回应称该说法为“无稽之谈”，并指其立场站在俄罗斯一边；中国外交部也回应了中美元首晚宴谈及伊朗问题的提问。战俘交换作为人道议题取得进展，说明双方在具体问题上仍保留沟通渠道；但围绕和平条件的分歧表明，领土、安全保障与制裁安排等停火核心障碍并未松动。美欧在斡旋路径上的协调程度将影响后续冲突走向与欧洲能源、防务支出格局。",
+      "reason": "冲突以来最大规模战俘交换1002人对1002人，叠加围绕和谈条件的公开交锋，多家中外媒体同日报道。",
+      "impact_areas": [
+        "地缘",
+        "政治"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "财新网",
+          "url": "https://photos.caixin.com/2026-12-17/102516462.html"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "澎湃新闻",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10VXFnbVVsb0xIMHhKMGxEaC1IMDJfd2dEYTdlT0NXNjhDRTFULThwOFozck9IdDZRSERiT1ZpeWtQQXlwOUFBel85cDdzNjFSOGp4YjU0b2JPcklTZHp4WQ?oc=5"
+        },
+        {
+          "name": "NYTimes",
+          "url": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html"
+        }
+      ],
+      "card": {
+        "category": "地缘·冲突",
+        "headline": "俄乌互释千余战俘，冲突以来最大",
+        "what": "12月17日，俄乌完成冲突以来最大规模战俘交换，双方各释放1002人；美乌同日就和谈条件公开交锋。",
+        "question": "停火还远吗，油价能降吗？",
+        "means": [
+          "欧洲航线与能源价格或随和谈起伏",
+          "相关外贸订单与欧元资产仍需防波动"
+        ],
+        "note": "领土、安全保障与制裁仍是停火核心障碍。"
+      }
+    },
+    {
+      "title": "会宁5.8级地震灾后安置推进",
+      "summary": "12月17日，甘肃省会宁县5.8级地震进入灾后安置与恢复阶段。央视网报道，当地通过“一对一”关爱帮扶机制保障学生平安返校、安心学习，震后首个儿童服务站投入使用，各地爱心捐赠物资陆续汇聚，多部门拨付救灾资金覆盖安置、供暖、医疗等多重需求。地震发生在冬季低温期，安置点取暖与安全是重点。同时，一名博主此前发布截图称向甘肃地震捐款100万元，经当地红十字会核实实际仅捐款0.1元，其账号已被平台搜索不到。救灾安置与网络募捐真伪核查同步推进，对灾害应急响应机制与慈善信息可核验性提出更高要求。",
+      "reason": "央视网多篇报道显示，5.8级地震进入灾后安置关键阶段，并引发募捐造假争议，灾害应急与慈善监管成为焦点。",
       "impact_areas": [
         "社会",
         "公共卫生"
@@ -65,178 +160,34 @@
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBWMzRSX19kUHlHdU5pNWFFQndQNi14ajJjczlVRk1TWGpRNGc3aW5tbF9Md1ZPQldrS1kwcVZYdGZBNXgzX3h6QUlrYXBGRllub2F5ZUF5RUVuY2hXbnlWci1NVVJ3WUFRZklnYWM5RUVaZGRmMi1LZA?oc=5"
         },
         {
-          "name": "凤凰网",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9odHdYSm9vUHNrU19wdjgwd2pYTUE1NTEzOGRlWlhPdmpFaHoxQWVBYkh1N0RONXVCVWxUZVZvLWxTYVF5YTRGUWxn?oc=5"
+          "name": "央视网",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9fZnNWUldqa1VOdXJ3bHpiOThJRWxjdnRPdThsd0ItS0E5YXlaX1lKcDBtR0tfTmxwRzN0ZEM1QVc2UF9rWmJDak9nVjhnZ2pXQmVfb0hiUlFwaVV5UG5MZGdsLS1zUGlBbUdtOEpfTGtGaURSQ2hSVQ?oc=5"
         },
         {
-          "name": "凤凰网",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA3amc2Q1NlaVJyOVAxckdjU0VuQXhKT1dnMExnY0hKei1QXzROQnROeFBLMnBZa1dUM2xieWpwd3ppQ1BLeFdaSnJ3?oc=5"
-        }
-      ],
-      "card": {
-        "category": "社会·民生",
-        "headline": "会宁震后复课，冬天取暖最难",
-        "what": "12月17日，甘肃会宁5.8级地震救灾与复课推进，教育部门一对一帮扶保障学生返校，低温雨雪下安置取暖压力上升。",
-        "question": "灾区老乡这个冬天怎么过？",
-        "means": [
-          "甘肃震区取暖物资和住房修缮短期紧张",
-          "冬季灾害多发，家庭应急物资要备一点"
-        ],
-        "note": "余震与后续低温仍可能反复，以当地官方通报为准。"
-      }
-    },
-    {
-      "title": "以军炮击叙利亚致4名维和人员身亡",
-      "summary": "据BBC与联合国方面消息，以军炮击叙利亚南部，造成至少4名尼泊尔籍维和人员身亡、多人受伤。以方随后致歉，称炮弹是在'安全区行动'时发射。联合国副秘书长发文称这是维和行动令人悲痛的一天。事件引发对联合国维和人员安全保障、以军在叙利亚行动边界的审视，料将推动安理会就相关维和任务与行动规则展开讨论。同期以色列总理谴责反政府抗议中针对阿拉伯人的'种族主义'袭击，以国内政治压力与对外军事行动同时升温。",
-      "reason": "联合国维和人员遇袭身亡，多国媒体密集报道，牵动中东局势与维和机制安全",
-      "impact_areas": [
-        "地缘",
-        "政治"
-      ],
-      "impact_level": "重大",
-      "sources": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+          "name": "央视网",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIeGFINk1Rbi1IMnVrdU81dnBQdXpRTVM2VmUxS25PMHctajRPQWx2WVNqRmFORm5ieWluRFJ1Y1VQOEJwNXVvaTYxY2R0bThoNWFScm9RTFhndFc5dnNDU0ZsYVdmZHNNV2FUZm13YXZRRVVvN21Dag?oc=5"
         },
         {
-          "name": "NYTimes",
-          "url": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html"
-        },
-        {
-          "name": "凤凰视频",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE54SHVtUGlkdjJsQXRrSmpiVmdrNTJxclcyLWxHMXRtbDJWTTZkY0x0LWN4UUVJdlFTWkFaWm12NnV4eUg0cVhRdA?oc=5"
+          "name": "澎湃新闻",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11VUU4eFhGNUZzRU92SFI1NXRCRkl4M0RiVW9TcG43cThTN09vaThic3hWOXpzVEdycllfcWVNNWNBNDhXOEtkRC01RUNFM0VhVXRmU0FQNW9zWXg2TEhKSA?oc=5"
         }
       ],
       "card": {
-        "category": "地缘·冲突",
-        "headline": "以军炮击致4名维和人员身亡",
-        "what": "据BBC与联合国消息，以军炮击叙利亚南部，致至少4名尼泊尔籍维和人员身亡，以方致歉称炮弹是安全区行动时发射。",
-        "question": "这会推高我的出行和油价成本吗？",
+        "category": "社会·救灾",
+        "headline": "会宁地震进入安置，捐款造假被查",
+        "what": "12月17日，甘肃会宁县5.8级地震转入灾后安置阶段，当地以一对一帮扶保障学生返校，儿童服务站投入使用。",
+        "question": "捐的钱到哪去了，怎么查真伪？",
         "means": [
-          "中东局势紧张时，国际油价容易波动",
-          "机票和海运费用也可能跟着走高"
+          "冬季安置点取暖、用电与医疗是重点",
+          "网上捐款前先看清收款方与凭证"
         ],
-        "note": "事件后续取决于安理会讨论，各方表态以官方为准。"
+        "note": "捐赠信息以红十字会等官方核实为准，涉事账号已无法检索。"
       }
     },
     {
-      "title": "Google 10亿美元和解FTC",
-      "summary": "路透社独家报道，Google将支付10亿美元，并允许学校选择退出其AI模式，以了结美国联邦贸易委员会（FTC）的指控。这是美国监管机构针对大型科技公司教育及青少年相关产品的最新重大执法行动。和解的直接后果是，学校可自主决定是否启用AI模式，教育场景中AI的默认部署与规则被重新划定。对产业而言，该案为AI进校园确立了监管参照点，其他提供教育类AI产品的公司可能面临同类审查，合规成本与产品默认设置策略将被迫调整。",
-      "reason": "美国监管机构对科技巨头教育AI产品的最新处罚与规则设定，具行业示范效应",
-      "impact_areas": [
-        "科技",
-        "经济金融",
-        "社会"
-      ],
-      "impact_level": "重大",
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5"
-        }
-      ],
-      "card": {
-        "category": "科技·监管",
-        "headline": "谷歌10亿美元和解AI校园案",
-        "what": "路透社报道，谷歌将支付10亿美元并允许学校选择退出其AI模式，以了结美国联邦贸易委员会对其教育及青少年产品的指控。",
-        "question": "孩子学校的AI工具能停用吗？",
-        "means": [
-          "学校可能要求家长确认是否开启AI功能",
-          "教育类AI产品的审核和合规会更严"
-        ],
-        "note": "和解细节与执行时间以FTC公布的协议为准。"
-      }
-    },
-    {
-      "title": "OpenAI新一轮融资遇冷",
-      "summary": "路透社独家报道，OpenAI在寻求新增信贷额度时遭到多家银行抵制；虎嗅同期报道其新一轮融资遇冷。以巨额算力和长期基础设施合约为扩张核心的模式，对外部资金依赖度高，融资与信贷渠道同时收紧，意味着其高投入模式的支持基础出现松动。市场关注一旦融资节奏放缓，数据中心、芯片采购等长期支出承诺是否被重新评估，并如何传导至上游算力供应商、云厂商及AI产业链的估值预期。",
-      "reason": "头部AI企业融资与信贷渠道同时遇阻，直接影响全球AI资本开支链条的预期",
-      "impact_areas": [
-        "科技",
-        "经济金融"
-      ],
-      "impact_level": "重大",
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHotY04xVXdXcWwzd3A1bjcxbUNBbGdNNzVFQ05kdmd5dU9YTUlVMGExbmhWYmR6YUZUY2xacDdYVVFiZnJwdFV3clJPT2ZZN2J2TTVWczdhb1BvYUdQend2Tl9vSzdRcmExcXNQbWRyS0hDbXNJaE9zdEJWMkVuS3FGWi1kLThheFVfWnk0TDUxME1wU1F2aFpCWHhpQXBZLXVnUWZDdEg?oc=5"
-        },
-        {
-          "name": "虎嗅",
-          "url": "https://www.huxiu.com/article/4914171.html"
-        }
-      ],
-      "card": {
-        "category": "科技·融资",
-        "headline": "AI融资遇冷，高投入模式或生变",
-        "what": "路透社报道，OpenAI寻求新增信贷额度时遭多家银行抵制，虎嗅同期报道其新一轮融资遇冷，其高投入模式依赖外部资金。",
-        "question": "我用AI的价格会变贵吗？",
-        "means": [
-          "免费AI应用的额度和价格可能调整",
-          "算力、芯片相关岗位的扩张或放缓"
-        ],
-        "note": "融资进展尚未官宣，具体以公司公告为准。"
-      }
-    },
-    {
-      "title": "Databricks估值飙至2360亿美元",
-      "summary": "据路透社报道，数据与AI公司Databricks完成新一轮融资，估值升至2360亿美元，投资者持续追逐AI增长标的，这一定价使其跻身全球估值最高的非上市科技公司之列。在头部AI企业融资遇冷的同期，商业化路径更清晰的数据平台与企业软件反而获得资本溢价，显示资金正从模型叙事向企业级AI落地迁移。高估值也抬高了市场对其业绩兑现、后续融资与上市退出窗口的预期。",
-      "reason": "AI数据平台估值创新高，与OpenAI融资遇冷形成对照，反映AI资本配置转向",
-      "impact_areas": [
-        "科技",
-        "经济金融"
-      ],
-      "impact_level": "重大",
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOEJra0RJbTZQZHphX1VlOU92WUF4YWlyMUhrejQtMmJMempCMURUQkJoeVJiU3BFQ1BYNEI1VHJfQTFGUkpxM2dPYmVnRkhSZmh6ZDVOU1JnbEl1RTFFSlMyZHNuTjNsbWpmSVNYS3FMVEhwWlpSbzBLcm9RYmIyalI5dEFlbFQtdEk3eGdUVmJGdVA1V1N3bEpZWmIySms?oc=5"
-        }
-      ],
-      "card": {
-        "category": "科技·资本",
-        "headline": "AI数据公司估值破两千亿美元",
-        "what": "路透社报道，数据与AI公司Databricks完成新一轮融资，估值升至2360亿美元，跻身全球估值最高的非上市科技公司之列。",
-        "question": "这波AI热还能持续多久？",
-        "means": [
-          "AI岗位招聘更看重能落地的能力",
-          "相关厂商的融资和上市节奏或加快"
-        ],
-        "note": "高估值需业绩兑现支撑，后续融资与上市时间未定。"
-      }
-    },
-    {
-      "title": "机器人产品标识码国标发布",
-      "summary": "据36氪报道，国家标准《机器人产品标识码》正式发布，机器人将拥有统一的'数字身份'。该标准为产品赋予可追溯的唯一标识，涵盖产品基本信息与责任主体，服务于市场监管、产品追溯、事故责任认定以及公共场景下的设备管理，对应人形机器人、服务机器人规模化进入公共空间后的安全与合规需求。业内关注该标准与后续AI产品准入、安全管理配套规则如何衔接，以及对机器人企业生产与注册流程带来的新增要求。",
-      "reason": "机器人'数字身份'国家标准落地，为产业规模化应用建立监管基础",
-      "impact_areas": [
-        "科技",
-        "产业"
-      ],
-      "impact_level": "重大",
-      "sources": [
-        {
-          "name": "36氪",
-          "url": "https://www.36kr.com/newsflashes/4115735002351367"
-        }
-      ],
-      "card": {
-        "category": "科技·标准",
-        "headline": "机器人有了数字身份，国标发布",
-        "what": "据36氪报道，国家标准《机器人产品标识码》正式发布，为机器人赋予可追溯的唯一标识，涵盖产品基本信息与责任主体。",
-        "question": "以后买机器人要看编码吗？",
-        "means": [
-          "买家用机器人时可查编码确认责任方",
-          "机器人出厂注册流程会增加成本"
-        ],
-        "note": "配套准入与安全规则尚未明确，企业生产流程或有调整。"
-      }
-    },
-    {
-      "title": "低温蓝色预警 辽宁客运站停运",
-      "summary": "中央气象台12月17日06时继续发布低温蓝色预警。受降雪降温天气影响，辽宁一地客运站全部暂停运行。低温雨雪天气将影响公路与铁路出行、电力燃气负荷以及设施农业生产；叠加甘肃地震灾区安置与供暖需求，短期民生保障压力上升。气象部门提示关注道路结冰及车次航班调整，地方已启动相关应急与保供预案。",
-      "reason": "中央气象台持续发布低温预警，降雪致辽宁客运站停运，直接影响公众出行与供暖保供",
+      "title": "中央气象台续发低温蓝色预警",
+      "summary": "12月17日06时，中央气象台继续发布低温蓝色预警，山西西北部日平均气温较历史同期偏低5℃以上。气象与交通部门提示，当夜起雨雪冰冻将再度增强，部分公路、铁路、水路运输受到影响。财新报道指出，南方多地出现冷暖急转，由前期集中供热时段快速转入雨雪冰冻天气。持续低温叠加降水，对通勤出行、货运物流、电力负荷与农业生产构成叠加压力：南方无集中供暖地区的电采暖负荷上升，冬季农产品供应与运输时效也面临考验。各地需关注道路结冰、电网覆冰及低温对户外作业人群的影响。",
+      "reason": "低温蓝色预警持续、雨雪冰冻再度增强并影响公路铁路水路，直接波及通勤出行、供暖用电与农产品供应。",
       "impact_areas": [
         "社会",
         "生态"
@@ -249,76 +200,142 @@
         },
         {
           "name": "澎湃新闻",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xUTFBT3RuVjNWSW5xMV9XbWozcEVfR2RjNW9kRW1KLXVyY0lWaTRPZV9uanUtUjBJclBOZDB0UmozMGtxVkduVWl1X0NKVHFuNkxRVmR6Zk5uRS15ZFo0TA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mblkyeThTTHBIUWFvOTdIaDdlRGNGRkc0SDcya3JMZENkRm91MjJwcHlHVHZIcU9HV19iVFFWY1l4cEJHci1vczZzMW1WM3VJMjhXS0tfWXZUWS11Z0JHSw?oc=5"
+        },
+        {
+          "name": "凤凰网",
+          "url": "https://news.ifeng.com/c/8yvpd70VXgQ"
+        },
+        {
+          "name": "财新网",
+          "url": "https://science.caixin.com/2026-12-17/102516507.html"
         }
       ],
       "card": {
         "category": "社会·天气",
-        "headline": "辽宁客运站停运，低温预警持续",
-        "what": "中央气象台12月17日06时继续发布低温蓝色预警，受降雪降温影响，辽宁一地客运站全部暂停运行，并提示关注道路结冰与车次调整。",
-        "question": "这两天我的车次会被取消吗？",
+        "headline": "低温预警续发，雨雪冰冻又来了",
+        "what": "12月17日06时，中央气象台继续发布低温蓝色预警，山西西北部日平均气温较历史同期偏低5℃以上，当夜起雨雪冰冻再度增强。",
+        "question": "我上班路会不会结冰封路？",
         "means": [
-          "东北方向出行前先查车次和路况",
-          "取暖用电用气负荷和价格压力上升"
+          "南方无集中供暖，电采暖电费或上升",
+          "蔬菜运输受阻，菜价与到货时效要留意"
         ],
-        "note": "预警与停运安排可能随时调整，以气象和交通部门发布为准。"
+        "note": "道路结冰与电网覆冰风险并存，出行前查实时路况。"
       }
     },
     {
-      "title": "民航局回应充电宝新规",
-      "summary": "据虎嗅报道，针对充电宝乘机新规，民航局作出回应，就旅客最关心的充电宝能否带上飞机、携带的条件与限制等问题进行说明。此前民航部门已就充电宝乘机发布新规并提出新要求，航空公司与机场同步调整安检执行标准。该规则涉及大量日常出行旅客，细则与过渡期安排、相关产品的认证与标识要求成为关注焦点，也将影响充电宝生产与销售环节的合规成本。",
-      "reason": "民航局就充电宝乘机新规作出回应，涉及大量旅客日常出行与产品合规要求",
+      "title": "阿里MaaS ARR突破300亿",
+      "summary": "12月17日，据澎湃新闻报道，阿里巴巴模型即服务（MaaS）业务年度经常性收入（ARR）突破300亿元人民币。该数据是国内大模型商业化从试点走向规模化付费的重要参照，反映企业端对模型调用与行业定制服务的持续性采购需求正在形成。同期海外AI赛道热度延续：Databricks估值升至2360亿美元，Physical Intelligence发布具身模型π1并完成超15亿美元融资，而OpenAI在寻求新增信贷时遭遇银行阻力。中美AI商业化节奏与资本市场定价出现分化，将影响2027年云厂商资本开支强度、算力订单节奏与推理侧投入结构。",
+      "reason": "国内大模型商业化首次给出300亿ARR量级数据，是AI从技术叙事走向收入验证的关键信号，与海外AI估值同日报读。",
       "impact_areas": [
-        "社会",
-        "消费"
+        "科技",
+        "经济金融"
       ],
       "impact_level": "重大",
       "sources": [
         {
-          "name": "虎嗅",
-          "url": "https://www.huxiu.com/article/4914194.html"
+          "name": "澎湃新闻",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JMVRmRDcxbWY4UVlhNnVQTUNUejROWnFYVFcyaXpmek5SLTd6WTktWUF4N2NDdGtRWU1LM2twakhWYThxUDIzNzFYOUVTaXFyZDRpRk5yN3RXOEhnX28ydA?oc=5"
         }
       ],
       "card": {
-        "category": "社会·出行",
-        "headline": "充电宝新规，民航局回应怎么带",
-        "what": "据虎嗅报道，民航局就充电宝乘机新规作出回应，说明能否带上飞机、携带条件与限制，航空公司与机场同步调整安检标准。",
-        "question": "我的充电宝还能带上飞机吗？",
+        "category": "科技·AI",
+        "headline": "阿里大模型年收入突破300亿",
+        "what": "12月17日，据澎湃新闻报道，阿里巴巴模型即服务业务年度经常性收入突破300亿元，国内大模型进入规模化付费阶段。",
+        "question": "这波AI热，能给我带来工作吗？",
         "means": [
-          "出行前先查充电宝容量标识和认证",
-          "不合规的老充电宝可能得换新"
+          "AI相关岗位与外包需求可能继续增加",
+          "云厂商资本开支走高，算力环节受关注"
         ],
-        "note": "细则与过渡期安排以民航局正式公告为准。"
+        "note": "海外AI估值与融资节奏分化，行业仍有波动。"
       }
     },
     {
-      "title": "多地拟出台楼市支持政策",
-      "summary": "据36氪报道，为努力稳住房地产市场，全国多地拟适时研究出台支持性政策。房地产市场成交与价格仍处于调整过程中，地方层面政策工具的力度与落地节奏成为市场关注焦点。稳楼市政策若加码，将有助于稳定居民购房预期，并对地方财政、土地出让以及建材、家居、家电等上下游产业形成牵引，是判断明年宏观需求与信用环境的重要观察点。",
-      "reason": "多地筹备稳楼市支持政策，关系居民住房预期与上下游产业链，属国家级市场干预信号",
+      "title": "伊朗战争推全球煤耗创纪录",
+      "summary": "《纽约时报》12月17日报道，受伊朗战争推高油气价格与能源安全担忧影响，全球煤炭使用量升至历史最高水平。报道同时指出，伊朗正利用数十亿美元规模的黄金交易规避美国制裁，美元金融监控体系因此暴露出漏洞。煤炭作为发电与工业燃料的替代需求上升，说明地缘冲突正在改变全球能源价格结构与减排节奏：在退煤机制推进的同时煤电用量反弹，将对动力煤价格、干散货海运与碳价形成连锁影响。对以煤为主的经济体而言，煤价与原油的比价关系变化将直接影响火电、煤化工的利润分布，以及欧洲重启煤电后的碳排放路径。",
+      "reason": "地缘冲突推动全球煤炭使用量创历史新高，能源比价与制裁规避出现极端信号，对煤价与产业链利润格局有直接指引。",
       "impact_areas": [
         "经济金融",
-        "社会"
+        "地缘",
+        "生态"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "NYTimes",
+          "url": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html"
+        },
+        {
+          "name": "NYTimes",
+          "url": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html"
+        }
+      ],
+      "card": {
+        "category": "地缘·能源",
+        "headline": "全球煤耗创历史新高，因伊朗战争",
+        "what": "《纽约时报》12月17日报道，受伊朗战争推高油气价格与能源安全担忧影响，全球煤炭使用量升至历史最高水平。",
+        "question": "煤价涨了，我家电费会跟涨吗？",
+        "means": [
+          "火电与煤化工成本走高，或传导至电价",
+          "干散货海运与碳价也会被带动波动"
+        ],
+        "note": "煤价与油气的比价变化是后续关键观察点。"
+      }
+    },
+    {
+      "title": "成都银行下调定存利率15BP",
+      "summary": "12月17日起，成都银行下调三年期、五年期定期存款利率15个基点。这是继国有大行与多家股份行调整后，地方城商行对中长期定期存款定价的跟随下调。存款利率下行直接关系居民储蓄收益与银行负债成本：三年期、五年期定存是偏好稳定收益人群的主要配置方向，利息收入将相应减少；对银行而言，压降长期限负债有助于缓解净息差压力，并为后续贷款利率调整留出空间。年内已有多家中小银行陆续跟进，需关注居民存款向理财、保险、黄金等资产的再配置流向及其对居民财产性收入的影响。",
+      "reason": "城商行下调三年期、五年期定存利率15BP，直接影响居民储蓄利息收入与存款再配置选择，属于与钱直接相关的民生变动。",
+      "impact_areas": [
+        "经济金融"
       ],
       "impact_level": "重大",
       "sources": [
         {
           "name": "36氪",
-          "url": "https://www.36kr.com/newsflashes/4115691240343305"
+          "url": "https://www.36kr.com/newsflashes/4116182385575424"
         }
       ],
       "card": {
-        "category": "经济·楼市",
-        "headline": "多地拟推稳楼市政策，买房再看",
-        "what": "据36氪报道，为稳住房地产市场，全国多地拟适时研究出台支持性政策，当前成交价格仍处调整，地方政策力度与节奏受关注。",
-        "question": "我该现在买房还是再等等？",
+        "category": "经济·存款",
+        "headline": "成都银行下调定存利率，存钱少了",
+        "what": "12月17日起，成都银行下调三年期、五年期定期存款利率15个基点，年内已有多家中小银行陆续跟进。",
+        "question": "我的存款利息一年少拿多少？",
         "means": [
-          "首付、房贷利率和补贴可能有新变化",
-          "建材家居家电等行业的订单或回暖"
+          "长期定存收益走低，到期续存要算清",
+          "资金或转向理财、保险、黄金等选项"
         ],
-        "note": "各地政策力度与时间不同，以本地官方发布为准。"
+        "note": "各银行执行节奏不同，具体利率以网点公告为准。"
+      }
+    },
+    {
+      "title": "北京推50岁以上普惠意外险",
+      "summary": "12月17日，北京推出面向50岁以上人群的普惠型意外险产品，180元起保。该产品覆盖中老年群体，保费门槛与投保条件相对普惠，为平时难以获得充足意外保障的人群提供可负担选项。此项安排处于人口老龄化加快、中老年医疗与意外保障需求上升的背景下，与商业健康险、惠民保等普惠保障体系形成互补。对50岁以上人群及其家庭而言，可保性与成本改善会改变风险保障配置方案，同时也对地方普惠保险覆盖面的扩展、承保机构的风险定价与后续理赔服务提出新要求。",
+      "reason": "面向50岁以上人群的普惠意外险180元起保，降低中老年投保门槛，与居民健康保障支出直接相关。",
+      "impact_areas": [
+        "公共卫生",
+        "社会"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "财新网",
+          "url": "https://finance.caixin.com/2026-12-17/102516550.html"
+        }
+      ],
+      "card": {
+        "category": "民生·保险",
+        "headline": "北京50岁以上可买普惠意外险",
+        "what": "12月17日，北京推出面向50岁以上人群的普惠型意外险，180元起保，投保门槛与条件相对宽松。",
+        "question": "我爸妈能买吗，值不值得配一份？",
+        "means": [
+          "中老年意外保障成本降低，家庭负担更轻",
+          "可与惠民保、商业健康险组合搭配"
+        ],
+        "note": "保障范围与理赔条件以承保机构条款为准。"
       }
     }
   ],
-  "total_fetched": 222,
-  "generated_at": "2026-12-17T12:27:49.683741+08:00"
+  "total_fetched": 284,
+  "generated_at": "2026-12-17T19:26:45.135151+08:00"
 }
