@@ -1,0 +1,289 @@
+{
+  "date": "2026-12-19",
+  "news": [
+    {
+      "title": "枪杀医保CEO者获刑35年",
+      "summary": "美国联合健康集团旗下联合健康保险公司CEO布赖恩·汤普森遇刺案宣判，枪手路易吉·曼吉奥内被判处35年以上监禁。2024年12月，汤普森在纽约曼哈顿街头遭枪击身亡，曼吉奥内随后被捕。此案在全美引发对商业医疗保险拒赔率高、保费攀升等问题的激烈争论，曼吉奥内一度被部分民众视为'民间英雄'。此次重判被视为司法对暴力私刑的明确回应，也折射出美国医保改革长期缺位所积累的深层社会矛盾，对医保行业形象与公共舆论产生持续影响。",
+      "reason": "美国医保CEO遇刺案宣判，多源密集报道，折射医保体系深层矛盾，引发全球关注。",
+      "impact_areas": [
+        "社会",
+        "公共卫生",
+        "政治"
+      ],
+      "impact_level": "现象级",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWtlN1NXWjhtUVFUOUpmamFHSXV5LUpYZVB3RVQ3OFlaZl9JQW9FSnBoVTIwcC1MUVRLbGF3b2d6UDlhakE2bFVuanc0UDJmdjNWSUFTbWZGOTUtaElEYmh3YkNYWjlEb1JNdzVZaVlfMXE2VlpqRnRRaTRQMGNYYTdUZlZCTGctMm9uX0tDLXNlZG5OcjJZaFNaVjdvY1RJWkFlWWVWRFJyMGo4Q0ZN?oc=5"
+        }
+      ],
+      "card": {
+        "category": "社会·医保",
+        "headline": "枪杀医保CEO者获刑35年",
+        "what": "2024年12月，美国联合健康保险公司CEO汤普森在纽约街头遭枪击身亡，枪手曼吉奥内近日被判35年以上监禁。",
+        "question": "我的医保保费会降吗？",
+        "means": [
+          "看保险合同时会更在意拒赔条款",
+          "保险公司形象受损，服务或更谨慎"
+        ],
+        "note": "案件仍可能有上诉，最终刑期以法院裁定为准。"
+      }
+    },
+    {
+      "title": "乌军袭击克里米亚大桥",
+      "summary": "据俄罗斯方面称，乌克兰对连接克里米亚半岛与俄罗斯本土的克里米亚大桥（刻赤海峡大桥）发动袭击。此举发生在由美国斡旋的节日停火安排生效前约一周。克里米亚大桥是俄军在克里米亚方向后勤补给的关键通道，此前多次成为攻击目标。此次打击时点临近停火，可能干扰停火安排的落实，并加剧围绕克里米亚地位的博弈，令本就脆弱的美俄乌谈判前景更趋复杂，对欧洲安全格局形成新的不确定性。",
+      "reason": "乌军袭击克里米亚大桥，临近美斡旋停火，地缘博弈再度升温。",
+      "impact_areas": [
+        "地缘",
+        "政治"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5"
+        }
+      ],
+      "card": {
+        "category": "地缘·冲突",
+        "headline": "乌军袭克里米亚大桥，停火生变",
+        "what": "俄罗斯方面称，乌克兰袭击了连接克里米亚半岛与俄本土的克里米亚大桥，此事发生在美斡旋的节日停火生效前约一周。",
+        "question": "油价和机票会跟着涨吗？",
+        "means": [
+          "欧洲航线机票与能源价格或有波动",
+          "做外贸和跨境物流的要多留预案"
+        ],
+        "note": "停火能否按期生效仍不确定，以各方公告为准。"
+      }
+    },
+    {
+      "title": "特朗普要求美联储理事库克下台",
+      "summary": "美国总统特朗普表示希望美联储理事丽莎·库克离开美联储，与此同时白宫经济顾问哈塞特正准备一份相关报告。此举再度引发外界对美联储独立性可能遭受政治干预的担忧。美联储理事人事变动直接关系货币政策决策层的构成与投票格局；若政治力量进一步影响央行人事，可能改变市场对美国通胀目标承诺与利率路径的预期，对美元汇率及全球资产定价产生外溢影响。市场正密切关注后续人事程序与美联储公开表态。",
+      "reason": "特朗普施压美联储人事，事关央行独立性，牵动全球利率与美元预期。",
+      "impact_areas": [
+        "经济金融",
+        "政治"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnVrNmZCS2hUWkhvN2NvWWtRdWtkeFNMS3dXR0k2WW9OOEdYc3hWOWU2Q3NIaWJwZHllMWJ5QlY2bnl1RGtpZ3lwSXhldU9DWjBhTzJqaENEN2lWaFBTdEpsV0hwQnlTcC1ZT180NkFaVDlacEh2TTJsemFILUpnMFlNMXJISUl0czZEYVp6Z01FSjdtdzFZQ3VQSm9hZkUtelFDeUZ1QQ?oc=5"
+        }
+      ],
+      "card": {
+        "category": "金融·央行",
+        "headline": "特朗普施压美联储理事库克",
+        "what": "美国总统特朗普表示希望美联储理事库克离开美联储，白宫经济顾问哈塞特正筹备相关报告，引发对美联储独立性的担忧。",
+        "question": "美元和存款利率会变吗？",
+        "means": [
+          "换汇和海淘成本可能随之波动",
+          "全球资产定价或受利率预期牵动"
+        ],
+        "note": "人事程序尚未落定，最终以美联储公开表态为准。"
+      }
+    },
+    {
+      "title": "华裔厨师梁杰财纽约公祭",
+      "summary": "在纽约地铁袭击中遇害的华裔厨师梁杰财的葬礼在纽约举行，纽约市长等官员出席并致辞，用中文向其家属表示慰问。大量民众排队悼念，遗照前摆满鲜花。家属在葬礼上落泪呼吁，'我们要的不仅是慰问、承诺、哀悼逝者，更要行动、要结果、要保护生者'。事件再度激起华人社区对针对亚裔暴力犯罪的关注，民众呼吁当局采取切实措施遏制仇恨犯罪，成为美国亚裔维权议题的又一焦点。",
+      "reason": "华裔厨师纽约地铁遇害案葬礼获多源密集报道，再度聚焦针对亚裔暴力。",
+      "impact_areas": [
+        "社会",
+        "政治"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "凤凰网",
+          "url": "https://original.ifeng.com/c/8yy5EkcbSO8"
+        }
+      ],
+      "card": {
+        "category": "社会·治安",
+        "headline": "纽约华裔厨师葬礼，家属要行动",
+        "what": "在纽约地铁袭击中遇害的华裔厨师梁杰财的葬礼在纽约举行，市长等官员出席，大量民众排队悼念，家属呼吁要行动、要结果。",
+        "question": "在海外出行怎么更安全？",
+        "means": [
+          "在美华人会更警惕地铁晚间出行",
+          "针对亚裔的仇恨犯罪或受更多关注"
+        ],
+        "note": "案件后续审理与量刑仍待推进，以官方通报为准。"
+      }
+    },
+    {
+      "title": "甘肃会宁5.8级地震震后安置",
+      "summary": "甘肃会宁发生5.8级地震后，震区安置工作有序推进，受灾群众生活保障逐步完善。当地正加快搭建安置点、保障取暖与食品供应，并组织力量排查房屋受损情况。此次地震发生在冬季，低温天气给救援与安置带来额外挑战，相关部门同步启动生活救助与基础设施抢修，以防范次生灾害、稳定灾区生产生活秩序。灾后重建进度与群众过冬保障成为后续关注重点，也关系当地社会稳定与民生安置成效。",
+      "reason": "甘肃会宁5.8级地震震后安置推进，冬季救灾直接关系群众冷暖。",
+      "impact_areas": [
+        "社会",
+        "生态"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "央视网",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE04dmdhaEs5a1pfRjNNWEJUajZwUXhWMXA5M3R0cUJ0NzY3MEhXV1pYaHdDUkZPRFFKNk05bzZPd0o2R0lXZmd5TTdHQ1BGYmhsQ21kc1dXaHpuWEZDTEJaLVgxM0pBQncxSFBzQUFsdjZqZDlrT3lBdQ?oc=5"
+        }
+      ],
+      "card": {
+        "category": "社会·救灾",
+        "headline": "会宁地震后安置，群众如何过冬",
+        "what": "甘肃会宁发生5.8级地震后，当地加快搭建安置点、保障取暖与食品供应，并排查房屋受损情况，同步启动生活救助与设施抢修。",
+        "question": "灾区这个冬天怎么过？",
+        "means": [
+          "震区居民取暖和住房是当务之急",
+          "冬季次生灾害风险需要持续留意"
+        ],
+        "note": "余震与低温仍在，具体安置进展以官方通报为准。"
+      }
+    },
+    {
+      "title": "海南自贸港封关运作新程",
+      "summary": "海南自由贸易港建设进入新阶段，全岛封关运作推进，成为我国扩大高水平对外开放的重要窗口。封关后海南将逐步实施以'一线放开、二线管住'为核心的监管模式，货物、资金、人员流动更加便利，相关税收与贸易政策将逐步落地。作为面向太平洋和印度洋的开放门户，海南自贸港有望在跨境贸易、离岸金融和旅游消费等领域形成新的增长点，对全国对外开放格局与区域产业布局具有示范意义。",
+      "reason": "海南自贸港封关推进，是高水平对外开放的重大政策节点。",
+      "impact_areas": [
+        "经济金融",
+        "政治"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "央视网",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9DYXlscVNXQlNZSHhMektJUmZ2WUdmNDNnQXZzVDVGMUdEWW0zYTNmemxxa1EwS0ZiYmZFVm1WRU1KTXM3VmxFdjlvWlpBOS1heW10Zk1YWElDT0daUEtPYmdCVG83WG4tZFpSRjdMVnNqSjA1YWw4cA?oc=5"
+        }
+      ],
+      "card": {
+        "category": "经济·开放",
+        "headline": "海南自贸港封关，购物有啥变化",
+        "what": "海南自由贸易港建设进入新阶段，全岛封关运作推进，相关税收与贸易政策逐步落地，货物、资金、人员流动将更加便利。",
+        "question": "去海南买免税品更便宜吗？",
+        "means": [
+          "赴海南旅游购物有望更省事省钱",
+          "跨境贸易与离岸金融岗位或增加"
+        ],
+        "note": "封关为逐步推进过程，具体政策与时间以官方发布为准。"
+      }
+    },
+    {
+      "title": "塞尔维亚军工厂爆炸致16死",
+      "summary": "塞尔维亚一家军工厂发生爆炸事故，遇难人数上升至16人，其中包括一名消防员和一名宪兵队员，另有48人从废墟中被救出。爆炸威力巨大，造成厂房坍塌与人员被困，救援人员持续搜救。事故原因仍在调查中。军工生产安全与爆炸物管理问题再度引发关注，也令外界聚焦巴尔干地区军工业的安全生产状况及其对区域稳定的潜在影响。",
+      "reason": "塞尔维亚军工厂爆炸致16死48伤，重大安全事故引发广泛关注。",
+      "impact_areas": [
+        "社会",
+        "产业"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "澎湃新闻",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YMU93NW9UOUpBWmZXUTRDUkk3bkFVMnFLdkp3UldYcnl0dGdKNkc0TUtRU0E4Z3VDc2FKZWRIUHVkYmJlWTBZUW56WFlIZjFjdHFPVkFXbUZlU0JDeHlScA?oc=5"
+        }
+      ],
+      "card": {
+        "category": "社会·安全",
+        "headline": "塞尔维亚军工厂爆炸，16人遇难",
+        "what": "塞尔维亚一家军工厂发生爆炸，遇难人数升至16人，含一名消防员和一名宪兵队员，另有48人从废墟中被救出，原因仍在调查。",
+        "question": "身边的工厂安全怎么保障？",
+        "means": [
+          "涉危涉爆工厂的安全检查或收紧",
+          "同类事故往往牵动当地就业与订单"
+        ],
+        "note": "事故原因尚在调查，伤亡数字可能进一步更新。"
+      }
+    },
+    {
+      "title": "舒默：AI监管将成民主党首要议程",
+      "summary": "美国参议院民主党领袖舒默表示，在下一届国会中，为人工智能设置护栏（监管框架）将成为民主党的首要议程之一。随着AI模型能力快速提升并在医疗、金融、国防等领域深度应用，立法者推动建立安全评估、透明度与责任追溯等制度的呼声上升。此举意味着美国AI监管立法进程可能提速，对科技企业合规成本、产品发布节奏与全球AI治理规则的形成产生重要影响。",
+      "reason": "美国会将把AI监管列为首要议程，影响科技行业合规与全球治理规则。",
+      "impact_areas": [
+        "科技",
+        "政治"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMFBQRFpmRnhkUm1pcWJZLUlPTWxnUW1nQ1pyT0dnVHJNcUhIS0JFcGpwV0s5Q0ZMbWktYnVIbkFnMVhLYVhhS1o5QTdyZ0xGc3pqUlliM1FzVktPdExhUGEwcXFudVYwa0xsWi1ZWHdJS21vY0w4bWJXVkpyM3AwYkx5RmFod1JYVlFibUU1bkNaLVVna1NwcE9YZVM3ZlhsSDl6REpoYjhOblppZHRrTEQ0Wi1Zdw?oc=5"
+        }
+      ],
+      "card": {
+        "category": "科技·AI",
+        "headline": "美国民主党要把AI监管放首位",
+        "what": "美国参议院民主党领袖舒默称，下一届国会将把为人工智能设置监管框架列为首要议程之一。",
+        "question": "我常用的AI会变贵变慢吗？",
+        "means": [
+          "AI产品的功能与价格可能被重新调整",
+          "科技公司合规成本或传导到用户"
+        ],
+        "note": "目前仍是议程表态，立法内容与时间尚待明确。"
+      }
+    },
+    {
+      "title": "三部门发布低温心脑血管风险提示",
+      "summary": "国家三部门联合发布低温天气心脑血管健康风险提示，提醒公众在寒潮、雨雪冰冻天气下警惕心脑血管疾病风险上升。提示针对老年人和慢性病患者等重点人群，建议做好防寒保暖、监测血压、避免清晨剧烈活动，并关注身体异常信号及时就医。近期多地气温骤降，此类官方健康风险提示对公众防护具有直接指导意义，也提示医疗机构做好冬季急诊与慢病管理准备。",
+      "reason": "三部门发布心脑血管健康风险提示，寒潮下直接关系公众健康防护。",
+      "impact_areas": [
+        "公共卫生"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "央视网",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5VVlprbFUyZDVJT293aXZhZnQ0WTJZSzFaU3RVUUw2Q3UtaFVRbGVLVTRIVzl2RVVvWHJUZVY2NGJOLUxjSnh1dVFCUGw4S25za0tnQUE5dzJmOWNFUmdtVnlER2dzLUsyNkk4MEh5RGo5YVFaUEtkRw?oc=5"
+        }
+      ],
+      "card": {
+        "category": "健康·防护",
+        "headline": "三部门提示，寒潮当心心脑血管",
+        "what": "国家三部门联合发布低温心脑血管健康风险提示，提醒寒潮雨雪天气下风险上升，建议防寒保暖、监测血压、避免清晨剧烈活动。",
+        "question": "家里老人该重点防什么？",
+        "means": [
+          "清晨遛弯和猛起身要尽量避开",
+          "血压不稳的老人建议按时监测"
+        ],
+        "note": "出现胸闷、头晕等异常应及时就医，勿硬扛。"
+      }
+    },
+    {
+      "title": "监管再罚'幽灵外卖'释放强信号",
+      "summary": "监管部门再度对'幽灵外卖'开出罚单，释放持续强化网络餐饮监管的信号。所谓'幽灵外卖'多指无实体门店、借用他人资质或信息不实的外卖商家，食品安全与消费者权益风险突出。此次处罚指向平台审核不严、资质核验流于形式等问题，市场监管部门强调平台须承担主体责任。对普通消费者而言，外卖食品安全与平台准入规则的收紧，直接关系日常饮食安全与消费权益。",
+      "reason": "监管再罚幽灵外卖，强化平台主体责任，关系日常外卖食品安全。",
+      "impact_areas": [
+        "社会",
+        "产业"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "凤凰网",
+          "url": "https://news.ifeng.com/c/8yy5cgH4NNy"
+        }
+      ],
+      "card": {
+        "category": "社会·消费",
+        "headline": "幽灵外卖再被罚，平台要担责",
+        "what": "监管部门再度对幽灵外卖开出罚单，指向平台审核不严、资质核验流于形式等问题，强调平台须承担主体责任。",
+        "question": "我点的外卖是正规店吗？",
+        "means": [
+          "点单前看清商家资质和门店照片",
+          "平台审核趋严，小作坊或被清退"
+        ],
+        "note": "具体处罚与平台整改情况以监管部门通报为准。"
+      }
+    }
+  ],
+  "total_fetched": 175,
+  "generated_at": "2026-12-19T07:26:39.108991+08:00"
+}
