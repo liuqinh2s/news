@@ -1,54 +1,73 @@
-# 2026-12-19 原始新闻标题 (175 条)
+# 2026-12-19 原始新闻标题 (156 条)
 
-## 澎湃新闻 (5 条)
+## 澎湃新闻 (12 条)
+- 第十一届上海市民艺术大展开幕，艺术藏在市民的日常观察与真诚表达之中 - ThePaper.cn
 - 八大山人与江南文人画的艺术渊源 - ThePaper.cn
 - 在美术馆放下手机，躺听声音剧场 - ThePaper.cn
 - 从传统评点看金庸｜《笑傲江湖》篇：帘影，东方不败的惊鸿一瞥 - ThePaper.cn
 - 时事新闻_最新时事要闻 - ThePaper.cn
-- 塞尔维亚军工厂爆炸事故遇难人数上升至16人，其中包括一名消防员和一名宪兵队员，另有48人从废墟中被救出 - ThePaper.cn
+- 大庆会建暖棚跑道吗？市体育局回应→ - ThePaper.cn
+- 日本发生8级或8级以上大地震概率提高，我领馆紧急提醒：适当储备饮用水、应急食品、药品等应急物资 - ThePaper.cn
+- 乌媒曝“扎卢日内请辞英大使”细节：未事先告知泽连斯基，乌总统办公室看新闻才知道；此前任乌武装部队总司令时，被曝与泽连斯基发生矛盾 - ThePaper.cn
+- 大哥去世嫂子离家，36岁弟媳接管5个侄子侄女，连同2个亲生孩子共养7娃5年，哽咽喊话嫂子：我做得再好，永远不是妈 - ThePaper.cn
+- 一场悲剧，三重视角：美国华人、韩裔与东南亚裔如何谈论梁杰财案 - ThePaper.cn
+- 交通管制！石家庄鹿泉迎新长跑，12月27日这些路段限时封闭 - ThePaper.cn
+- 5000平方米冰面，400米跑道！大庆新增一处免费冰场 - ThePaper.cn
 
-## 凤凰网 (7 条)
-- 再罚“幽灵外卖”，释放了怎样的监管信号？
-- 梁杰财表弟在葬礼落泪：我们要的不仅是慰问、承诺、哀悼逝者，我们要行动、要结果、要保护生者
-- 纽约市长等出席梁杰财葬礼，民众呼吁遏制针对亚裔暴力
-- 纽约市长在梁杰财葬礼上致辞：他心中始终充满爱，却在最后时刻遭遇残酷对待
-- “请节哀！”纽约市长用中文慰问梁杰财家人
-- 悼念梁杰财的民众排起长队，遗照前摆满鲜花
-- 病猪肉流向，不能让消费者自己猜
+## 财新网 (2 条)
+- 商品详情 - 财新商城
+- 商品详情 - 财新商城
 
-## 央视网 (6 条)
+## 央视网 (15 条)
+- 三部门联合调查组发布“尊界V800事件”调查结果 - 央视网
+- 北京交管整治货车安全隐患 - 央视网
+- 加拿大立法推动国防投资局转型为国有公司 - 央视网
 - 给种子下订单 农业“芯片”打开产业新空间 - 央视网
-- 海南自贸港：封关展新程 开放向未来 - 央视网
-- 三部门发布低温心脑血管健康风险提示 - 央视网
+- 今年我国高标准农田建设任务已开工约九成 - 央视网
+- 中央气象台黄色预警：安徽、湖南等地部分地区有暴雪 - 央视网
 - 应对雨雪冰冻 全力稳产保供护民生 - 央视网
+- 2027考研今日开考 紧盯新作弊手段守护考场公平 - 央视网
 - 旅游列车持续上新 带来新亮点新服务 - 央视网
-- 会宁5.8级地震｜震后安置有序进行 生活保障逐步完善 - 央视网
+- 世卫组织呼吁刚果（金）冲突地区停火以遏制埃博拉 - 央视网
+- 四川将从2028年起实施职教高考 - 央视网
+- 有不法分子冒充使馆人员实施电信诈骗 中国驻比利时使馆紧急提醒 - 央视网
+- 国务院食安办等四部门约谈哈尔滨市人民政府主要负责人 - 央视网
+- 11月份国家铁路日均装车数突破20万车 创历史新高 - 央视网
+- 意大利一艘移民船触礁已致15人死亡 搜救工作仍在继续 - 央视网
 
-## BBC (11 条)
+## BBC (15 条)
 - Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO
 - US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster
 - Ukraine strikes Russian bridge to Crimea, Russia says
+- Release of new Epstein files face uncertain path even with new law, legal experts say
 - Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial
-- Rihanna says her 'spirit just fell out of my body' during shooting at her house
+- 'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony
 - Chile firefighters and forestry workers get long jail terms for starting deadly blazes
+- Japan approves major defence spending boost in response to 'strong sense of crisis'
 - UN peacekeepers to phase out Lebanon withdrawal over next year
 - Black man stopped by police nearly a dozen times wins landmark Canada court case
-- At least 15 migrants dead as dinghy hits rocks off Italian island
+- Emotional testimony and an apology: Inside Luigi Mangione’s sentencing
+- How Tulum's 'barefoot-luxury' tourism boom went bust
 - Our activist friend got 10 more years in jail and now he's scared we'll forget him
-- We have never seen this many cyber-attacks. This is why they're happening
+- 'I feel like a beggar' - the financial burden cancer patients face in Kenya
+- A little boy's thank you letter takes this Indian film to Oscars
 
-## Reuters (11 条)
+## Reuters (15 条)
 - Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO - Reuters
 - Iran's economy is under siege, but resisting collapse - Reuters
+- 'Offered a job, not a war': Southeast Asians duped into Russia's fight - Reuters
+- Republican-led state becomes first to sue DOJ over Epstein after Trump veto override - Reuters
 - Trump says he wants Fed's Cook out, as Hassett prepares report - Reuters
 - Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire - Reuters
-- Iraq militia rejects weapons confiscations, defying prime minister - Reuters
+- India coal mine rescue resumes despite deadly gases, death toll hits 42 - Reuters
 - France passes 2027 budget, Macron's last, ahead of presidential vote - Reuters
 - Los Angeles container port set to break volume record after US-China trade truce - Reuters
+- PODCAST: Luigi Mangione sentenced, Chef 'Jacky' funeral, 'Dunesday' (Updated) - Reuters
+- How a bar exam scandal upended Arkansas' top court - Reuters
 - Schumer says putting guardrails on AI will top Democrats' agenda in new Congress - Reuters
+- Hornets get huge game from bench, top Thunder to extend streak - Reuters
 - Lazio thrash Frosinone 6-2 ahead of Serie A winter break - Reuters
 - EXCLUSIVE: India proposes airport slot shake-up to help new airlines as Adani eyes entry - Reuters
-- India coal mine rescue resumes despite deadly gases, death toll hits 42 - Reuters
 
 ## NYTimes (11 条)
 - Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.
@@ -72,133 +91,89 @@
 - Want Cash Out of Your Home? Here Are Your Best Options
 
 ## 微博热搜 (20 条)
-- 男子订婚后因是试管婴儿被退婚
-- QQ音乐2026年度单曲播放量TOP50
-- 2027年三农工作怎么干
-- 原来你也是乐高玩家
-- 章莹颖遇害近10年连头发都找不到
-- 在外裤里穿宽松的裤子才会暖和
+- 考研政治
+- 尊界V800调查结果公布
+- 推动农业农村现代化迈出坚实步伐
+- 四部门约谈哈尔滨政府主要负责人
+- 世界第一例试管婴儿怎么样了
+- 肖四 押题
+- 充电宝乘机新规征求意见的三大误读
+- 顺丰回应王自如丢件
+- 考研管综
+- 王天辰戏外给郭晓婷暖手
+- 漫威提前上映从造势变埋雷
+- 刘德华公开结婚日期
+- 考研政治答案
+- 刘德华朱丽蒨感情时间线
+- 本研倒挂第一学历含金量
+- 王俊凯区别对待李娜许昕
 - 考研
-- 蔡司眼镜背后2上镜标配
-- 日本北海道7.2级地震
-- 大多数985高校已本研倒挂
-- 章莹颖父亲想到女儿还在垃圾场就愧疚
-- 刘宇宁回丹东哭了
-- 因男方是试管婴儿退婚合理吗
-- 外交部连发4个严重
-- 917吨猪肉跨三省无人拦
-- 曝短剧演员赵早儿死因
-- 虞书欣喝水出神图
-- 考研时间
-- 5年初恋死在30分钟视频里
-- 梁杰财葬礼
-
-## 知乎热榜 (20 条)
-- 为什么大部分科幻作品里，飞船的舰桥、指挥室、驾驶室这些重要部位都是外露而且很明显？
-- 为什么栏杆上堆起的雪是周期性的？
-- 为什么中国人能占据着世界最好的一块土地？
-- 你无意间做过哪些好事？
-- 给熊化个熊猫妆，能从外貌上分辨出来不是熊猫吗？
-- 为啥没有人说散装河北？
-- 自助餐这种餐饮形式最早起源于哪里？
-- 瞎扯 · 如何正确地吐槽
-- 现在的互联网上还有哪些 20 年前的遗迹？
-- 和驴相比，马都有什么优点？
-- 为什么清朝古宫殿内部这么简陋阴暗毫无美感？
-- 瞎扯 · 如何正确地吐槽
-- 为什么现在的春天越来越短了呢？
-- 除了公制和英制，世界上还有哪些独特的度量衡体系及其文化渊源？
-- 现代医学已经发展到了什么恐怖的水平？
-- 瞎扯 · 如何正确地吐槽
-- 古代人为什么要在墓室画画？
-- 世界上一共有多少种问号？
-- 为什么《茶花女》里玛格丽特会欠下那么多债务？
-- 瞎扯 · 如何正确地吐槽
+- 谷歌发布新模型Gemini Helium
+- 陈晓演绿茶娇夫有一套
+- 央视曝光留学生遭遇恐吓骗局
 
 ## B站热门 (20 条)
-- 苏轼×辛弃疾｜两大豪放派词人，以词会友，言出即法随
 - 《你看我像啥》
 - “雨爱，但是冻雨”
-- 【独家】《第一序列 第二季》第2集 齐天大圣【12月国创】
-- 《我家闹人了》
-- 【深渊的呼唤Ⅹ】宣传视频——《狱城狂欢-Chrome Rebellion》首发： —— “你，对就是你！你对周遭感到憎恶吗？”
+- 承太郎 vs DIO 这将是你见过最爽的开罗决战！【年度动画巡礼】
+- 【独家】《凡人修仙传之慕兰之战》第29集【总第205集】
+- 《人间异想计划》序章：缝补的爱与未达之愿 | 首测招募开启
+- 国民舅舅想和我一起评车，这能行吗？
+- 《今天有神仙来视察》
+- 《为什么像我这么拉风的男人，却在做送外卖》
+- 能在2026年结束前玩到白银之城，是我的幸运
+- 【纪录片】守护解放西·传承季 第5集 青春“修正”时
 - 一口气跳完2026年热门舞蹈！
-- 命运让他们彼此对立，也让他们彼此靠近【2】
 - ⚡《新念诗之王》｜ 赵本山巡演美国场⚡【AI MV大赛】
-- 互换家乡！东边粉丝勇闯雪山秘境，西边粉丝漫游中式园林
-- 2026年的3D打印，进化成什么样了？
+- 《沉默的肥羊》
+- 苏轼×辛弃疾｜两大豪放派词人，以词会友，言出即法随
+- 【mj】DC班拓展包：扎啤内战
 - 接下来便是众神的反攻时间!
-- 聚众银乱？荣梓杉涉嫌强奸罪被刑拘！从朱朝阳到荣某某，荣梓杉经历了什么？
+- 《我家闹人了》
+- 2026年的3D打印，进化成什么样了？
+- 【微电影】星河外卖员：智械危机
 - 胡桃单曲《嗷》最终版【原神旅途正长 × bilibilionly】
-- 兄弟，这次是真的没办法了......
-- 我的角色【原神旅途正长 × bilibilionly】
-- 《复联5》剧透点评！漫威的绝望！哈哈！
-- 以色列新总理何许人也
-- 博主举报货车闯红灯、遮号牌，被交警质问“你以为你这样很正义吗”，当地回应：已对货车处罚并记分，将依纪依规对当事民警进行问责（编辑：卓光）
-- 伪人能不能上电梯得看我心情
 
 ## 抖音热搜 (20 条)
-- 吴宜泽锁定年终世界第一
-- 日本政府正式确定新版安保三文件
-- 数说2026全国粮食增产
+- 2027考研开考
+- 小个子的跨年穿搭
+- 工业经济持续向新向优发展
+- “尊界V800事件”调查结果发布
+- 特朗普与李在明举行会晤
 - 一人留一句考研祝福
-- 凉山坨坨肉没有科技狠活
-- 千岛群岛发生7.0级地震
-- 羽球人的神图单发
-- 雪中悍刀行首播观后感
 - 冬天的鲜香麻辣都在锅里
-- 克里米亚大桥再次遭袭
+- 羽球人的神图单发
+- Claude提出270项生物学猜想
 - 大主宰3神二代小队集结
+- 在英国遇到一片比人还大的树叶
 - 罗素兄弟透露复联6三周后开拍
-- 涉喀什马鞍山两条文旅信息不实
-- 第五人格春节前瞻
-- 武契奇全票当选前进党新任主席
-- 樊振东乒乓欧冠首战
-- 周杰伦三亚演唱会
-- 火旺开启正德寺地狱副本
 - 恭喜老己拿到大奖状了
+- 库里助攻贝西完成得分
+- 养宠人看白云苍后劲好大
+- 雷霆对阵黄蜂小米切尔受伤
+- 就此发动虚式茈吧
+- 我的脑袋住着一座游乐园
 - 有缘无份这结局我认
+- 斯诺克苏格兰赛4强中国占3席
 
 ## 雪球热帖 (20 条)
 - 领航短期通胀保护基金ETF收涨0.13%，成交额3.16亿美元 - 新浪财经
 - Robros带双足人形IGRIS-C参加CES 2027，现场遥操作并记录训练数据 - 新浪财经
 - CBA常规赛：山西队主场大胜吉林队 暂列联赛第三名 - 新浪财经
-- FIRST TR EXCHANGE TRADED FD II INDXX NEXTG ETF收涨0.71%，成交额58.26万美元 - 新浪财经
-- iShares Currency Hedged MSCI Japan ETF收涨0.33%，成交额257.88万美元 - 新浪财经
-- iShares FactorSelect MSCI Intl Small-Cap ETF收涨0.23%，成交额849.67万美元 - 新浪财经
-- 景顺 DWA动量 ETF收涨1.17%，成交额162.83万美元 - 新浪财经
-- Franklin Templeton ETF Trust前十大重仓股占比53.6666%，第一大重仓股为SK hynix Inc. ORD - 新浪财经
-- Sprott 金矿 ETF收跌0.34%，成交额198.45万美元 - 新浪财经
-- ETFMG 网络安全 ETF前十大重仓股占比52.2962%，第一大重仓股为NTSK - 新浪财经
-- FIRST TR EXCHANGE TRADED FD VIII CBOE VEST US EQUITY BUFFER ETF收涨1.09%，成交额51.45万美元 - 新浪财经
-- Global X U.S. Preferred ETF收涨0.73%，成交额6150.05万美元 - 新浪财经
-- ARK Genomic Revolution Multi-Sector ETF前十大重仓股占比58.4589%，第一大重仓股为Tempus AI, Inc. ORD - 新浪财经
-- 纳斯达克100指数ETF-ProShares做空收跌1.51%，成交额2.44亿美元 - 新浪财经
-- Fidelity Value Factor ETF收涨1.59%，成交额560.17万美元 - 新浪财经
-- 银行指数ETF-SPDR KBW收涨0.18%，成交额2.2亿美元 - 新浪财经
-- Invesco Strategic US ETF收涨1.6%，成交额609.6万美元 - 新浪财经
-- iShares 利率对冲高收益债券 ETF收涨0.38%，成交额290.94万美元 - 新浪财经
-- iShares Currency Hedged MSCI Japan ETF前十大重仓股占比100.0001%，第一大重仓股为iShares MSCI Japan ETF - 新浪财经
-- ETF Series Solutions前十大重仓股占比13.4023%，第一大重仓股为SharkNinja, Inc. ORD - 新浪财经
-
-## 虎嗅 (5 条)
-- 不要温良地走入“模范亚裔”的陷阱
-- Gemini 又上新了，人人可用的新模型再次刷新AI 斩杀线
-- 后工作时代的奇点已经到来，我们该如何穿越这最关键的十年
-- 三十六载
-- 复联5、沙丘3，正面交锋
-
-## GitHub Trending (13 条)
-- mattpocock/skills
-- Leonxlnx/cinetic
-- openai/plugins
-- php/php-src
-- google-gemini/gemini-skills
-- commaai/openpilot
-- shanraisshan/claude-code-best-practice
-- obra/superpowers
-- unitycatalog/unitycatalog
-- fastrepl/anarlog
-- aquasecurity/trivy
-- vllm-project/vllm-ascend
-- NVIDIA/physicsnemo
+- USFE收涨1.24%，成交额1.55万美元 - 新浪财经
+- PSFM收涨1.06%，成交额3.79万美元 - 新浪财经
+- ETFMG TRAVEL TECH ETF收涨1.34%，成交额2.7万美元 - 新浪财经
+- NuShares ETF Trust收涨0.01%，成交额65.85万美元 - 新浪财经
+- QETH收涨0.47%，成交额85.37万美元 - 新浪财经
+- DBX ETF Trust Xtrackers High Beta High Yield Bond ETF收涨0.29%，成交额15.77万美元 - 新浪财经
+- VALKYRIE BITCOIN STRATEGY ETF收平，成交额14.18万美元 - 新浪财经
+- ETFMG 视频游戏技术 ETF收涨2.56%，成交额5.17万美元 - 新浪财经
+- 特斯拉每日2倍做空ETF收跌9.08%，成交额3860.26万美元 - 新浪财经
+- MYMJ收涨0.08%，成交额8.2万美元 - 新浪财经
+- 微软每日2倍做多ETF收涨5.51%，成交额46.46万美元 - 新浪财经
+- Workplace Equality Portfolio ETF收跌1.45%，成交额16.93万美元 - 新浪财经
+- 微软1倍做空ETF收跌2.84%，成交额2664.63万美元 - 新浪财经
+- GroupOn收涨6.07%，成交额3754.7万美元 - 新浪财经
+- First Trust International IPO ETF前十大重仓股占比45.9172%，第一大重仓股为ADVANTEST CORPORATION ORD - 新浪财经
+- 嘉年华2026财年营收净利双增长，净利润同比增长8.15% - 新浪财经
+- Cementos Pacasmayo S.A.A.收涨4.18%，成交额46.28万美元 - 新浪财经
