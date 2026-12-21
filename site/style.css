@@ -661,7 +661,7 @@ body {
 .day-export-actions { margin-left: auto; display: flex; flex-wrap: wrap; gap: 8px; }
 .day-group-head { flex-wrap: wrap; row-gap: 10px; }
 .tree-day-actions { flex-wrap: wrap; gap: 8px; }
-.btn-x-export { color: var(--text-primary); font-weight: 600; }
+.btn-text-export { color: var(--text-primary); font-weight: 600; }
 @media (max-width: 480px) {
     .day-export-actions { width: 100%; margin-left: 0; }
     .day-export-actions .btn-poster { flex: 1; }
@@ -832,3 +832,24 @@ body {
     .poster-nav.prev { left: 0; }
     .poster-nav.next { right: 0; }
 }
+
+/* 可编辑纯文本笔记，手机键盘展开后仍可滚动。 */
+.text-modal {
+    width: min(680px, 100%);
+    max-height: 90dvh;
+    overflow-y: auto;
+    padding: 22px;
+    border-radius: 16px;
+    background: var(--bg-card);
+    color: var(--text-primary);
+}
+.text-modal label { display: block; margin: 14px 0 6px; font-size: .85rem; }
+.text-modal input, .text-modal textarea {
+    display: block; width: 100%; box-sizing: border-box;
+    border: 1px solid var(--border); border-radius: 8px;
+    padding: 10px; font: inherit; font-size: 16px; line-height: 1.65;
+    background: var(--bg-primary); color: var(--text-primary);
+}
+.text-modal textarea { height: 38dvh; min-height: 160px; resize: vertical; }
+.text-help { font-size: .8rem; color: var(--text-secondary); line-height: 1.7; margin-top: 10px; }
+.card-actions { flex-wrap: wrap; gap: 8px; }

@@ -92,6 +92,7 @@
       ${news.sources && news.sources.length ? `<div class="card-sources">来源: ${renderSources(news.sources)}</div>` : ""}
       <div class="card-actions">
         <button class="btn-poster" type="button">🖼 生成小红书图</button>
+        <button class="btn-poster btn-text-single" type="button">导出文本</button>
       </div>
     `;
     // 卡片主体点击看详情，导出按钮独立响应
@@ -101,6 +102,10 @@
       e.stopPropagation();
       openPosterForNews(news, date, meta);
     });
+    card.querySelector(".btn-text-single").addEventListener("click", (e) => {
+      e.stopPropagation();
+      openTextForNews([news], date);
+    });
     return card;
   }
 
@@ -108,12 +113,12 @@
     return `<div class="empty-state"><p>${msg}</p></div>`;
   }
 
-  function makeXExportButton(date) {
+  function makeTextExportButton(date) {
     const button = document.createElement("button");
     button.type = "button";
-    button.className = "btn-poster btn-x-export";
-    button.textContent = "X 四图打包";
-    button.addEventListener("click", () => openXPosterForDay(date));
+    button.className = "btn-poster btn-text-export";
+    button.textContent = "小红书文本";
+    button.addEventListener("click", () => openTextForNews(newsByDate[date] || [], date));
     return button;
   }
 
@@ -127,7 +132,7 @@
       <div class="day-export-actions"><button class="btn-poster" type="button">🖼 小红书打包</button></div>
     `;
     head.querySelector(".btn-poster").addEventListener("click", () => openPosterForDay(date));
-    head.querySelector(".day-export-actions").appendChild(makeXExportButton(date));
+    head.querySelector(".day-export-actions").appendChild(makeTextExportButton(date));
     return head;
   }
 
@@ -155,7 +160,7 @@
     if (e.key === "Escape") modalOverlay.classList.remove("active");
   });
 
-  // ── 小红书 / X 图片导出 ────────────────────────────
+  // ── 小红书图片导出 ────────────────────────────
   // 按日期缓存当天全部新闻，用于计算页码和整天打包
   const newsByDate = {};
 
@@ -197,16 +202,13 @@
     posterNext.style.display = multi ? "" : "none";
     posterPrev.disabled = pState.idx === 0;
     posterNext.disabled = pState.idx === pState.canvases.length - 1;
-    const isX = pState.mode === "x";
-    posterSaveAll.style.display = multi || isX ? "" : "none";
-    posterTitle.textContent = isX ? "X 图片简报" : "小红书图片";
-    posterHint.textContent = isX
-      ? "下载 ZIP 后解压，将图片按编号上传到同一条 X 帖子 · 1200×1600"
-      : "长按或右键图片可直接保存 · 1080×1440，适配小红书 3:4";
+    posterSaveAll.style.display = multi ? "" : "none";
+    posterTitle.textContent = "小红书图片";
+    posterHint.textContent = "长按或右键图片可直接保存 · 1080×1440，适配小红书 3:4";
     posterSaveAll.disabled = posterSaveOne.disabled = posterExportBusy;
-    if (!posterExportBusy) posterSaveAll.textContent = isX ? `打包下载 ${pState.canvases.length} 张 X 图片` : "打包下载全部";
+    if (!posterExportBusy) posterSaveAll.textContent = "打包下载全部";
     posterSub.textContent = `${pState.date} · 第 ${pState.idx + 1}/${pState.canvases.length} 张` +
-      (pState.mode === "day" ? "（含封面与结尾卡）" : isX ? ` · ${pState.totalNews} 条新闻，按 ${pState.distribution} 排版` : "");
+      (pState.mode === "day" ? "（含封面与结尾卡）" : "");
   }
 
   function openPosterModal() {
@@ -266,24 +268,6 @@
     }
   }
 
-  /** X 独立排版：全量新闻均分至最多四张，不额外生成封面。 */
-  function openXPosterForDay(date) {
-    if (!window.XPoster || !window.Poster) { showToast("X 图片模块未加载，请刷新后重试"); return; }
-    const dayNews = newsByDate[date] || [];
-    try {
-      const canvases = XPoster.renderDay(dayNews, date);
-      pState = {
-        canvases, names: canvases.map((_, i) => XPoster.filename(date, i)),
-        idx: 0, date, mode: "x", totalNews: dayNews.length,
-        distribution: XPoster.groupNews(dayNews).map(p => p.items.length).join("＋"),
-      };
-      openPosterModal();
-    } catch (err) {
-      console.error("生成 X 图片失败:", err);
-      showToast(err.message || "生成 X 图片失败");
-    }
-  }
-
   posterPrev.addEventListener("click", () => {
     if (pState.idx > 0) { pState.idx--; renderPosterStage(); }
   });
@@ -337,8 +321,7 @@
       if (pState === state) posterSaveAll.textContent = `打包中 ${done}/${total}`;
     };
     try {
-      if (state.mode === "x") await XPoster.downloadPages(state.canvases, state.date, progress);
-      else await Poster.downloadDay(newsByDate[state.date] || [], state.date, progress);
+      await Poster.downloadDay(newsByDate[state.date] || [], state.date, progress);
       showToast("已打包下载");
     } catch (err) {
       console.error(err);
@@ -347,6 +330,83 @@
       posterExportBusy = false;
       if (posterOverlay.classList.contains("active")) renderPosterStage();
     }
+  });
+
+  // ── 小红书文本导出 ──────────────────────────────
+  const textOverlay = document.getElementById("textOverlay");
+  const textTitle = document.getElementById("textNoteTitle");
+  const textBody = document.getElementById("textNoteBody");
+  const textTags = document.getElementById("textNoteTags");
+  const textCount = document.getElementById("textCount");
+  const textCopy = document.getElementById("textCopy");
+  let textDate = "";
+  let textTrigger = null;
+
+  function updateTextCount() {
+    textCount.textContent = `标题 ${Array.from(textTitle.value).length} 字 · 正文 ${Array.from(textBody.value).length} 字`;
+  }
+
+  function openTextForNews(news, date) {
+    if (!news.length) { showToast("这一天没有新闻数据"); return; }
+    const note = NewsText.build(news, date);
+    textDate = date;
+    textTitle.value = note.title;
+    textBody.value = note.body;
+    textTags.value = note.tags;
+    textTrigger = document.activeElement;
+    updateTextCount();
+    textOverlay.classList.add("active");
+    textTitle.focus();
+  }
+
+  function closeTextModal() {
+    textOverlay.classList.remove("active");
+    if (textTrigger && textTrigger.isConnected) textTrigger.focus();
+  }
+
+  document.getElementById("textClose").addEventListener("click", closeTextModal);
+  textOverlay.addEventListener("click", (e) => {
+    if (e.target === textOverlay) closeTextModal();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && textOverlay.classList.contains("active")) closeTextModal();
+    if (e.key === "Tab" && textOverlay.classList.contains("active")) {
+      const controls = Array.from(textOverlay.querySelectorAll("button, input, textarea"));
+      const first = controls[0], last = controls[controls.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+  [textTitle, textBody].forEach(el => el.addEventListener("input", updateTextCount));
+
+  textCopy.addEventListener("click", async () => {
+    const value = textBody.value;
+    try {
+      await navigator.clipboard.writeText(value);
+      showToast("正文已复制，可粘贴到小红书文字转图片");
+    } catch {
+      textBody.focus();
+      textBody.select();
+      // 兼容不提供 Clipboard API 的浏览器；失败时保留选区供手动复制。
+      try {
+        if (!document.execCommand("copy")) throw new Error("copy failed");
+        showToast("正文已复制");
+      } catch { showToast("请长按或按 Ctrl/Cmd+C 复制已选正文"); }
+    }
+  });
+
+  document.getElementById("textDownload").addEventListener("click", () => {
+    const content = NewsText.serialize({ title: textTitle.value, body: textBody.value, tags: textTags.value });
+    const blob = new Blob(["\uFEFF", content], { type: "text/plain;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = `拾闻_${textDate}_小红书笔记.txt`;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    showToast("笔记文本已导出");
   });
 
   // ── 归档树 ────────────────────────────────────
@@ -406,7 +466,7 @@
     foot.className = "tree-day-actions";
     foot.innerHTML = `<button class="btn-poster" type="button">🖼 整天打包（${newsArr.length + 2} 张）</button>`;
     foot.querySelector(".btn-poster").addEventListener("click", () => openPosterForDay(date));
-    foot.appendChild(makeXExportButton(date));
+    foot.appendChild(makeTextExportButton(date));
     list.appendChild(foot);
     node.appendChild(list);
     return node;

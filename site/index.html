@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>拾闻</title>
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link rel="stylesheet" href="style.css?v=20260922-x">
+    <link rel="stylesheet" href="style.css?v=20261221-text">
 </head>
 
 <body>
@@ -82,7 +82,7 @@
             </div>
         </div>
 
-        <!-- 图片预览弹窗：小红书 / X -->
+        <!-- 小红书图片预览 -->
         <div class="modal-overlay poster-overlay" id="posterOverlay">
             <div class="poster-modal">
                 <div class="poster-head">
@@ -107,13 +107,35 @@
         </div>
     </div>
 
+    <!-- 纯文本笔记：使用 value 展示新闻，避免将正文解释为 HTML。 -->
+    <div class="modal-overlay" id="textOverlay">
+        <section class="text-modal" role="dialog" aria-modal="true" aria-labelledby="textHeading" aria-describedby="textHelp">
+            <div class="poster-head">
+                <h3 id="textHeading">小红书笔记文本</h3>
+                <button class="modal-close" id="textClose" aria-label="关闭文本导出">✕</button>
+            </div>
+            <p id="textHelp" class="text-help">复制正文，粘贴到小红书「文字转图片」。标题和话题可单独用于发布；以下内容均可编辑。</p>
+            <label for="textNoteTitle">笔记标题</label>
+            <input id="textNoteTitle" type="text">
+            <label for="textNoteBody">文字转图片正文</label>
+            <textarea id="textNoteBody" spellcheck="false"></textarea>
+            <label for="textNoteTags">话题</label>
+            <input id="textNoteTags" type="text">
+            <p id="textCount" class="text-help" aria-live="polite"></p>
+            <div class="poster-actions">
+                <button class="btn-primary" id="textCopy">复制正文</button>
+                <button class="btn-ghost" id="textDownload">下载完整 TXT</button>
+            </div>
+        </section>
+    </div>
+
     <!-- Toast 提示 -->
     <div id="toast" class="toast hidden"></div>
 
     <script src="data/all-data.js"></script>
     <script src="poster.js?v=20261112-headline-cover"></script>
-    <script src="poster-x.js?v=20260922-x"></script>
-    <script src="app.js?v=20260922-x"></script>
+    <script src="news-text.js?v=20261221-text"></script>
+    <script src="app.js?v=20261221-text"></script>
 </body>
 
 </html>
