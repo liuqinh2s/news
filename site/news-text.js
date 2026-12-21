@@ -1,30 +1,26 @@
-/** 拾闻 · 纯文本笔记。仅整理现有内容，不改写或截断新闻。 */
+/** 拾闻 · 纯文本笔记。每日最多 10 条一句话短讯，不附摘要和链接。 */
 window.NewsText = (function () {
   "use strict";
   const clean = value => typeof value === "string" ? value.trim() : "";
 
-  function sourceText(source) {
-    if (typeof source === "string") return clean(source);
-    if (!source || typeof source !== "object") return "";
-    return [clean(source.name), clean(source.url)].filter(Boolean).join(" ");
+  // 使用事实标题作为一句短讯，不附完整摘要、分析或来源链接。
+  function briefText(value) {
+    return clean(value)
+      .replace(/\[([^\]]+)\]\(https?:\/\/[^)]+\)/gi, "$1")
+      .replace(/(?:https?:\/\/|www\.)[^\s<>，。；！？、）】]+/gi, "")
+      .replace(/\s+/g, " ").trim();
   }
 
   function build(newsList, date) {
-    const news = newsList.filter(n => n && typeof n === "object");
+    const news = newsList.filter(n => n && typeof n === "object")
+      .map(item => briefText(item.title) || briefText(item.card && item.card.headline))
+      .filter(Boolean).slice(0, 10);
     if (!news.length) throw new Error("没有可导出的新闻");
-    const sections = news.map((item, index) => {
-      const title = clean(item.title) || clean(item.card && item.card.headline) || "新闻";
-      const summary = clean(item.summary) || clean(item.card && item.card.what);
-      const sources = [...new Set((Array.isArray(item.sources) ? item.sources : []).map(sourceText).filter(Boolean))];
-      return [
-        `${String(index + 1).padStart(2, "0")}｜${title}`,
-        summary,
-        sources.length ? `来源：${sources.join("；")}` : "来源：未提供",
-      ].filter(Boolean).join("\n");
-    });
+    const sections = news.map((text, index) =>
+      `${String(index + 1).padStart(2, "0")}｜${text}`);
     return {
-      title: `拾闻｜${date.slice(5).replace("-", ".")}新闻笔记`,
-      body: [`拾闻 · ${date}`, `本期 ${news.length} 条新闻`, ...sections].join("\n\n"),
+      title: `拾闻｜${date.slice(5).replace("-", ".")}新闻短讯`,
+      body: [`拾闻 · ${date}`, `今日 ${news.length} 条短讯`, ...sections].join("\n\n"),
       tags: "#拾闻 #新闻 #每日新闻",
     };
   }
