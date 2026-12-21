@@ -1,49 +1,120 @@
-# 2026-12-21 原始新闻标题 (165 条)
+# 2026-12-21 原始新闻标题 (268 条)
 
-## 澎湃新闻 (2 条)
+## 澎湃新闻 (7 条)
 - 自贸区连线_最新自贸区连线 - ThePaper.cn
-- 专访鲁迅文学奖获得者王计兵：流淌是河流的使命，干涸也是 - ThePaper.cn
+- 马上评｜小学学历老板自学法律硬刚“东尼”，别惯着商标碰瓷 - ThePaper.cn
+- 马上评｜线上接单“上门羞辱”：黑产这么猖獗？ - ThePaper.cn
+- 革命、战争与日常治理：专家座谈近代中国的省县制度 - ThePaper.cn
+- 毕飞宇：只要是爱，平庸一点又如何呢？ - ThePaper.cn
+- 《城市危机的源起》：从一所100美元的房子，看一座美国城市的危机 - ThePaper.cn
+- 【为群众办实事示范法院创建】公正暖人心 法官获锦旗 - ThePaper.cn
 
-## 凤凰网 (4 条)
-- 机构闭门会议：盈趣科技明年展望，健康环境电子烟双轮驱动 - 凤凰网
-- 机构闭门会议：中国平安营运利润保持稳健增长，长缴分红险驱动价值提升 - 凤凰网
-- 机构闭门会议：核电投产周期加速上行，零碳证书政策正式落地 - 凤凰网
-- 机构闭门会议：绿色甲醇产能爬坡在即，中国天楹海外环保项目密集投产 - 凤凰网
+## 南方周末 (2 条)
+- 楼下的长者食堂，为什么也需要年轻人？
+- 身处是非之地，还是带把武器丨军事
 
-## 财新网 (5 条)
-- 反腐记｜邱江、胡冰落马 伏“虎”数超去年
-- 解药｜Moderna暴涨：肿瘤疫苗跨癌种防复发潜力如何？
-- 时隔一年上调退休职工养老金 应该怎么涨？
-- 英国七十余高校面临倒闭风险 审计指政府应对准备不足
-- 财经早知道｜韩文秀：慎重出台有收缩效应的增量政策
+## 凤凰网 (20 条)
+- 马斯克、英伟达、图灵奖得主纷纷发声批评，这家美国AI科技巨头引发众怒
+- 官方通报：中国篮协2人被查
+- 筹10万患者留1.5万，谁让大病筹款沦为“人血馒头”生意？
+- “这在日本外交史上，几乎难以想象”
+- 大学生理发结账时被逼到借网贷，店员：顾客只剪头发的话，我们要被罚50元
+- 明年如何扩内需稳就业，多位专家给出建议
+- 超3700吨弹药及军备运抵以色列港口
+- 高市早苗称将大幅增加5年防卫预算，外交部回应
+- 美参院通过AI芯片出口管制法案，外交部：坚决反对美方泛化国家安全、滥用出口管制
+- 美国以“协助伊朗石油贸易”为由制裁中国公司，外交部回应
+- 上海清退网约车：十年默许，为什么是现在
+- 外方舰机抵近辽宁舰编队画面公开
+- 海军辽宁舰编队完成远海实战化训练
+- 特朗普被曝麻烦不断：党内不满，顾问分歧严重，白宫人员接连离职
+- 欧洲被曝对美国隐瞒涉乌克兰作战计划情报
+- 物业副主任与商户争吵后猝死，家属收4万人道主义善后款后索赔66万被驳回
+- 江西省委书记尹弘，前往南城县交通事故现场：教训十分惨痛
+- 他信：我快78岁了，不想再涉足政治，只想安稳过日子
+- 上海网约车整治：清退了多少车？谁在受益？谁在承压？
+- 美国85岁亚裔保安工作期间被殴打致死，报警被列为“最低优先级”，警方100分钟后才到达
 
-## 央视网 (3 条)
-- 500次“入梦”，民族舞剧《红楼梦》何以常新？ - 央视网
-- “神舟第一伞”到底有多硬核？ - 央视网
-- 集中整治以来全国查处群众身边不正之风和腐败问题257万起 - 央视网
+## 财新网 (19 条)
+- 疑遭网络黑客入侵 香港13家券商卷入“未授权交易”事件
+- 艺术品的价格是怎样形成的｜中美文化艺术交流中的法律问题（4）
+- 合并浪潮继续 又一“省级农商行”黑龙江农商行获批筹建
+- 香港金管局成立量子金融专家小组 免费对外开放PQC工具包
+- 新旧动能转换行至何处？CMF报告：2031年新动能增加值有望超过旧动能
+- 全球政府债务周期：新形势、新驱动与宏观风险
+- 哈尔滨病猪事件批捕15人留置5人 涉事企业曾卷入检疫纠纷
+- 【今日盘面】三大指数集体收红 股票ETF连续12个交易日净流入
+- 寺跑哪儿去了？｜廷滕寺的人与诗③
+- 双速经济下的两难：AI推升通胀，传统部门走弱
+- 港大临时增设部分内地生入学考试 校方称申请人数远超学额
+- 强美元还能走多久
+- 社会学者谈美国亚裔的身份困境：既是“模范少数族群”，又是“局外人”
+- 香港券商疑遭黑客入侵致客户“被交易” 港证监：采取适当措施保障涉事款项
+- 相比招生，更该关注研究生培养模式的变革
+- “神力少女”严子怡能否成为中国田径新领袖？
+- 卖煤高官岳普煜 被指两罪将受审
+- 地方政府为何开始提前还债
+- 【华尔街原声】美光CEO：数据中心存储芯片需求超预期
 
-## BBC (4 条)
+## 央视网 (5 条)
+- 去补直提、跨省套补，总台《财经调查》曝光“套取”农机补贴违规链条 - 央视网
+- 菲律宾总统马科斯提名参议员索托担任副总统 - 央视网
+- 伊朗称一艘油轮在霍尔木兹海峡以东触雷起火 - 央视网
+- 视频丨我国成功发射卫星互联网低轨32组卫星 - 央视网
+- 北京落叶去哪儿了？一起了解园林废弃物的“重生之路”→ - 央视网
+
+## BBC (19 条)
+- Four Seasons singer Frankie Valli dies aged 92
+- European investigators to help Serbia establish cause of deadly explosion
+- Ukraine says strikes on Putin's Crimean Bridge halted traffic
+- Drug-carrying drones leave India's Punjab gripped by fear and addiction
+- Stanford student charged with rape is back in class - many on campus want to know why
 - Tens of thousands of Hezbollah supporters stage mass protest in central Beirut
-- Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says
-- First Lady Melania Trump calls Republican's Epstein allegations 'lies'
+- UK warns Saudi Arabia that diplomats must obey law after report two fled country
+- US braces for storm that could bring Christmas travel disruption
+- Equatorial Guinea president's son freed after repaying money for plane sale
+- China detains 60 people in diseased pork scandal
+- Thai police launch trafficking probe as 240 foreigners found on islands
+- Burundi dismisses rebel claims over drone attacks in eastern DR Congo
+- Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules
+- Storm to cause 'problems with Christmas travel' in the US
+- 'Dunesday' helps smash US box office record with $465m weekend
+- 'The young are dying': Drones carrying heroin plague skies of India's Punjab
 - Hezbollah supporters protest in Beirut amid stand-off with Lebanese government
+- We're optimistic about the new Spanish government
+- Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC
 
-## Reuters (5 条)
-- Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent - Reuters
+## Reuters (14 条)
+- OpenAI halts experiment after AI agents pursue own goals including group wedding - Reuters
 - One killed after Hezbollah stages largest anti-government rally yet in Beirut - Reuters
-- Man City beat Everton, Spurs keep pace as WSL enters winter break - Reuters
+- Oil stable as caution remains over Middle East backdrop - Reuters
+- Key bloc in Malaysia's ruling alliance pulls support from PM Anwar - Reuters
+- Air India files police complaint against staff over theft of safety-critical plane parts - Reuters
+- Families prepare for worst as India coal mine rescue enters final phase - Reuters
+- Dollar steadies as traders prepare to stand down for holidays - Reuters
+- Gold holds steady as markets await inflation data for Fed rate clues - Reuters
+- South Korean university students plan march against impeachment of top judge - Reuters
+- Russian 2026 LNG output expected to match last year's figure, paper says - Reuters
 - Man United find glimmer of hope despite Christmas last-place gloom - Reuters
+- Top 25 roundup: No. 10 Virginia stays hot, cools off No. 16 UConn - Reuters
+- Man City beat Everton, Spurs keep pace as WSL enters winter break - Reuters
 - Report: Bucs RB Bucky Irving received similar support last year - Reuters
 
-## NYTimes (8 条)
+## NYTimes (14 条)
+- India’s New Rules Led Meta to Remove 5.4 Million Social Media Posts
+- Trump Administration Pressures E.U. on Migration With Questionnaire
+- U.K. Police Warn of ‘Global Threat’ of Drug Rape Networks
 - How Pride and Politics Contributed to Nepal’s Flood Catastrophe
 - Ukraine Launches Fresh Strikes on Key Crimean Bridge
 - Hezbollah Supporters Protest Lebanese Government in Beirut
 - Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again
+- China Confirms 3 MERS Cases, Its First in More than a Decade
+- Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes
 - A Deadly Virus Nears a Megacity
 - Senate Blocks $1.15 Trillion Defense Bill, Threatening to End Six-Decade Streak
 - Geneviève Bujold, Actress of Delicacy and Steel, Dies at 84
 - U.K. Court Suspends Wife’s Power of Attorney Over British Explorer Ranulph Fiennes
+- Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.
 
 ## CNN (6 条)
 - 0% intro APR until 2024 is 100% insane
@@ -54,26 +125,26 @@
 - Want Cash Out of Your Home? Here Are Your Best Options
 
 ## 微博热搜 (20 条)
-- 87版红楼梦晴雯扮演者去世
-- PEL 领域
-- 我国培育壮大高质量发展增长极
-- 下载京东JoyAI APP送你去跨晚第一排
-- 沈腾黄景瑜知道自己闯祸了吗
-- 2026星光大赏VIP之星
-- 花3万多装的楼梯像满地掉头发
-- 男子酒后报警谎称杀了100多人被拘5天
-- 佘诗曼母亲去世
-- 现在KTV已经不满足于给你放MV了
-- 冬天空调开22度比30度更暖和
-- 专家称养老金提高将多重刺激消费
-- 林允摔倒台下艺人的反应
-- PEL按闹分配处罚太傲慢
-- 孙千走得太好看了
-- 阿森纳3比2曼联
-- 十日终焉
-- 特朗普夫人发G20合影高市只露头发
-- 明星们看王楚然黄景瑜的表情
-- 许飞不是第一次因为不结尾款被告
+- 中国篮协2人被查
+- AG领域风波不能一罚了之
+- 我国成功发射卫星互联网低轨32组卫星
+- AI汽车AIVA ME7预订开启
+- 王菲拒绝陈奕迅合唱邀请
+- 宝马5系降价促销
+- 宁静我长这么漂亮吃什么苦
+- 星光大赏出图越看越有品
+- 初代跑男五哈合体
+- 哈利波特魔法觉醒停运补偿
+- 奥迪销量扛不住了
+- 明年起18岁及以下英国人终生不能买烟
+- 独居老人尸液渗漏赔偿陷僵局
+- 金店忙疯了
+- 胡先煦李宛妲是圈内公开了吧
+- 田曦薇闫桉 二搭
+- 甲亢哥日本直播疑拍下校园霸凌
+- 关晓彤工作室调整
+- 后会友期 嗑不进去
+- get到为什么赌王千金喜欢窦骁了
 
 ## 知乎热榜 (20 条)
 - 槟榔破坏口腔黏膜，康复新液修复口腔黏膜，那为啥这么多年过去槟榔公司还没推出康复新液版槟榔？
@@ -92,96 +163,135 @@
 - 为啥没有人说散装河北？
 - 自助餐这种餐饮形式最早起源于哪里？
 - 瞎扯 · 如何正确地吐槽
-- 现在的互联网上还有哪些 20 年前的遗迹？
 - 和驴相比，马都有什么优点？
 - 为什么清朝古宫殿内部这么简陋阴暗毫无美感？
 - 瞎扯 · 如何正确地吐槽
+- 为什么现在的春天越来越短了呢？
 
 ## B站热门 (20 条)
-- 小时候我就这样打架
-- 《崩坏：星穹铁道》×《绝区零》联动PV——「戏剧之王」
-- 根本没有这样的联动方式！！！！！
-- 【独家】牧神记 第114集 父与子
-- 倘若我分别不用笔、墨、纸、砚、手写字呢？
-- 我们拍到了蓝鲸！
+- “再来一次”
 - 超人嘘嘘模拟器
-- 复联5前传：蜘蛛侠大战死侍＆金刚狼【复联5平行宇宙】
-- 隋坡做菜|一块羊肉五种做法!看完就是羊肉精通！
-- 《子弹般の拳头》
-- 结局！假如每过一天，你家附近就会出现一只怪物，第二十天
-- “谁的蓝牙耳机掉这了？”
-- 脑婆，你带我走吧带我走吧！！！【泛式】
-- 《天下第一刀》【年度动画巡礼】
+- 捡的石头，雕刻完，希望能助我激活系统
+- 这将是你见过最震撼的宝可梦神兽对战！固拉多&盖欧卡VS烈空坐 宝可梦AI二创短片【年度动画巡礼】
+- 【汪汪队立大功大电影3：勇闯恐龙岛】汪汪队是驯龙高手！
+- 低配导师碰上低配学生
+- 根本没有这样的联动方式！！！！！
 - 我在一个县城环球旅行！被狂加微信
-- 得了癌症，我们医生可能死的最快，因为太过了解，所以对它的恐惧远超普通人
-- 【全网首发!】一个猜想 颠覆你对复联五的认知！
-- GPT6.3 Astra回答“人应该怎样度过一生？”竟然如此感性和通透！
-- ⚡️原谅我这一生哈撒给给已废废⚡️——《海阔天空》
-- 马嘉祺独家直播全程回顾：马嘉祺TBCake【2026时代少年团系列直播】
+- 现场给松伦秀操作，竟只能不完全通关？不完全燃烧上手体验究竟如何？
+- 天理看好了，打个响指你不炸了么？
+- 倘若我分别不用笔、墨、纸、砚、手写字呢？
+- 东北霍格沃茨，满街都是在逃公主和王子
+- 独居
+- 【明日方舟】我让AI指挥AI指挥AI打卫戍……
+- GPT6.3+可灵4.5所做出的神级电锯人打雪仗动画。我先眩晕瘫坐了。
+- 【BLG】Wenbo·少年大有可为
+- 复联校园末日求生之旅大全集（备好饮料零食一起看电影！）【AI全民制作人】
+- 脑婆，你带我走吧带我走吧！！！【泛式】
+- 当你梦见在商场被丧尸包围【第一人称一镜到底】（胆小慎入）【AI全民制作人】
+- 阿Q式取暖法，全靠精神胜利，表上够数，人就暖和
 
 ## 抖音热搜 (20 条)
-- 沙超杯利雅得胜利vs拉斯永恒
-- 冬至最想吃的饺子belike
-- 六张网培育经济新动能
-- 跨年烟花去哪看
+- 87版红楼梦晴雯扮演者安雯去世
+- 勇士116:101逆转雄鹿
+- 住房消费政策组合拳持续发力
+- 吴宜泽9:3击败周跃龙夺冠
+- 阿森纳3:2击败曼联
+- 年末聚会穿搭没有对手
+- 送一杯奶茶给2026收个官
+- 国内成品油价格预计下调
 - 江寻千学习竹海飞人
-- 不小心拍出了人生街拍
-- 这届网友开始自己手搓春晚短片
-- 全网沦陷雪中悍刀行
-- 今年考研数学难吗
-- 湖远行挑战南极大陆骑行探险
-- 晴西湖雨西湖又见雪西湖
+- 2026年度记忆生成中
+- 用一篇长文回顾我的2026
+- 说出你的跨年愿望吧
+- 上海交通委回应清退网约车传闻
+- 全世界都抢着和喜羊羊联名
+- 交换一张跨年地图
+- 新规落地后上海网约车现状如何
+- 王楚然黄景瑜同台领奖
 - 心诉方蕙指认男友是帮凶
-- 火影妖怪自来也PV及初爆料
-- 视力谣言辨一辨
-- 60人涉宰销病猪被采取强制措施
-- 抖王杯S3正赛开打
-- 歌手伍佳丽病逝年仅40岁
-- 永劫无间凡人修仙传联动
-- 冬至就爱这一口糯叽叽
-- 一口麻辣面爱上沈阳烟火气
+- 冬至最想吃的饺子belike
+- 吴克群想做普通人的打光师
+
+## 丁香园 (6 条)
+- 空腹血糖之外：循上医疗把评估往前放 - 丁香园
+- 【燕医科普】燕达医院眼科：全年龄段科学护眼指南，守护清晰视界 - 丁香园
+- 治“好”了就不吃药了？有些药随便停，会有大危险！ - 丁香园
+- 心梗脑梗检查，别漏了这项！ - 丁香园
+- 喜报！东莞台心医院获评“国家糖尿病标准化防控中心（DPCC）成员单位” - 丁香园
+- 为行业贡献华厦眼科经验价值，2026中国非公立医疗行业发展大会圆满落幕 - 丁香园
 
 ## 雪球热帖 (20 条)
-- First Trust纳斯达克全球汽车指数前十大重仓股占比43.4547%，第一大重仓股为特斯拉 - 新浪财经
-- First Trust Nasdaq Bank ETF前十大重仓股占比59.2815%，第一大重仓股为富国银行 - 新浪财经
-- ARK Industrial Innovation ETF前十大重仓股占比56.6169%，第一大重仓股为特斯拉 - 新浪财经
-- AI超强解密，如何守护安全 - 新浪财经
-- 发射前约 20 分钟紧急叫停，SpaceX 星舰第 16 次试飞因发射台燃料泄漏推迟 - 新浪财经
-- 胶球和核光钟研究成果入选《科学》2026年度十大科学突破 - 新浪财经
-- 无人在环：让AI智能体自己为机器人搭建Harness，最难精细操作任务登顶，真机零样本部署 - 新浪财经
-- 欧洲启动载人航天计划 - 新浪财经
-- 断裂与机遇：拉丁美洲和加勒比在新地缘政治时代繁荣的建议 - 新浪财经
-- 金融活水润实体 笃行实干向未来 - 新浪财经
-- “源生”“源证”平台发布 - 新浪财经
-- 青岛市首个科技成果转化基金正式落地 - 新浪财经
-- GSA：2026年6月5G体验报告 - 新浪财经
-- 带着投资人“跑工厂”，女教授创业两年多实现盈利 - 新浪财经
-- 《科学》评选2026年十大突破 - 新浪财经
-- 这一植物基因组“公共书架”迎来“扩容升级” - 新浪财经
-- 地面设备发生燃料泄漏！SpaceX星舰第16次试飞推迟：将挑战首次双回收 - 新浪财经
-- 2025年数字进展与趋势报告：夯实人工智能基础 - 新浪财经
-- 研制出低成本培育鱼肉新路线 - 新浪财经
-- 2026创交会与海交会在广州召开 - 新浪财经
+- 精优药业：2026年中期营收0.35亿港元 净亏损0.80亿港元 - 新浪财经
+- 恒生指数基金：12月18日单位净值为0.8585 - 新浪财经
+- 高腾亚洲收益系列基金：披露12月18日份额净值 - 新浪财经
+- 青岛固润纳工贸有限公司被海关列入信用信息异常企业名录，信用等级为常规企业 - 新浪财经
+- 医药ETF华夏（510660）涨0.97%，半日成交额465.93万元 - 新浪财经
+- 数字经济ETF鹏扬（560800）涨1.28%，半日成交额422.83万元 - 新浪财经
+- 创业板ETF平安（159964）涨1.48%，半日成交额682.25万元 - 新浪财经
+- 消费电子ETF华夏（159732）涨2.24%，半日成交额7023.50万元 - 新浪财经
+- 高端装备ETF华夏（516320）涨1.64%，半日成交额70.18万元 - 新浪财经
+- 创50ETF工银（159370）涨1.55%，半日成交额221.60万元 - 新浪财经
+- 长三角ETF汇添富（512650）涨1.11%，半日成交额14.27万元 - 新浪财经
+- 创业板软件ETF华夏（159256）涨6.06%，半日成交额4570.72万元 - 新浪财经
+- A500ETF银河（563660）涨0.76%，半日成交额72.69万元 - 新浪财经
+- 汽车零部件ETF易方达（159565）涨3.41%，半日成交额2138.45万元 - 新浪财经
+- 新能源车ETF招商（159183）涨1.84%，半日成交额150.49万元 - 新浪财经
+- 可持续发展ETF博时（515090）涨0.00%，半日成交额11.04万元 - 新浪财经
+- 中证500ETF鹏华（159982）涨1.80%，半日成交额1230.45万元 - 新浪财经
+- 机器人ETF银华（562360）涨4.11%，半日成交额1492.21万元 - 新浪财经
+- 科创综指ETF博时（589900）涨1.38%，半日成交额627.02万元 - 新浪财经
+- 云计算50ETF新华（560660）涨3.87%，半日成交额468.20万元 - 新浪财经
 
-## 36氪 (6 条)
-- 贝壳组织调整：贝好家战略地位提升，事业线总经理周颖改向彭永东直接汇报
-- 波音777X客机交付恐再度推迟，两大客户均无意于2027年投入运营
-- 年内A股半导体领域并购交易规模突破千亿元，行业正从弹性定价转向确定性定价
-- 中信证券：2027年港股有望较A股更受益于国内消费复苏
-- OpenAI面临来自贷款机构的更高要求，市场对其偿债能力担忧加剧
-- 商务部：推动消费扩容提质，优化消费品以旧换新政策
+## 36氪 (20 条)
+- 挪威主权基金创始CEO吁削减美国敞口，占比已达53%
+- 腾讯控股逆势遭南向资金净卖出13.77亿港元
+- 德意志银行拟将财富管理部门部分员工转入资产管理子公司
+- 新疆火炬：股票交易异常波动，无应披露未披露重大事项
+- 安恒信息：抗量子密码收入占公司总收入较低，短期内对公司营业收入和利润贡献有限
+- 百傲化学：收到行政处罚事先告知书，公司股票将被实施其他风险警示
+- 名创优品MINISO FRIENDS新店开业，试营业两月销售额超850万元
+- 国家能源局：11月全国新增建档立卡新能源发电项目2125个
+- 港交所：完成有关香港现货市场过渡至T+1交收的谘询，正与市场共同推进在2028年下半年实施
+- 港交所：2026年前11个月，沪深股通北日均成交额按年增长50%至人民币3185亿元
+- 港交所：26年首11个月，现货市场平均每日成交金额按年上升2%至2603亿港元
+- 三未信安：抗量子密码产品尚未实现规模化收入，目前公司相关业务大多为小批量试点项目
+- ST远智：申请撤销公司股票交易其他风险警示
+- 科林电气：中标国家电网项目总金额约6.79亿元
+- 天原股份：子公司拟设合资公司投建年产1万吨钠电正极材料项目
+- Kakao Pay与Coinbase将合作开展韩元稳定币业务
+- ST龙元：筹划重大事项，公司股票22日继续停牌
+- 中金公司旗下杭州宽益注销
+- 德银调查：网络安全威胁成2027年全球市场首要风险
+- Cognition亚太拟扩至百人，年化营收达14亿美元
 
-## 虎嗅 (8 条)
-- 字节这步棋，赌大了
-- 段永平去给纽约泡泡玛特剪彩了
-- 现在很多省属重点大学的文科生，交的是本科学费，上的却是专科的课。
-- 在韩国，“先就业，再择业”越来越难了
-- 机构媒体沦为GEO的铺量垃圾场
-- 李斌这一次，可能高估了旅行车
-- 成瘾也是一种公共卫生危机
-- 住宅老龄化高峰将至，它是灰犀牛还是新机遇？
+## 虎嗅 (20 条)
+- 超导材料重大突破，吉大团队实现零下3℃超导
+- 代码越来越多，为什么软件没有同比变多？
+- 单卡5090训练2小时，仿真成功率96.7%：浙大的JEPA还没发，天大已搬上真机
+- “梁文锋投的项目，一个都看不懂”
+- 我会发自内心的感谢“本质哥”曾经出现过
+- 本质哥让我有点难受
+- A社对外限速对内放行，下一代Opus不许外人用于大模型预训练
+- 2026年A股监管风暴升级：近百家上市公司被立案，大牛股、百亿龙头也在列
+- 开源社区反击Anthropic!“MIT+No Claude”许可证爆火，800+仓库已采用
+- 蝴蝶结、蕾丝和奶油色，为什么又成了年轻人的心头好？
+- 十五五我国石油天然气供需形势和对策建议
+- 从“不走寻常路”到退市风险，“A股休闲服饰第一股”美特斯邦威何以至此
+- 不懂行的投资人撤了，低空经济“收敛”
+- 为冲业绩“付费上班” 券商营业部一线的考核困局
+- 麦角硫因解锁食品场景，原料价格已大幅下探
+- 新能源车险保费多了491亿元，亏损却几乎没变，车险困局如何破？
+- 安徽又攒了个局，这次不造车，只算账
+- 刚上市的“波司登平替”，卖起了3699元的羽绒服
+- 专业投资者的职责
+- 2026年末，人类的整个科技文明正在10倍加速
 
-## GitHub Trending (14 条)
+## 少数派 (3 条)
+- 尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家
+- 一起盘算盘算，2026 到底哪家盘划算？
+- 派早报：Anthropic 宣布扩大 Claude 安全限制
+
+## GitHub Trending (13 条)
 - google/GNM
 - HiveForensics-AI/knolo-core
 - Leonxlnx/cinetic
@@ -194,5 +304,4 @@
 - fastrepl/anarlog
 - immich-app/immich
 - openhackai/OpenHack
-- ZigZagBoi1/V14.00-v14.23-Research
 - debpalash/VoiceStudio
