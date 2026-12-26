@@ -1,0 +1,335 @@
+{
+  "date": "2026-12-26",
+  "news": [
+    {
+      "title": "俄乌停火结束 俄军重启大规模打击",
+      "summary": "12月25日圣诞临时停火到期后，俄军立即恢复对乌克兰全境空袭。基辅遭多枚导弹袭击，至少1人死亡、多处能源与民用设施受损，乌方称袭击发生在停火结束后的数分钟之内。此次停火仅维持数日便告破裂，双方互相指责对方破坏停火安排。与此同时，约40个国家联手“围剿”俄罗斯“影子舰队”，试图以此增加和谈筹码。停火窗口关闭意味着2026年初俄乌谈判前景再度转暗，欧洲能源与粮食市场的风险溢价重新抬头。",
+      "reason": "圣诞停火数日内即告破裂，俄军恢复空袭基辅，多家中英文媒体密集报道，直接改变俄乌和谈进程与欧洲能源市场预期。",
+      "impact_areas": [
+        "地缘",
+        "政治",
+        "经济金融"
+      ],
+      "impact_level": "现象级",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5"
+        },
+        {
+          "name": "纽约时报",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
+        },
+        {
+          "name": "凤凰网",
+          "url": "https://original.ifeng.com/c/8zAnAYYqYYK"
+        }
+      ],
+      "card": {
+        "category": "地缘·俄乌",
+        "headline": "停火数日即破裂，俄军空袭基辅",
+        "what": "12月25日圣诞停火到期后，俄军恢复对乌全境空袭，基辅遭导弹袭击，至少1人死亡。",
+        "question": "油价和机票会跟着涨吗？",
+        "means": [
+          "欧洲线机票和进口粮食可能变贵",
+          "航运绕行会拉长部分商品交货期"
+        ],
+        "note": "停火是否重启仍无定论，后续以双方官方表态为准。"
+      }
+    },
+    {
+      "title": "美军舰现身古巴近海 局势升温",
+      "summary": "据多家外媒12月25日至26日报道，一艘美国海军军舰被目击现身古巴近海，正值外界对美方可能对古巴采取军事行动的担忧不断升温之际。报道称，该军舰的出现进一步加剧地区紧张气氛。古巴方面此前多次警告美国不要干涉其内政，拉美多国呼吁各方保持克制。",
+      "reason": "美古军事对峙升级的敏感信号，路透社与凤凰网交叉报道，可能改变加勒比地区安全格局。",
+      "impact_areas": [
+        "地缘",
+        "政治"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5"
+        },
+        {
+          "name": "凤凰网",
+          "url": "https://news.ifeng.com/c/8zAlNZrNCd0"
+        },
+        {
+          "name": "凤凰网",
+          "url": "https://original.ifeng.com/c/8zAcgJ6yGvU"
+        }
+      ],
+      "card": {
+        "category": "地缘·美古",
+        "headline": "美军舰现身古巴近海，局势升温",
+        "what": "据外媒12月25日至26日报道，一艘美军军舰现身古巴近海，外界担忧美方可能对古巴动武。",
+        "question": "加勒比紧张会推高油价吗？",
+        "means": [
+          "国际油价可能因此出现短期波动",
+          "赴拉美出差旅游的行程要多留意"
+        ],
+        "note": "军舰动向由外媒披露，是否属实仍待官方确认。"
+      }
+    },
+    {
+      "title": "芬兰称击落俄巡航导弹",
+      "summary": "芬兰政府12月25日表示，此前在其境内被击落的高空飞行物“极可能”是一枚俄罗斯巡航导弹，同时报告发生新的领空侵犯事件。事件发生在俄乌停火结束后不久，芬兰方面已展开调查并将与北约盟国协商。若最终确认为俄军导弹，将是俄方武器首次深入芬兰领土，可能触发北约集体防御框架下的讨论，北欧安全形势与北约东北翼部署面临新的考验。",
+      "reason": "北约东北翼安全形势进一步恶化的直接信号，路透社与纽约时报同步报道，涉及北约集体防御条款讨论。",
+      "impact_areas": [
+        "地缘",
+        "政治"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5"
+        },
+        {
+          "name": "纽约时报",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
+        }
+      ],
+      "card": {
+        "category": "地缘·北欧",
+        "headline": "芬兰称击落俄导弹，北约将协商",
+        "what": "芬兰政府12月25日表示，此前被击落的高空飞行物极可能是俄巡航导弹，同时报告新的领空侵犯事件。",
+        "question": "北欧航线机票会变贵吗？",
+        "means": [
+          "北欧方向的航班与旅游成本或上升",
+          "北约增派兵力会加大地区军费开支"
+        ],
+        "note": "芬方称极可能为俄导弹，最终结论仍待调查确认。"
+      }
+    },
+    {
+      "title": "伊拉克民兵袭美军科威特基地",
+      "summary": "伊朗支持的伊拉克民兵组织12月25日声称袭击了位于科威特的美军基地。此前中东地区美军设施已多次遭无人机与火箭弹袭击。此次袭击发生在美伊紧张持续升级、美军加强海湾部署的背景下。若得到证实，将进一步推高中东地区冲突风险，并可能影响美军在该地区的部署调整以及海湾能源运输通道的安全预期，对国际油价形成扰动。",
+      "reason": "中东美军基地再度遇袭，伊朗支持的民兵组织直接介入，可能影响海湾安全与能源运输，属重要地缘信号。",
+      "impact_areas": [
+        "地缘",
+        "政治"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5"
+        }
+      ],
+      "card": {
+        "category": "地缘·中东",
+        "headline": "伊民兵称袭击科威特美军基地",
+        "what": "伊朗支持的伊拉克民兵组织12月25日称，袭击了位于科威特的美军基地，此前中东美军设施已多次遇袭。",
+        "question": "国内油价会因此上涨吗？",
+        "means": [
+          "海湾航线运费上涨会传导到油价",
+          "外贸企业中东订单交付或延迟"
+        ],
+        "note": "袭击由民兵组织单方声称，是否造成损失尚未确认。"
+      }
+    },
+    {
+      "title": "博科圣地袭击致56名乍得士兵死亡",
+      "summary": "乍得军方12月25日发表声明称，极端组织“博科圣地”武装分子在靠近尼日尔边境地区发动袭击，造成56名乍得士兵死亡。这是近年来该组织在乍得湖地区造成的重大伤亡之一。法国及西非多国部队陆续撤离后，当地反恐力量出现真空，极端组织活动范围扩大，对区域稳定、边境贸易与人员流动构成严重威胁。",
+      "reason": "非洲萨赫勒反恐形势恶化的标志性事件，BBC与路透社同步报道，反映地区安全真空扩大。",
+      "impact_areas": [
+        "地缘",
+        "社会"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5"
+        }
+      ],
+      "card": {
+        "category": "地缘·非洲",
+        "headline": "乍得遭袭，56名士兵死亡",
+        "what": "乍得军方12月25日称，极端组织博科圣地武装分子在靠近尼日尔边境地区发动袭击，造成56名乍得士兵死亡。",
+        "question": "这跟我们普通人有什么关系？",
+        "means": [
+          "在非洲中资项目的安保成本上升",
+          "援非工程与外贸人员安全风险走高"
+        ],
+        "note": "萨赫勒地区安全形势仍在变化，出行前需查最新提醒。"
+      }
+    },
+    {
+      "title": "中纪委直办县级案 严查小官大贪",
+      "summary": "中央纪委国家监委通报，已直接指导县级主战场办案，直办督办1.8万个典型线索案件，查处一批“小官大贪”。同时要求严查以拜年、走访、聚餐等名义搞串联、跑官要官等违规行为。这一部署正值岁末年初，被视为针对基层腐败与“节日腐败”的集中整治，涉及基层干部选任、项目审批与惠农资金等领域，对县乡治理体系规范性提出更高要求。",
+      "reason": "中纪委年末集中通报基层反腐成果，直办督办1.8万件线索，涉及县级治理与干部选任，政治信号明确。",
+      "impact_areas": [
+        "政治",
+        "社会"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "凤凰网",
+          "url": "https://news.ifeng.com/c/8zAipCx8US5"
+        },
+        {
+          "name": "凤凰网",
+          "url": "https://news.ifeng.com/c/8zAnAYYqYbo"
+        }
+      ],
+      "card": {
+        "category": "政治·反腐",
+        "headline": "中纪委直办到县，严查小官大贪",
+        "what": "中央纪委国家监委通报，已直接指导县级主战场办案，直办督办1.8万个典型线索案件，查处一批小官大贪。",
+        "question": "惠农补贴能真正到我们手上吗？",
+        "means": [
+          "县乡项目审批和补贴发放会更规范",
+          "送礼走动求办事的成本和风险变高"
+        ],
+        "note": "通报为阶段性成果，具体案件进展以官方通报为准。"
+      }
+    },
+    {
+      "title": "北京河北首通地铁 客流爆满限流",
+      "summary": "12月26日，北京地铁线路延伸至河北燕郊，北京与河北首次实现地铁直连。开通首日客流爆满，车站一度临时限流。此前燕郊居民长期依赖跨省公交与自驾通勤，单程耗时约1至2小时，地铁贯通后通勤时间与出行成本显著下降。该项目被视为京津冀交通一体化的实质性突破，对跨省通勤、环京住房与产业外溢具有长期影响，也意味着轨道交通跨行政区运营的政策障碍被打破。",
+      "reason": "跨省轨道交通首次落地，开通首日即爆满限流，直接关系数十万跨省通勤者的时间与居住选择。",
+      "impact_areas": [
+        "社会",
+        "经济金融"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "财新网",
+          "url": "https://photos.caixin.com/2026-12-26/102519319.html"
+        },
+        {
+          "name": "凤凰网",
+          "url": "https://news.ifeng.com/c/8zAipCx8UVQ"
+        }
+      ],
+      "card": {
+        "category": "社会·通勤",
+        "headline": "北京地铁直通河北，首日即限流",
+        "what": "12月26日，北京地铁线路延伸至河北燕郊，两地首次实现地铁直连。开通首日客流爆满，车站一度临时限流。",
+        "question": "我的通勤时间能省多少？",
+        "means": [
+          "燕郊上班族的单程通勤将明显缩短",
+          "环京租房和买房的选择会更多"
+        ],
+        "note": "首日客流大、车站限流，具体票制与班次以官方公告为准。"
+      }
+    },
+    {
+      "title": "央行出台多用途预付卡新规",
+      "summary": "中国人民银行12月26日出台多用途预付卡发行与受理新规。核心变化涉及发行主体资质、备付金管理、单卡与单企业额度、可跨领域使用范围等方面。此前健身房、教培、美容等行业频发预付卡资金无法退还事件，消费者资金难以追回。新规收紧预付卡发行与资金托管要求，被视为对预付式消费风险的监管补位，将影响电商平台、零售企业与相关支付机构的业务流程与合规成本。",
+      "reason": "央行新规直指预付卡资金安全，影响电商、零售与支付机构业务，关乎消费者预付款安全这一民生问题。",
+      "impact_areas": [
+        "经济金融",
+        "社会"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "财新网",
+          "url": "https://finance.caixin.com/2026-12-26/102519244.html"
+        }
+      ],
+      "card": {
+        "category": "经济·预付卡",
+        "headline": "央行出手，预付卡资金要托管了",
+        "what": "中国人民银行12月26日出台多用途预付卡新规，涉及发行主体资质、备付金管理和单卡额度等方面。",
+        "question": "我卡里的钱还能退回来吗？",
+        "means": [
+          "健身房教培卷款跑路会更难",
+          "商家促销办卡的条件和额度会变"
+        ],
+        "note": "新规细则与生效时间以人民银行公告为准，办卡前先问清退款条款。"
+      }
+    },
+    {
+      "title": "工信部部署6G与光伏锂电调控",
+      "summary": "工业和信息化部12月26日连续发布多项部署：积极推进6G创新发展，建设超大规模智算集群；综合整治无序非理性竞争，做好光伏、锂电池等产能调控；推动人工智能终端消费应用，培育银发产品、超高清、虚拟现实等消费增长点。其中光伏与锂电池产能调控被认为是“反内卷”政策的延续，将影响新能源产业链价格与利润分配；6G与智算集群布局则指向下一轮算力基础设施竞争。",
+      "reason": "工信部同日发布6G、智算集群、光伏锂电产能调控多项政策，直接改变新能源产业链格局与算力基建方向。",
+      "impact_areas": [
+        "科技",
+        "产业",
+        "经济金融"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "36氪",
+          "url": "https://www.36kr.com/newsflashes/4128539175167752"
+        },
+        {
+          "name": "36氪",
+          "url": "https://www.36kr.com/newsflashes/4128536674281221"
+        },
+        {
+          "name": "36氪",
+          "url": "https://www.36kr.com/newsflashes/4128533223515656"
+        }
+      ],
+      "card": {
+        "category": "产业·新能源",
+        "headline": "工信部同日部署6G与产能调控",
+        "what": "工信部12月26日发布多项部署：推进6G创新发展、建设超大规模智算集群，并整治光伏、锂电池无序竞争。",
+        "question": "光伏锂电降价会波及我的工作吗？",
+        "means": [
+          "装光伏和换电动车的价格或趋稳",
+          "G和智算岗位的招聘需求将增加"
+        ],
+        "note": "产能调控未公布具体指标，落地节奏待后续文件明确。"
+      }
+    },
+    {
+      "title": "人形机器人出货占全球九成",
+      "summary": "12月26日多项人工智能产业数据与进展披露：2026年我国人形机器人出货量占全球九成以上；全国日均词元调用量超1200万亿，国家数据局表示将研究出台相关政策促进词元生产供给；蚂蚁发布Ling-3.3-flash，参数规模不变的情况下登顶开源Flash模型榜。同期中国科技公司密集调整内部架构，将人工智能作为核心驱动力。人形机器人与词元调用量的高速增长表明人工智能应用已进入规模化落地阶段，算力与数据要素供需格局仍在快速重塑。",
+      "reason": "人形机器人出货占全球九成、词元调用量超1200万亿，集中反映中国人工智能产业链的规模化进展。",
+      "impact_areas": [
+        "科技",
+        "产业"
+      ],
+      "impact_level": "重大",
+      "sources": [
+        {
+          "name": "36氪",
+          "url": "https://www.36kr.com/newsflashes/4128752051955461"
+        },
+        {
+          "name": "36氪",
+          "url": "https://www.36kr.com/newsflashes/4128757740136200"
+        },
+        {
+          "name": "36氪",
+          "url": "https://www.36kr.com/newsflashes/4128555985692419"
+        },
+        {
+          "name": "财新网",
+          "url": "https://database.caixin.com/2026-12-26/102519148.html"
+        }
+      ],
+      "card": {
+        "category": "科技·AI",
+        "headline": "人形机器人出货，中国占九成",
+        "what": "12月26日披露，2026年我国人形机器人出货量占全球九成以上，全国日均词元调用量超1200万亿。",
+        "question": "我的工作会被机器人替代吗？",
+        "means": [
+          "工厂产线上的重复岗位会先被换掉",
+          "算力和机器人相关岗位招聘在扩张"
+        ],
+        "note": "数据来自公开发布，落地就业影响需看后续行业普及速度。"
+      }
+    }
+  ],
+  "total_fetched": 181,
+  "generated_at": "2026-12-26T17:52:07.730445+08:00"
+}
