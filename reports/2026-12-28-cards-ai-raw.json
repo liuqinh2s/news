@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-28",
+  "model": "deepseek-v4-flash",
+  "attempt": "card_rewrite/deepseek",
+  "finish_reason": "content_filter",
+  "usage": {
+    "prompt_tokens": 2866,
+    "completion_tokens": 6513,
+    "total_tokens": 9379
+  },
+  "content_length": 0,
+  "raw_content": ""
+}
